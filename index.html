@@ -3,1020 +3,995 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mensajes WhatsApp — Portada Blanca</title>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css">
+<title>Guion WhatsApp — Portada Blanca</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&display=swap">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Figtree','Segoe UI',Arial,sans-serif;background:#f4f4f8;color:#1a1a2e;padding:1.5rem 1rem 3rem}
-.wrap{max-width:860px;margin:0 auto}
-.seq-hdr{background:#183450;border-radius:16px;padding:1.25rem 1.5rem;margin-bottom:1.5rem;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.seq-hdr-t{color:#fff;font-size:18px;font-weight:700;margin:0}
-.seq-hdr-s{color:#6ACDC9;font-size:12px;margin-top:3px;font-weight:600}
-.pill{font-size:11px;font-weight:700;padding:4px 12px;border-radius:20px;white-space:nowrap;display:inline-block}
-.pill-purple{background:#5F339A;color:#fff}
-.pill-green{background:#d9f3f2;color:#0d5c58}
-.pill-blue{background:#e6f0ff;color:#0a3080}
-.pill-orange{background:#fff0e0;color:#7a3500}
-.pill-red{background:#fce8e8;color:#7a0000}
-.pill-trust{background:#ede7f7;color:#183450}
-.pill-teal{background:#e0f5f0;color:#0a5a44}
-.pill-gray{background:#ebebeb;color:#444}
-.aida-bar{display:flex;gap:6px;margin-bottom:8px;flex-wrap:wrap}
-.aida-tag{font-size:10px;font-weight:700;padding:3px 10px;border-radius:20px;letter-spacing:.05em}
-.aida-A{background:#fce8e8;color:#7a0000}
-.aida-I{background:#e6f0ff;color:#0a3080}
-.aida-D{background:#fff0e0;color:#7a3500}
-.aida-Ac{background:#d9f3f2;color:#0d5c58}
-.calc-box{background:#eeeef4;border-radius:14px;padding:1.25rem;margin-bottom:1rem}
-.sec-title{font-size:13px;font-weight:700;color:#5F339A;text-transform:uppercase;letter-spacing:.07em;margin:0 0 12px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:10px}
-.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:10px}
-.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:10px}
-.fi{display:flex;flex-direction:column;gap:4px}
-.fi label{font-size:12px;color:#555;font-weight:600}
-.fi label .req{color:#e24b4a}
-.fi input,.fi select{font-size:13px;padding:7px 10px;border:1.5px solid #ccc;border-radius:8px;background:#fff;color:#1a1a2e;outline:none;transition:border .15s}
-.fi input:focus,.fi select:focus{border-color:#5F339A}
-.fi input.invalid,.fi select.invalid{border-color:#e24b4a;background:#fff5f5}
-.err-msg{font-size:11px;color:#e24b4a;margin-top:2px;display:none}
-.fi.has-error .err-msg{display:block}
-.tc-row{display:flex;align-items:center;gap:8px;margin-top:8px;background:#fff;border-radius:8px;padding:8px 12px;border:1px solid #ddd}
-.tc-row label{font-size:12px;color:#555;font-weight:600;white-space:nowrap}
-.tc-row input{font-size:13px;padding:5px 8px;border:1.5px solid #ccc;border-radius:6px;width:70px}
-.tc-row span{font-size:12px;color:#5F339A;font-weight:700}
-.res-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}
-.res-card{background:#fff;border:1px solid #ddd;border-radius:10px;padding:10px 12px;text-align:center}
-.res-lbl{font-size:11px;color:#777;margin-bottom:4px}
-.res-val{font-size:16px;font-weight:700;color:#5F339A}
-.frac-box{background:#fff;border:1.5px solid #6ACDC9;border-radius:12px;padding:12px 14px;margin-top:10px;display:none}
-.frac-title{font-size:12px;font-weight:700;color:#0d5c58;margin-bottom:10px;display:flex;align-items:center;gap:6px}
-.frac-grid{display:grid;gap:8px}
-.frac-row{display:flex;justify-content:space-between;align-items:center;font-size:13px;padding:6px 10px;background:#eefaf9;border-radius:8px}
-.frac-label{color:#555;font-weight:600}
-.frac-val{color:#183450;font-weight:700}
-.ini-chips{display:flex;gap:5px;flex-wrap:wrap;align-items:center;margin-top:5px}
-.ini-chip{font-size:11px;font-weight:700;padding:4px 11px;border:1.5px solid #cbb8e4;border-radius:20px;background:#fff;color:#5F339A;cursor:pointer;transition:all .15s}
-.ini-chip:hover{background:#ede7f7}
-.ini-chip.active{background:#5F339A;color:#fff;border-color:#5F339A}
-.ini-hint{font-size:10px;color:#888}
-.ver-toggle{display:flex;gap:6px;margin-bottom:8px}
-.ver-btn{padding:4px 14px;font-size:12px;font-weight:700;border:1.5px solid #ccc;border-radius:20px;background:#f0f0f6;color:#555;cursor:pointer;transition:all .15s}
-.ver-btn:hover{background:#ede7f7;color:#5F339A;border-color:#5F339A}
-.ver-btn.active{background:#5F339A;color:#fff;border-color:#5F339A}
-.tabs-wrap{background:#fff;border:1px solid #ddd;border-radius:14px;margin-bottom:1rem;overflow:hidden}
-.tabs-header{display:flex;overflow-x:auto;border-bottom:1.5px solid #e0e0e8;background:#f8f8fc;scrollbar-width:thin}
-.tab-btn{flex-shrink:0;padding:9px 14px;font-size:11.5px;font-weight:700;color:#777;background:transparent;border:none;cursor:pointer;border-bottom:3px solid transparent;transition:all .15s;white-space:nowrap}
-.tab-btn:hover{color:#5F339A;background:#f3eefa}
-.tab-btn.active{color:#5F339A;border-bottom:3px solid #5F339A;background:#fff}
-.tabs-body{padding:1.25rem}
-.tab-panel{display:none}
-.tab-panel.active{display:block}
-.sub-tabs-header{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
-.sub-tab-btn{padding:6px 14px;font-size:12px;font-weight:700;color:#555;background:#f0f0f6;border:1.5px solid #ddd;border-radius:20px;cursor:pointer;transition:all .15s}
-.sub-tab-btn:hover{background:#ede7f7;color:#5F339A;border-color:#5F339A}
-.sub-tab-btn.active{background:#5F339A;color:#fff;border-color:#5F339A}
-.sub-panel{display:none}
-.sub-panel.active{display:block}
-.msg-card{background:#f8f8fc;border:1px solid #e8e8f0;border-radius:12px;padding:1rem 1.25rem;margin-bottom:12px}
-.msg-hdr{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:8px;gap:8px;flex-wrap:wrap}
-.msg-num{width:26px;height:26px;border-radius:50%;background:#5F339A;color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
-.msg-meta{flex:1;margin-left:10px;min-width:0}
-.msg-name{font-size:13px;font-weight:700;color:#1a1a2e}
-.msg-when{font-size:11px;color:#777;margin-top:2px}
-.bubble{background:#fff;border:1px solid #e0e0ea;border-radius:10px;padding:12px 14px}
-.bubble p{font-size:13px;color:#1a1a2e;line-height:1.75;margin:0;white-space:pre-wrap;word-break:break-word}
-.copy-btn{margin-top:10px;background:transparent;border:1px solid #ccc;border-radius:8px;padding:5px 14px;font-size:12px;color:#555;cursor:pointer;display:flex;align-items:center;gap:6px;width:fit-content;transition:background .15s}
-.copy-btn:hover{background:#f0f0f6}
-.divider{border:none;border-top:1px solid #e0e0e8;margin:12px 0}
-.tip{background:#6ACDC9;border-radius:10px;padding:10px 14px;margin-bottom:12px;font-size:12px;color:#0d5c58;display:flex;gap:8px;align-items:flex-start;line-height:1.5}
-.tip i{font-size:15px;flex-shrink:0;margin-top:1px}
-.validate-btn{display:block;width:100%;padding:10px;background:#5F339A;color:#fff;border:none;border-radius:10px;font-size:14px;font-weight:700;cursor:pointer;margin-top:12px;transition:background .15s}
-.validate-btn:hover{background:#44246f}
-.gen-ok{background:#6ACDC9;color:#0d5c58;border-radius:10px;padding:10px 14px;font-size:13px;font-weight:600;text-align:center;margin-top:10px;display:none;border:1.5px solid #a5d6a7}
-.precio-edit-note{font-size:11px;color:#888;margin-top:3px}
-@media(max-width:600px){.grid4,.grid3{grid-template-columns:1fr 1fr}.grid2{grid-template-columns:1fr}.res-grid{grid-template-columns:1fr}}
+:root{
+  --pb-purple:#5F339A; --pb-dark:#183450; --pb-aqua:#6ACDC9;
+  --bdn-dark:#5C4033; --bdn-accent:#C8955C; --bdn-soft:#f7f1ea;
+  --pdm-dark:#103652; --pdm-accent:#6AC3CC; --pdm-soft:#eef7f9;
+  --ink:#1b2430; --muted:#7b8794; --line:#e6e9ef; --bg:#eef0f4;
+  --warn:#b4530a; --warn-bg:#fff6ec; --warn-line:#f3c892;
+  --t-dark:var(--pb-dark); --t-accent:var(--pb-aqua); --t-soft:#f2f4f8;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Figtree',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+
+header{background:var(--pb-dark);padding:20px 28px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand h1{font-size:19px;font-weight:800;color:#fff;letter-spacing:.2px}
+.brand p{font-size:13px;color:var(--pb-aqua);font-weight:600;margin-top:2px}
+.hdr-pill{background:var(--pb-purple);color:#fff;font-size:11px;font-weight:800;letter-spacing:.6px;
+  text-transform:uppercase;padding:6px 14px;border-radius:20px}
+
+main{max-width:1120px;margin:26px auto;padding:0 18px 70px}
+
+.panel{background:#fff;border-radius:18px;padding:22px 24px;box-shadow:0 6px 28px rgba(24,52,80,.07);margin-bottom:18px}
+.panel h2{font-size:11px;font-weight:800;color:var(--muted);letter-spacing:1.4px;text-transform:uppercase;margin-bottom:14px}
+
+.proj-tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.proj-tab{flex:1;min-width:200px;border:2px solid var(--line);border-radius:14px;padding:13px 16px;
+  cursor:pointer;background:#fff;text-align:left;transition:all .18s}
+.proj-tab:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(24,52,80,.1)}
+.proj-tab .pn{font-weight:800;font-size:14px;display:block}
+.proj-tab .pl{font-size:11.5px;color:var(--muted);margin-top:1px}
+.proj-tab .pd{width:9px;height:9px;border-radius:50%;display:inline-block;margin-right:7px}
+.proj-tab.on-bdn{border-color:var(--bdn-accent);background:linear-gradient(135deg,#5C4033,#7A5A48)}
+.proj-tab.on-pdm{border-color:var(--pdm-accent);background:linear-gradient(135deg,#103652,#1a4d73)}
+.proj-tab.on-bdn .pn,.proj-tab.on-pdm .pn{color:#fff}
+.proj-tab.on-bdn .pl{color:var(--bdn-accent)}
+.proj-tab.on-pdm .pl{color:var(--pdm-accent)}
+
+.grid{display:grid;gap:13px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.fi{display:flex;flex-direction:column;gap:6px}
+.fi label{font-size:11px;font-weight:700;color:var(--pb-dark);letter-spacing:.5px;text-transform:uppercase}
+.fi label .rq{color:#d64545}
+input,select{width:100%;padding:11px 13px;font-family:inherit;font-size:14px;font-weight:500;
+  border:2px solid var(--line);border-radius:11px;background:#fafbfc;color:var(--ink);outline:none;transition:border-color .15s}
+input:focus,select:focus{border-color:var(--pb-purple)}
+input[readonly]{background:#f2eefa;border-color:#ddd2ee;color:var(--pb-dark);font-weight:700}
+.fi.err input,.fi.err select{border-color:#d64545;background:#fff6f6}
+.emsg{font-size:11px;color:#d64545;display:none;font-weight:600}
+.fi.err .emsg{display:block}
+
+.chips{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:6px}
+.chip{font-size:11.5px;font-weight:800;padding:5px 12px;border:1.5px solid #d9cfe8;border-radius:20px;
+  background:#fff;color:var(--pb-purple);cursor:pointer;transition:all .15s;font-family:inherit}
+.chip:hover{background:#f3eefa}
+.chip.on{background:var(--pb-purple);color:#fff;border-color:var(--pb-purple)}
+.chip-hint{font-size:10.5px;color:var(--muted)}
+
+.cond{font-size:12px;background:#f3eefa;color:var(--pb-dark);border-radius:10px;padding:9px 13px;margin-top:14px}
+.cond b{color:var(--pb-purple)}
+.alert{display:none;font-size:12px;background:var(--warn-bg);color:var(--warn);border:1.5px solid var(--warn-line);
+  border-radius:10px;padding:9px 13px;margin-top:10px;font-weight:600}
+
+.go{width:100%;margin-top:14px;padding:14px;border:none;border-radius:13px;background:var(--pb-purple);color:#fff;
+  font-family:inherit;font-weight:800;font-size:14.5px;cursor:pointer;transition:all .18s;letter-spacing:.3px}
+.go:hover{background:#4d2880;transform:translateY(-1px);box-shadow:0 8px 22px rgba(95,51,154,.3)}
+.ok{display:none;margin-top:11px;background:#e2f6f4;color:#0c5c57;border-radius:10px;padding:10px;text-align:center;font-weight:700;font-size:13px}
+
+.res{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
+.res-card{background:#f7f9fc;border-radius:13px;padding:12px 14px;text-align:center;border-top:3px solid var(--t-accent)}
+.res-lbl{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.8px;margin-bottom:4px;font-weight:700}
+.res-val{font-size:17px;font-weight:900;color:var(--t-dark)}
+.res-sub{font-size:10.5px;color:var(--muted);margin-top:2px;font-weight:600}
+
+.work{display:grid;grid-template-columns:252px 1fr;gap:18px;align-items:start}
+.rail{background:#fff;border-radius:18px;padding:12px;box-shadow:0 6px 28px rgba(24,52,80,.07);position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto}
+.rail-h{font-size:10px;font-weight:800;color:var(--muted);letter-spacing:1.2px;text-transform:uppercase;padding:8px 10px 6px}
+.nav{display:flex;flex-direction:column;gap:2px}
+.nav button{display:flex;align-items:center;gap:9px;width:100%;text-align:left;padding:8px 10px;border:none;border-radius:10px;
+  background:transparent;font-family:inherit;font-size:13px;font-weight:600;color:#54606e;cursor:pointer;transition:all .13s}
+.nav button:hover{background:#f2f4f8;color:var(--ink)}
+.nav button.on{background:var(--t-dark);color:#fff}
+.nav .n{flex-shrink:0;width:21px;height:21px;border-radius:7px;background:#eef1f6;color:#64707e;
+  font-size:10.5px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.nav button.on .n{background:rgba(255,255,255,.22);color:#fff}
+.nav .sep{font-size:9.5px;font-weight:800;color:#aab3bf;letter-spacing:1.1px;text-transform:uppercase;padding:12px 10px 5px}
+
+.stage{min-width:0}
+.step{display:none}
+.step.on{display:block}
+
+.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 6px 28px rgba(24,52,80,.08);margin-bottom:16px}
+.card-top{background:var(--t-dark);padding:15px 20px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.card-top .num{width:30px;height:30px;border-radius:10px;background:var(--t-accent);color:var(--t-dark);
+  font-size:13px;font-weight:900;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.card-top .tt{flex:1;min-width:150px}
+.card-top .tt b{display:block;font-size:15px;color:#fff;font-weight:800}
+.card-top .tt span{font-size:11.5px;color:rgba(255,255,255,.65)}
+.tag{font-size:10px;font-weight:800;letter-spacing:.7px;text-transform:uppercase;padding:4px 11px;border-radius:20px;
+  background:var(--t-accent);color:var(--t-dark)}
+.card-body{padding:18px 20px}
+.tip{display:flex;gap:9px;background:#fffaf0;border:1px solid #f0dfc0;border-radius:11px;padding:10px 13px;
+  font-size:12.5px;color:#7a5a20;margin-bottom:14px;line-height:1.45}
+.tip b{color:#5e4415}
+.chat{background:#e9edf2;border-radius:14px;padding:16px}
+.bubble{background:#fff;border-radius:4px 14px 14px 14px;padding:14px 16px;font-size:14px;line-height:1.62;
+  white-space:pre-wrap;word-break:break-word;box-shadow:0 1px 3px rgba(0,0,0,.09);position:relative}
+.bubble b{font-weight:800}
+.bubble i{color:#55606d}
+.meta{display:flex;justify-content:flex-end;gap:7px;font-size:10.5px;color:var(--muted);margin-top:7px;font-weight:600}
+.copy{margin-top:13px;width:100%;padding:11px;border:2px solid var(--t-dark);border-radius:11px;background:#fff;
+  color:var(--t-dark);font-family:inherit;font-weight:800;font-size:13.5px;cursor:pointer;transition:all .15s}
+.copy:hover{background:var(--t-dark);color:#fff}
+.copy.done{background:#1a8f6a;border-color:#1a8f6a;color:#fff}
+
+.subnav{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:14px}
+.sb{padding:7px 13px;border:1.5px solid var(--line);border-radius:20px;background:#fff;font-family:inherit;
+  font-size:12px;font-weight:700;color:#5c6672;cursor:pointer;transition:all .15s}
+.sb:hover{border-color:var(--t-dark);color:var(--t-dark)}
+.sb.on{background:var(--t-dark);border-color:var(--t-dark);color:#fff}
+.sub{display:none}.sub.on{display:block}
+
+.never{background:#fff5f5;border:1.5px solid #f0c4c4;border-radius:14px;padding:15px 18px;margin-bottom:16px}
+.never h3{font-size:12px;font-weight:800;color:#a32626;text-transform:uppercase;letter-spacing:.8px;margin-bottom:9px}
+.never ul{margin:0;padding-left:18px}
+.never li{font-size:12.5px;color:#6d3030;margin-bottom:5px;line-height:1.45}
+
+.empty{background:#fff;border-radius:18px;padding:52px 24px;text-align:center;color:var(--muted);
+  box-shadow:0 6px 28px rgba(24,52,80,.07)}
+.empty b{display:block;font-size:16px;color:var(--ink);margin-bottom:6px;font-weight:800}
+footer{text-align:center;font-size:11.5px;color:#98a2ae;margin-top:30px;line-height:1.8}
+footer b{color:var(--pb-purple)}
+
+@media(max-width:900px){
+  .work{grid-template-columns:1fr}
+  .rail{position:static;max-height:none}
+  .nav{flex-direction:row;overflow-x:auto;gap:6px;padding-bottom:4px}
+  .nav button{white-space:nowrap}
+  .nav .sep{display:none}
+  .g4,.g3,.res{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:560px){
+  header{padding:16px 18px}
+  main{margin:14px auto;padding:0 12px 50px}
+  .panel{padding:16px 15px}
+  .g2,.g3,.g4,.res{grid-template-columns:1fr}
+  .card-body{padding:14px 14px}
+}
 </style>
 </head>
 <body>
-<div class="wrap">
 
-<div class="seq-hdr">
-  <div>
-    <p class="seq-hdr-t">Mensajes WhatsApp — Portada Blanca</p>
-    <p class="seq-hdr-s" id="hdr-sub">Brisas de Naylamp · Puerta del Mar · Financiamiento vigente (nov 2026)</p>
+<header>
+  <div class="brand">
+    <h1>Guion de WhatsApp — Portada Blanca</h1>
+    <p id="hdr-sub">Selecciona proyecto, lote y condiciones para generar los mensajes</p>
   </div>
-  <span class="pill pill-purple">18 MENSAJES</span>
-</div>
+  <span class="hdr-pill" id="hdr-count">18 mensajes + objeciones</span>
+</header>
 
-<div class="calc-box">
-  <p class="sec-title"><i class="ti ti-calculator" style="font-size:15px;vertical-align:-2px"></i> Datos de la cotización <span style="font-size:11px;color:#e24b4a;font-weight:400;text-transform:none;letter-spacing:0">* Campos obligatorios</span></p>
-  <div class="grid4">
-    <div class="fi" id="fi-cliente"><label>Nombre del cliente <span class="req">*</span></label><input type="text" id="f-cliente" placeholder="Ej: María García"><span class="err-msg">Campo obligatorio</span></div>
-    <div class="fi" id="fi-asesor"><label>Asesor <span class="req">*</span></label>
-      <select id="f-asesor"><option value="">— Seleccionar —</option><option value="Mirko">Mirko</option><option value="María">María</option><option value="Kathia">Kathia</option><option value="Abel">Abel</option></select>
-      <span class="err-msg">Selecciona un asesor</span></div>
-    <div class="fi" id="fi-proyecto"><label>Proyecto <span class="req">*</span></label>
-      <select id="f-proyecto" onchange="onProyChange()"><option value="">— Seleccionar —</option><option value="pdm">Puerta del Mar — Pimentel</option><option value="bdn">Brisas de Naylamp — Lambayeque</option></select>
-      <span class="err-msg">Selecciona un proyecto</span></div>
-    <div class="fi" id="fi-lote"><label>Lote <span class="req">*</span></label>
-      <select id="f-lote" onchange="onLoteChange()"><option value="">— Selecciona proyecto —</option></select>
-      <span class="err-msg">Selecciona un lote</span></div>
-  </div>
+<main>
 
-  <div class="grid3" style="margin-top:10px">
-    <div class="fi">
-      <label>Precio USD (lista — editable a más)</label>
-      <input type="number" id="f-precio-usd" placeholder="0" min="1" step="100" oninput="onPrecioChange()">
-      <span class="precio-edit-note">✏️ Puedes aumentar el precio si aplica</span>
+<div class="panel">
+  <h2>Proyecto y lote</h2>
+  <div class="proj-tabs">
+    <div class="proj-tab" id="tab-bdn" onclick="setProy('bdn')">
+      <span class="pd" style="background:var(--bdn-accent)"></span>
+      <span class="pn">Brisas de Naylamp</span>
+      <div class="pl">Casas de campo · Lambayeque</div>
     </div>
-    <div class="fi">
-      <label>Precio en Soles (TC 3.5)</label>
-      <input type="text" id="f-precio-pen" readonly style="background:#ede7f7;color:#183450;font-weight:700;border-color:#cbb8e4">
-    </div>
-    <div class="fi">
-      <label>Área (m²)</label>
-      <input type="text" id="f-m2" readonly style="background:#eeeef4;color:#555;border-color:#ccc">
+    <div class="proj-tab" id="tab-pdm" onclick="setProy('pdm')">
+      <span class="pd" style="background:var(--pdm-accent)"></span>
+      <span class="pn">Puerta del Mar</span>
+      <div class="pl">Lotes urbanizados · Pimentel</div>
     </div>
   </div>
 
-  <div class="tc-row">
-    <label>💱 Tipo de cambio fijo:</label>
-    <span id="tc-display" style="font-size:13px;font-weight:700;color:#5F339A">S/ 3.50 por USD</span>
+  <div class="grid g3">
+    <div class="fi" id="f-cli-w"><label>Nombre del cliente <span class="rq">*</span></label>
+      <input type="text" id="f-cli" placeholder="Ej: María García"><span class="emsg">Escribe el nombre</span></div>
+    <div class="fi" id="f-ase-w"><label>Asesor <span class="rq">*</span></label>
+      <select id="f-ase">
+        <option value="|">— Seleccionar —</option>
+        <option value="Abel Chero|932 475 864">Abel Chero</option>
+        <option value="Kathia Huancas|932 543 587">Kathia Huancas</option>
+        <option value="María Fernandez|921 335 028">María Fernandez</option>
+        <option value="Mirko Mejia|956 703 298">Mirko Mejia</option>
+      </select><span class="emsg">Selecciona el asesor</span></div>
+    <div class="fi" id="f-lote-w"><label>Lote <span class="rq">*</span></label>
+      <select id="f-lote" onchange="onLote()"><option value="">— Elige un proyecto —</option></select>
+      <span class="emsg">Selecciona el lote</span></div>
   </div>
 
-  <div class="divider"></div>
-  <div class="grid3">
-    <div class="fi" id="fi-ini"><label>Inicial (%) <span class="req">*</span></label>
-      <input type="number" id="f-ini" value="" placeholder="Personalizable — mín 10%" min="10" max="100" oninput="onIniChange()">
-      <div class="ini-chips">
-        <button type="button" class="ini-chip" data-ini="10" onclick="setIni(10)">10%</button>
-        <button type="button" class="ini-chip" data-ini="15" onclick="setIni(15)">15%</button>
-        <button type="button" class="ini-chip" data-ini="20" onclick="setIni(20)">20%</button>
-        <button type="button" class="ini-chip" data-ini="25" onclick="setIni(25)">25%</button>
-        <span class="ini-hint">o escribe otro %</span>
+  <div class="grid g3" style="margin-top:13px">
+    <div class="fi"><label>Precio de lista (editable a más)</label>
+      <input type="number" id="f-precio" min="0" step="50" oninput="onPrecio()"></div>
+    <div class="fi"><label>Área del lote</label><input type="text" id="f-area" readonly></div>
+    <div class="fi"><label>Moneda de los mensajes</label>
+      <select id="f-moneda" onchange="onMoneda()"><option value="PEN">Soles (S/)</option><option value="USD">Dólares ($)</option></select></div>
+  </div>
+
+  <div class="grid g2" style="margin-top:13px">
+    <div class="fi" id="f-ini-w"><label>Cuota inicial (%) <span class="rq">*</span></label>
+      <input type="number" id="f-ini" min="10" max="100" step="1" placeholder="Personalizable — mínimo 10%" oninput="onIni()">
+      <div class="chips">
+        <button type="button" class="chip" data-i="10" onclick="setIni(10)">10%</button>
+        <button type="button" class="chip" data-i="15" onclick="setIni(15)">15%</button>
+        <button type="button" class="chip" data-i="20" onclick="setIni(20)">20%</button>
+        <button type="button" class="chip" data-i="25" onclick="setIni(25)">25%</button>
+        <span class="chip-hint">o escribe otro porcentaje</span>
       </div>
-      <span class="err-msg">Mínimo 10%</span></div>
-    <div class="fi" id="fi-plazo"><label>Plazo (meses) <span class="req">*</span></label>
+      <span class="emsg">La inicial mínima es 10%</span></div>
+    <div class="fi" id="f-plazo-w"><label>Plazo del saldo <span class="rq">*</span></label>
       <select id="f-plazo"><option value="">— Seleccionar —</option></select>
-      <span class="err-msg">Selecciona el plazo</span></div>
-    <div class="fi">
-      <label>Moneda en mensajes</label>
-      <select id="f-moneda"><option value="pen">Soles (S/)</option><option value="usd">Dólares (USD)</option></select>
-    </div>
-  </div>
+      <span class="emsg">Selecciona el plazo</span></div>
   </div>
 
-  <div style="font-size:12px;background:#ede7f7;color:#183450;border-radius:8px;padding:8px 12px;margin-top:8px"><b>Financiamiento directo:</b> inicial desde 10% · plazo hasta 120 meses · todas las cuotas con interés (TEA 22%)</div>
-  <div id="piso-warn" style="display:none;font-size:12px;background:#fff5f5;color:#7a0000;border:1px solid #e24b4a;border-radius:8px;padding:8px 12px;margin-top:8px"></div>
+  <div class="cond"><b>Financiamiento directo:</b> inicial desde 10% · plazo hasta 120 meses · todas las cuotas con interés (TEA 22%) · sin banco ni evaluación crediticia · separación desde S/ 500</div>
+  <div class="alert" id="alert-precio"></div>
 
-  <button class="validate-btn" onclick="validateAndRender()"><i class="ti ti-refresh" style="vertical-align:-2px"></i> Generar mensajes personalizados</button>
-  <div class="gen-ok" id="gen-ok">✅ ¡Mensajes generados! Revisa cada pestaña abajo.</div>
+  <button class="go" onclick="generar()">Generar mensajes personalizados</button>
+  <div class="ok" id="ok">Mensajes listos. Elige el momento de la conversación en el panel de la izquierda.</div>
 
-  <div id="res-section" style="display:none">
-    <div class="res-grid">
-      <div class="res-card"><div class="res-lbl">Precio del lote</div><div class="res-val" id="r-precio">—</div></div>
-      <div class="res-card"><div class="res-lbl">Inicial</div><div class="res-val" id="r-ini">—</div></div>
-      <div class="res-card"><div class="res-lbl">Cuota mensual</div><div class="res-val" id="r-cuota">—</div></div>
-    </div>
+  <div class="res" id="res" style="display:none">
+    <div class="res-card"><div class="res-lbl">Precio del lote</div><div class="res-val" id="r-precio">—</div><div class="res-sub" id="r-m2">—</div></div>
+    <div class="res-card"><div class="res-lbl">Cuota inicial</div><div class="res-val" id="r-ini">—</div><div class="res-sub" id="r-inipct">—</div></div>
+    <div class="res-card"><div class="res-lbl">Saldo a financiar</div><div class="res-val" id="r-saldo">—</div><div class="res-sub">tras la inicial</div></div>
+    <div class="res-card"><div class="res-lbl">Cuota mensual</div><div class="res-val" id="r-cuota">—</div><div class="res-sub" id="r-plazo">—</div></div>
   </div>
 </div>
 
-<div class="tabs-wrap" id="tabs-wrap" style="display:none">
-  <div class="tabs-header">
-    <button class="tab-btn active" onclick="showTab('t1',this)">1. Primer contacto</button>
-    <button class="tab-btn" onclick="showTab('t17',this)">2. Ficha proyecto</button>
-    <button class="tab-btn" onclick="showTab('t18',this)">3. ¿Cuál me conviene?</button>
-    <button class="tab-btn" onclick="showTab('t2',this)">4. Docs y confianza</button>
-    <button class="tab-btn" onclick="showTab('t3',this)">5. Simulación</button>
-    <button class="tab-btn" onclick="showTab('t4',this)">6. Invit. visita</button>
-    <button class="tab-btn" onclick="showTab('t5',this)">7. Conf. cita</button>
-    <button class="tab-btn" onclick="showTab('t6',this)">8. Post-visita</button>
-    <button class="tab-btn" onclick="showTab('t7',this)">9. Post-videollamada</button>
-    <button class="tab-btn" onclick="showTab('t8',this)">10. En duda 💬</button>
-    <button class="tab-btn" onclick="showTab('t9',this)">11. Reactivación</button>
-    <button class="tab-btn" onclick="showTab('t10',this)">12. Prueba social</button>
-    <button class="tab-btn" onclick="showTab('t11',this)">13. Pend. depósito</button>
-    <button class="tab-btn" onclick="showTab('t14',this)">14. Separación</button>
-    <button class="tab-btn" onclick="showTab('t12',this)">15. Cierre urgencia</button>
-    <button class="tab-btn" onclick="showTab('t15',this)">16. Post-depósito 🎉</button>
-    <button class="tab-btn" onclick="showTab('t16',this)">17. Felicitaciones 🏡</button>
+<div id="pre" class="empty"><b>Aún no hay mensajes</b>Completa los datos de arriba y pulsa «Generar mensajes personalizados».</div>
+
+<div class="work" id="work" style="display:none">
+  <div class="rail">
+    <div class="rail-h">Momento de la conversación</div>
+    <div class="nav" id="nav"></div>
   </div>
-  <div class="tabs-body">
-
-    <div class="tab-panel active" id="t1">
-      <div class="tip"><i class="ti ti-bulb"></i><b>ATENCIÓN + INTERÉS</b> — Primer contacto en la primera hora. Transparencia, seguridad jurídica y visita sin compromiso.</div>
-      <div class="aida-bar"><span class="aida-tag aida-A">ATENCIÓN</span><span class="aida-tag aida-I">INTERÉS</span></div>
-      <div class="msg-card" id="card-m1">
-        <div class="msg-hdr"><div class="msg-num">1</div><div class="msg-meta"><div class="msg-name">Primer contacto</div><div class="msg-when">Día 1 — dentro de la primera hora de que muestre interés</div></div><span class="pill pill-green">Apertura</span></div>
-        <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
-        <div class="bubble"><p class="ver-short" id="m1_s" style="display:block"></p><p class="ver-long" id="m1_l" style="display:none"></p></div>
-        <button class="copy-btn" onclick="copyVer('m1')"><i class="ti ti-copy"></i> Copiar mensaje</button>
-      </div>
-    </div>
-
-    <div class="tab-panel" id="t17">
-      <div class="tip"><i class="ti ti-bulb"></i><b>INTERÉS + DESEO</b> — Ficha completa del proyecto: atributos, ubicación, infraestructura y beneficios. Sin cotización específica.</div>
-      <div class="aida-bar"><span class="aida-tag aida-I">INTERÉS</span><span class="aida-tag aida-D">DESEO</span></div>
-      <div class="msg-card" id="card-m17">
-        <div class="msg-hdr"><div class="msg-num">2</div><div class="msg-meta"><div class="msg-name">Ficha completa del proyecto</div><div class="msg-when">Cuando preguntan "¿cómo es el proyecto?" o piden más información</div></div><span class="pill pill-blue">Ficha proyecto</span></div>
-        <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
-        <div class="bubble"><p class="ver-short" id="m17_s" style="display:block"></p><p class="ver-long" id="m17_l" style="display:none"></p></div>
-        <button class="copy-btn" onclick="copyVer('m17')"><i class="ti ti-copy"></i> Copiar mensaje</button>
-      </div>
-    </div>
-
-    <div class="tab-panel" id="t18">
-      <div class="tip"><i class="ti ti-bulb"></i><b>INTERÉS</b> — Cuando el prospecto no sabe cuál de los dos proyectos le conviene. Compara producto, uso y precio de entrada sin desmerecer ninguno.</div>
-      <div class="aida-bar"><span class="aida-tag aida-I">INTERÉS</span><span class="aida-tag aida-D">DESEO</span></div>
-      <div class="msg-card" id="card-m18">
-        <div class="msg-hdr"><div class="msg-num">3</div><div class="msg-meta"><div class="msg-name">Comparativa Puerta del Mar vs. Brisas de Naylamp</div><div class="msg-when">Cuando dice "¿cuál me conviene?" o consulta por ambos</div></div><span class="pill pill-blue">Comparativa</span></div>
-        <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
-        <div class="bubble"><p class="ver-short" id="m18_s" style="display:block"></p><p class="ver-long" id="m18_l" style="display:none"></p></div>
-        <button class="copy-btn" onclick="copyVer('m18')"><i class="ti ti-copy"></i> Copiar mensaje</button>
-      </div>
-    </div>
-
-    <div class="tab-panel" id="t2">
-      <div class="tip"><i class="ti ti-bulb"></i><b>INTERÉS</b> — Documentos reales según el proyecto. Genera confianza sin textos de muestra que olvidar borrar.</div>
-      <div class="aida-bar"><span class="aida-tag aida-I">INTERÉS</span></div>
-      <div class="msg-card" id="card-m2">
-        <div class="msg-hdr"><div class="msg-num">3</div><div class="msg-meta"><div class="msg-name">Documentos de respaldo</div><div class="msg-when">Día 1 — tras respuesta positiva</div></div><span class="pill pill-trust">Confianza</span></div>
-        <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
-        <div class="bubble"><p class="ver-short" id="m2_s" style="display:block"></p><p class="ver-long" id="m2_l" style="display:none"></p></div>
-        <button class="copy-btn" onclick="copyVer('m2')"><i class="ti ti-copy"></i> Copiar mensaje</button>
-      </div>
-    </div>
-
-    <div class="tab-panel" id="t3">
-      <div class="tip"><i class="ti ti-bulb"></i><b>INTERÉS + DESEO</b> — Simulación con números reales del lote, campaña de fraccionamiento de inicial y cuota con.</div>
-      <div class="aida-bar"><span class="aida-tag aida-I">INTERÉS</span><span class="aida-tag aida-D">DESEO</span></div>
-      <div class="msg-card" id="card-m3">
-        <div class="msg-hdr"><div class="msg-num">4</div><div class="msg-meta"><div class="msg-name">Simulación financiera personalizada</div><div class="msg-when">Día 2 — después de mostrar interés inicial</div></div><span class="pill pill-blue">Financiero</span></div>
-        <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
-        <div class="bubble"><p class="ver-short" id="m3_s" style="display:block"></p><p class="ver-long" id="m3_l" style="display:none"></p></div>
-        <button class="copy-btn" onclick="copyVer('m3')"><i class="ti ti-copy"></i> Copiar mensaje</button>
-      </div>
-    </div>
-
-    <div class="tab-panel" id="t4">
-      <div class="tip"><i class="ti ti-bulb"></i><b>DESEO + ACCIÓN</b> — El terreno vende solo cuando el prospecto lo ve. Movilidad propia sin costo.</div>
-      <div class="aida-bar"><span class="aida-tag aida-D">DESEO</span><span class="aida-tag aida-Ac">ACCIÓN</span></div>
-      <div class="msg-card" id="card-m4">
-        <div class="msg-hdr"><div class="msg-num">5</div><div class="msg-meta"><div class="msg-name">Invitación a visita guiada</div><div class="msg-when">Día 3–4</div></div><span class="pill pill-green">Visita</span></div>
-        <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
-        <div class="bubble"><p class="ver-short" id="m4_s" style="display:block"></p><p class="ver-long" id="m4_l" style="display:none"></p></div>
-        <button class="copy-btn" onclick="copyVer('m4')"><i class="ti ti-copy"></i> Copiar mensaje</button>
-      </div>
-    </div>
-
-    <div class="tab-panel" id="t5">
-      <div class="tip"><i class="ti ti-bulb"></i><b>ACCIÓN</b> — Prospecto con cita agendada: mensaje de urgencia + motivación (6A), confirmación día anterior (6B), recordatorio día de visita (6C).</div>
-      <div class="aida-bar"><span class="aida-tag aida-Ac">ACCIÓN</span></div>
-      <div class="msg-card" id="card-m5pre">
-        <div class="msg-hdr"><div class="msg-num">6A</div><div class="msg-meta"><div class="msg-name">Pre-visita — urgencia + motivación</div><div class="msg-when">Al agendar la cita o 1–2 días antes</div></div><span class="pill pill-teal">Pre-visita</span></div>
-        <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
-        <div class="bubble"><p class="ver-short" id="m5pre_s" style="display:block"></p><p class="ver-long" id="m5pre_l" style="display:none"></p></div>
-        <button class="copy-btn" onclick="copyVer('m5pre')"><i class="ti ti-copy"></i> Copiar mensaje</button>
-      </div>
-      <div class="msg-card" id="card-m5a">
-        <div class="msg-hdr"><div class="msg-num">6B</div><div class="msg-meta"><div class="msg-name">Confirmación de cita (día anterior)</div><div class="msg-when">24 horas antes de la visita</div></div><span class="pill pill-teal">Pre-visita</span></div>
-        <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
-        <div class="bubble"><p class="ver-short" id="m5a_s" style="display:block"></p><p class="ver-long" id="m5a_l" style="display:none"></p></div>
-        <button class="copy-btn" onclick="copyVer('m5a')"><i class="ti ti-copy"></i> Copiar mensaje</button>
-      </div>
-      <div class="msg-card" id="card-m5b">
-        <div class="msg-hdr"><div class="msg-num">6C</div><div class="msg-meta"><div class="msg-name">Recordatorio día de visita</div><div class="msg-when">Mañana del día de la visita (2–3 h antes)</div></div><span class="pill pill-teal">Pre-visita</span></div>
-        <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
-        <div class="bubble"><p class="ver-short" id="m5b_s" style="display:block"></p><p class="ver-long" id="m5b_l" style="display:none"></p></div>
-        <button class="copy-btn" onclick="copyVer('m5b')"><i class="ti ti-copy"></i> Copiar mensaje</button>
-      </div>
-    </div>
-
-    <div class="tab-panel" id="t6">
-      <div class="tip"><i class="ti ti-bulb"></i><b>DESEO + ACCIÓN</b> — Prospecto que ya visitó. Máxima temperatura — actuar en 24 h.</div>
-      <div class="aida-bar"><span class="aida-tag aida-D">DESEO</span><span class="aida-tag aida-Ac">ACCIÓN</span></div>
-      <div class="msg-card" id="card-m6">
-        <div class="msg-hdr"><div class="msg-num">7</div><div class="msg-meta"><div class="msg-name">Seguimiento post-visita</div><div class="msg-when">Máximo 24 horas después de la visita</div></div><span class="pill pill-orange">Post-visita</span></div>
-        <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
-        <div class="bubble"><p class="ver-short" id="m6_s" style="display:block"></p><p class="ver-long" id="m6_l" style="display:none"></p></div>
-        <button class="copy-btn" onclick="copyVer('m6')"><i class="ti ti-copy"></i> Copiar mensaje</button>
-      </div>
-    </div>
-
-    <div class="tab-panel" id="t7">
-      <div class="tip"><i class="ti ti-bulb"></i><b>DESEO + ACCIÓN</b> — Post-videollamada. Reforzar lo visto y proponer visita presencial.</div>
-      <div class="aida-bar"><span class="aida-tag aida-D">DESEO</span><span class="aida-tag aida-Ac">ACCIÓN</span></div>
-      <div class="msg-card" id="card-m7">
-        <div class="msg-hdr"><div class="msg-num">8</div><div class="msg-meta"><div class="msg-name">Seguimiento post-videollamada</div><div class="msg-when">Horas después de la videollamada</div></div><span class="pill pill-blue">Post-videollamada</span></div>
-        <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
-        <div class="bubble"><p class="ver-short" id="m7_s" style="display:block"></p><p class="ver-long" id="m7_l" style="display:none"></p></div>
-        <button class="copy-btn" onclick="copyVer('m7')"><i class="ti ti-copy"></i> Copiar mensaje</button>
-      </div>
-    </div>
-
-    <div class="tab-panel" id="t8">
-      <div class="tip"><i class="ti ti-bulb"></i><b>DESEO</b> — Selecciona el tipo de duda del prospecto para la respuesta más precisa.</div>
-      <div class="sub-tabs-header">
-        <button class="sub-tab-btn active" onclick="showSub('sd1',this)">💰 Precio</button>
-        <button class="sub-tab-btn" onclick="showSub('sd2',this)">📆 Cuota</button>
-        <button class="sub-tab-btn" onclick="showSub('sd3',this)">📍 Ubicación</button>
-        <button class="sub-tab-btn" onclick="showSub('sd4',this)">📄 Documentos</button>
-        <button class="sub-tab-btn" onclick="showSub('sd5',this)">👨‍👩‍👧 Familia</button>
-        <button class="sub-tab-btn" onclick="showSub('sd6',this)">⏳ No es momento</button>
-        <button class="sub-tab-btn" onclick="showSub('sd7',this)">🏦 Financiamiento</button>
-        <button class="sub-tab-btn" onclick="showSub('sd8',this)">💸 Objeción precio</button>
-      </div>
-      <div class="sub-panel active" id="sd1">
-        <div class="msg-card" id="card-m8a"><div class="msg-hdr"><div class="msg-num">9A</div><div class="msg-meta"><div class="msg-name">Duda: el precio le parece alto</div><div class="msg-when">Cuando dice "está muy caro"</div></div><span class="pill pill-gray">Duda · Precio</span></div>
-        <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
-        <div class="bubble"><p class="ver-short" id="m8a_s" style="display:block"></p><p class="ver-long" id="m8a_l" style="display:none"></p></div>
-        <button class="copy-btn" onclick="copyVer('m8a')"><i class="ti ti-copy"></i> Copiar mensaje</button></div>
-      </div>
-      <div class="sub-panel" id="sd2">
-        <div class="msg-card" id="card-m8b"><div class="msg-hdr"><div class="msg-num">9B</div><div class="msg-meta"><div class="msg-name">Duda: la cuota mensual le preocupa</div><div class="msg-when">Cuando dice "no sé si puedo pagar"</div></div><span class="pill pill-gray">Duda · Cuota</span></div>
-        <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
-        <div class="bubble"><p class="ver-short" id="m8b_s" style="display:block"></p><p class="ver-long" id="m8b_l" style="display:none"></p></div>
-        <button class="copy-btn" onclick="copyVer('m8b')"><i class="ti ti-copy"></i> Copiar mensaje</button></div>
-      </div>
-      <div class="sub-panel" id="sd3">
-        <div class="msg-card" id="card-m8c"><div class="msg-hdr"><div class="msg-num">9C</div><div class="msg-meta"><div class="msg-name">Duda: le preocupa la ubicación</div><div class="msg-when">Cuando dice "no conozco la zona" o "está lejos"</div></div><span class="pill pill-gray">Duda · Ubicación</span></div>
-        <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
-        <div class="bubble"><p class="ver-short" id="m8c_s" style="display:block"></p><p class="ver-long" id="m8c_l" style="display:none"></p></div>
-        <button class="copy-btn" onclick="copyVer('m8c')"><i class="ti ti-copy"></i> Copiar mensaje</button></div>
-      </div>
-      <div class="sub-panel" id="sd4">
-        <div class="msg-card" id="card-m8d"><div class="msg-hdr"><div class="msg-num">9D</div><div class="msg-meta"><div class="msg-name">Duda: desconfía de la legalidad</div><div class="msg-when">Cuando dice "¿cómo sé que es legal?"</div></div><span class="pill pill-gray">Duda · Documentos</span></div>
-        <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
-        <div class="bubble"><p class="ver-short" id="m8d_s" style="display:block"></p><p class="ver-long" id="m8d_l" style="display:none"></p></div>
-        <button class="copy-btn" onclick="copyVer('m8d')"><i class="ti ti-copy"></i> Copiar mensaje</button></div>
-      </div>
-      <div class="sub-panel" id="sd5">
-        <div class="msg-card" id="card-m8e"><div class="msg-hdr"><div class="msg-num">9E</div><div class="msg-meta"><div class="msg-name">Duda: necesita consultarlo con su familia</div><div class="msg-when">Cuando dice "tengo que hablarlo con mi pareja"</div></div><span class="pill pill-gray">Duda · Familia</span></div>
-        <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
-        <div class="bubble"><p class="ver-short" id="m8e_s" style="display:block"></p><p class="ver-long" id="m8e_l" style="display:none"></p></div>
-        <button class="copy-btn" onclick="copyVer('m8e')"><i class="ti ti-copy"></i> Copiar mensaje</button></div>
-      </div>
-      <div class="sub-panel" id="sd6">
-        <div class="msg-card" id="card-m8f"><div class="msg-hdr"><div class="msg-num">9F</div><div class="msg-meta"><div class="msg-name">Duda: dice que no es el momento</div><div class="msg-when">Cuando dice "ahorita no, quizás después"</div></div><span class="pill pill-gray">Duda · Timing</span></div>
-        <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
-        <div class="bubble"><p class="ver-short" id="m8f_s" style="display:block"></p><p class="ver-long" id="m8f_l" style="display:none"></p></div>
-        <button class="copy-btn" onclick="copyVer('m8f')"><i class="ti ti-copy"></i> Copiar mensaje</button></div>
-      </div>
-      <div class="sub-panel" id="sd7">
-        <div class="msg-card" id="card-m8g"><div class="msg-hdr"><div class="msg-num">9G</div><div class="msg-meta"><div class="msg-name">Duda: no tiene el capital completo / crédito</div><div class="msg-when">Cuando dice "no cuento con todo el dinero"</div></div><span class="pill pill-gray">Duda · Financiamiento</span></div>
-        <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
-        <div class="bubble"><p class="ver-short" id="m8g_s" style="display:block"></p><p class="ver-long" id="m8g_l" style="display:none"></p></div>
-        <button class="copy-btn" onclick="copyVer('m8g')"><i class="ti ti-copy"></i> Copiar mensaje</button></div>
-      </div>
-      <div class="sub-panel" id="sd8">
-        <div class="msg-card" id="card-m8h"><div class="msg-hdr"><div class="msg-num">9H</div><div class="msg-meta"><div class="msg-name">Duda: objeta que sigue siendo caro</div><div class="msg-when">Cuando compara con opciones informales</div></div><span class="pill pill-gray">Duda · Objeción precio</span></div>
-        <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
-        <div class="bubble"><p class="ver-short" id="m8h_s" style="display:block"></p><p class="ver-long" id="m8h_l" style="display:none"></p></div>
-        <button class="copy-btn" onclick="copyVer('m8h')"><i class="ti ti-copy"></i> Copiar mensaje</button></div>
-      </div>
-    </div>
-
-    <div class="tab-panel" id="t9">
-      <div class="tip"><i class="ti ti-bulb"></i><b>ATENCIÓN + DESEO</b> — Reactivación diferenciada por proyecto: PDM → lotes independizados y avance de obra; BDN → avance del área social y precio de lista.</div>
-      <div class="aida-bar"><span class="aida-tag aida-A">ATENCIÓN</span><span class="aida-tag aida-D">DESEO</span></div>
-      <div class="msg-card" id="card-m9">
-        <div class="msg-hdr"><div class="msg-num">10</div><div class="msg-meta"><div class="msg-name">Reactivación — prospecto frío</div><div class="msg-when">5–7 días sin respuesta</div></div><span class="pill pill-red">Reactivación</span></div>
-        <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
-        <div class="bubble"><p class="ver-short" id="m9_s" style="display:block"></p><p class="ver-long" id="m9_l" style="display:none"></p></div>
-        <button class="copy-btn" onclick="copyVer('m9')"><i class="ti ti-copy"></i> Copiar mensaje</button>
-      </div>
-    </div>
-
-    <div class="tab-panel" id="t10">
-      <div class="tip"><i class="ti ti-bulb"></i><b>DESEO + ACCIÓN</b> — Prueba social con voucher de venta real. Lo que otros lograron convierte mejor que cualquier argumento.</div>
-      <div class="aida-bar"><span class="aida-tag aida-D">DESEO</span><span class="aida-tag aida-Ac">ACCIÓN</span></div>
-      <div class="tip" style="background:#fff5f5;border-left:3px solid #e24b4a"><i class="ti ti-alert-triangle"></i> <b>Solo hay testimonios de clientes autorizados en Brisas de Naylamp y Santa Lucía.</b> En Puerta del Mar usa vouchers de venta real o fotos del avance de obra — nunca la imagen de un cliente sin su autorización.</div>
-      <div class="msg-card" id="card-m10">
-        <div class="msg-hdr"><div class="msg-num">11</div><div class="msg-meta"><div class="msg-name">Prueba social — voucher de venta real</div><div class="msg-when">Cuando el prospecto necesita validación externa</div></div><span class="pill pill-trust">Prueba social</span></div>
-        <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
-        <div class="bubble"><p class="ver-short" id="m10_s" style="display:block"></p><p class="ver-long" id="m10_l" style="display:none"></p></div>
-        <button class="copy-btn" onclick="copyVer('m10')"><i class="ti ti-copy"></i> Copiar mensaje</button>
-      </div>
-    </div>
-
-    <div class="tab-panel" id="t11">
-      <div class="tip"><i class="ti ti-bulb"></i><b>ACCIÓN</b> — Prospecto que quedó en depositar pero no lo ha hecho. Cuentas bancarias listas.</div>
-      <div class="aida-bar"><span class="aida-tag aida-Ac">ACCIÓN</span></div>
-      <div class="msg-card" id="card-m11">
-        <div class="msg-hdr"><div class="msg-num">12</div><div class="msg-meta"><div class="msg-name">Seguimiento — pendiente depósito</div><div class="msg-when">1–2 días después del acuerdo verbal</div></div><span class="pill pill-orange">Pend. depósito</span></div>
-        <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
-        <div class="bubble"><p class="ver-short" id="m11_s" style="display:block"></p><p class="ver-long" id="m11_l" style="display:none"></p></div>
-        <button class="copy-btn" onclick="copyVer('m11')"><i class="ti ti-copy"></i> Copiar mensaje</button>
-      </div>
-    </div>
-
-    <div class="tab-panel" id="t14">
-      <div class="tip"><i class="ti ti-bulb"></i><b>ACCIÓN pura</b> — Separación S/ 1,500. Pasos claros, cuentas bancarias y fraccionamiento de inicial incluido.</div>
-      <div class="aida-bar"><span class="aida-tag aida-Ac">ACCIÓN</span></div>
-      <div class="msg-card" id="card-m14">
-        <div class="msg-hdr"><div class="msg-num">13</div><div class="msg-meta"><div class="msg-name">Propuesta de separación</div><div class="msg-when">Cuando el prospecto dice "me interesa" o muestra señales de compra</div></div><span class="pill pill-orange">Cierre separación</span></div>
-        <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
-        <div class="bubble"><p class="ver-short" id="m14_s" style="display:block"></p><p class="ver-long" id="m14_l" style="display:none"></p></div>
-        <button class="copy-btn" onclick="copyVer('m14')"><i class="ti ti-copy"></i> Copiar mensaje</button>
-      </div>
-    </div>
-
-    <div class="tab-panel" id="t12">
-      <div class="tip"><i class="ti ti-bulb"></i><b>ATENCIÓN + ACCIÓN</b> — Urgencia real diferenciada por proyecto. Solo usar cuando sea verdad.</div>
-      <div class="aida-bar"><span class="aida-tag aida-A">ATENCIÓN</span><span class="aida-tag aida-Ac">ACCIÓN</span></div>
-      <div class="msg-card" id="card-m12">
-        <div class="msg-hdr"><div class="msg-num">14</div><div class="msg-meta"><div class="msg-name">Cierre con urgencia real</div><div class="msg-when">Cuando hay riesgo real de que el precio suba o el lote se venda</div></div><span class="pill pill-red">Urgencia</span></div>
-        <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
-        <div class="bubble"><p class="ver-short" id="m12_s" style="display:block"></p><p class="ver-long" id="m12_l" style="display:none"></p></div>
-        <button class="copy-btn" onclick="copyVer('m12')"><i class="ti ti-copy"></i> Copiar mensaje</button>
-      </div>
-    </div>
-
-    <div class="tab-panel" id="t15">
-      <div class="tip"><i class="ti ti-bulb"></i><b>POST-DEPÓSITO</b> — Confirmar recepción y solicitar datos para el contrato. Notaría Rivas.</div>
-      <div class="aida-bar"><span class="aida-tag aida-Ac">POST-DEPÓSITO</span></div>
-      <div class="msg-card" id="card-m15a">
-        <div class="msg-hdr"><div class="msg-num">15A</div><div class="msg-meta"><div class="msg-name">Confirmación de depósito recibido</div><div class="msg-when">Inmediatamente después de recibir el voucher</div></div><span class="pill pill-teal">Post-depósito</span></div>
-        <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
-        <div class="bubble"><p class="ver-short" id="m15a_s" style="display:block"></p><p class="ver-long" id="m15a_l" style="display:none"></p></div>
-        <button class="copy-btn" onclick="copyVer('m15a')"><i class="ti ti-copy"></i> Copiar mensaje</button>
-      </div>
-      <div class="msg-card" id="card-m15b">
-        <div class="msg-hdr"><div class="msg-num">15B</div><div class="msg-meta"><div class="msg-name">Solicitud de datos para el contrato</div><div class="msg-when">Justo después del mensaje 15A</div></div><span class="pill pill-teal">Datos contrato</span></div>
-        <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
-        <div class="bubble"><p class="ver-short" id="m15b_s" style="display:block"></p><p class="ver-long" id="m15b_l" style="display:none"></p></div>
-        <button class="copy-btn" onclick="copyVer('m15b')"><i class="ti ti-copy"></i> Copiar mensaje</button>
-      </div>
-    </div>
-
-    <div class="tab-panel" id="t16">
-      <div class="tip"><i class="ti ti-bulb"></i><b>POST-VENTA</b> — Felicitaciones al nuevo propietario. Refuerza la decisión y genera referidos.</div>
-      <div class="aida-bar"><span class="aida-tag aida-Ac">POST-VENTA</span></div>
-      <div class="msg-card" id="card-m16">
-        <div class="msg-hdr"><div class="msg-num">16</div><div class="msg-meta"><div class="msg-name">Felicitaciones al nuevo propietario</div><div class="msg-when">Después de firmado el contrato</div></div><span class="pill pill-teal">Felicitaciones</span></div>
-        <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
-        <div class="bubble"><p class="ver-short" id="m16_s" style="display:block"></p><p class="ver-long" id="m16_l" style="display:none"></p></div>
-        <button class="copy-btn" onclick="copyVer('m16')"><i class="ti ti-copy"></i> Copiar mensaje</button>
-      </div>
-    </div>
-
-  </div>
+  <div class="stage" id="stage"></div>
 </div>
-</div>
+
+<footer>
+  <b>Portada Blanca Constructora &amp; Inmobiliaria</b> · Cl. Izaga N°778, Chiclayo · Cl. Bolívar N°306, Ferreñafe<br>
+  932 543 587 / 932 475 864 · «La puerta de ingreso a tu felicidad»
+</footer>
+</main>
 
 <script>
-// ─── PRICE DATA ───────────────────────────────────────────────────────────────
-var PRECIOS={
-  pdm:[
-    {lote:'D1',area:108,vista:'ESQUINA',precio:41998},{lote:'D2',area:108,vista:'CALLE',precio:41998},
-    {lote:'D3',area:108,vista:'CALLE',precio:41998},{lote:'D4',area:108,vista:'CALLE',precio:41998},
-    {lote:'E9',area:128.8,vista:'ESQUINA',precio:52283},{lote:'G8',area:90,vista:'CALLE',precio:33489.5},
-    {lote:'G9',area:90,vista:'CALLE',precio:33489.5},{lote:'G21',area:90,vista:'CALLE',precio:33489.5},
-    {lote:'G22',area:90,vista:'CALLE',precio:33489.5},{lote:'H1',area:112.5,vista:'ESQUINA',precio:36558.5},
-    {lote:'H2',area:90,vista:'CALLE',precio:28050},{lote:'H3',area:90,vista:'CALLE',precio:28050},
-    {lote:'H4',area:90,vista:'CALLE',precio:28050},{lote:'H5',area:90,vista:'CALLE',precio:28050},
-    {lote:'H6',area:90,vista:'CALLE',precio:28050},{lote:'H8',area:90,vista:'CALLE',precio:28050},
-    {lote:'H18',area:90,vista:'CALLE',precio:28050},{lote:'H19',area:90,vista:'CALLE',precio:28050},
-    {lote:'H20',area:90,vista:'CALLE',precio:28050},{lote:'H21',area:90,vista:'CALLE',precio:28050},
-    {lote:'H22',area:90,vista:'CALLE',precio:28050},{lote:'H23',area:90,vista:'CALLE',precio:28050},
-    {lote:'H24',area:90,vista:'CALLE',precio:28050},{lote:'H25',area:90,vista:'CALLE',precio:28050},
-    {lote:'H26',area:90,vista:'CALLE',precio:28050},{lote:'H27',area:90,vista:'CALLE',precio:28050},
-    {lote:'H28',area:90,vista:'CALLE',precio:28050},{lote:'H29',area:112.5,vista:'ESQUINA',precio:36558.5},
-    {lote:'I4',area:108,vista:'CALLE',precio:33643.5},{lote:'I5',area:108,vista:'CALLE',precio:33643.5},
-    {lote:'I6',area:108,vista:'CALLE',precio:33643.5},{lote:'I7',area:108,vista:'CALLE',precio:33643.5},
-    {lote:'I8',area:108,vista:'CALLE',precio:33643.5},{lote:'I9',area:108,vista:'CALLE',precio:33643.5},
-    {lote:'I11',area:108,vista:'PARQUE',precio:35128.5},{lote:'I12',area:108,vista:'PARQUE',precio:35128.5},
-    {lote:'I13',area:108,vista:'PARQUE',precio:35128.5},{lote:'I14',area:108,vista:'ESQUINA',precio:36107.5},
-    {lote:'J2',area:96.6,vista:'CALLE',precio:30090.5},{lote:'J3',area:96.6,vista:'ESQUINA',precio:32961.5},
-    {lote:'J6',area:96.6,vista:'CALLE',precio:30090.5},{lote:'K1',area:129.4,vista:'ESQUINA',precio:44880},
-    {lote:'K2',area:108,vista:'CALLE',precio:33643.5},{lote:'K3',area:108,vista:'CALLE',precio:33643.5},
-    {lote:'K4',area:108,vista:'PARQUE',precio:36272.5},{lote:'K5',area:108,vista:'PARQUE',precio:36272.5},
-    {lote:'K6',area:108,vista:'PARQUE',precio:36272.5},{lote:'K7',area:108,vista:'PARQUE',precio:36272.5},
-    {lote:'K8',area:108,vista:'PARQUE',precio:36272.5},{lote:'K9',area:108,vista:'CALLE',precio:35128.5},
-    {lote:'K10',area:108,vista:'CALLE',precio:35128.5},{lote:'K11',area:108,vista:'CALLE',precio:35128.5},
-    {lote:'K12',area:108,vista:'CALLE',precio:35128.5},{lote:'K13',area:108,vista:'CALLE',precio:35128.5},
-    {lote:'K14',area:108,vista:'CALLE',precio:35128.5},{lote:'K15',area:108,vista:'CALLE',precio:35128.5},
-    {lote:'K16',area:108,vista:'CALLE',precio:35128.5},{lote:'K17',area:108,vista:'CALLE',precio:35128.5},
-    {lote:'K18',area:108,vista:'CALLE',precio:35128.5},{lote:'K19',area:108,vista:'CALLE',precio:35128.5},
-    {lote:'K20',area:108,vista:'CALLE',precio:35128.5},{lote:'K21',area:108,vista:'CALLE',precio:35128.5},
-    {lote:'K22',area:108,vista:'CALLE',precio:35128.5},{lote:'K23',area:135,vista:'ESQUINA',precio:43719.5},
-    {lote:'L2',area:120,vista:'PARQUE',precio:38945.5},{lote:'L3',area:120,vista:'PARQUE',precio:38945.5},
-    {lote:'L4',area:120,vista:'PARQUE',precio:38945.5},{lote:'L5',area:120,vista:'PARQUE',precio:38945.5},
-    {lote:'L6',area:120,vista:'PARQUE',precio:38945.5},{lote:'L8',area:103.2,vista:'CALLE',precio:32147.5},
-    {lote:'L9',area:103.2,vista:'CALLE',precio:32147.5},{lote:'L10',area:103.2,vista:'CALLE',precio:32147.5},
-    {lote:'L11',area:103.2,vista:'CALLE',precio:32147.5},{lote:'L12',area:137.6,vista:'ESQUINA',precio:46002},
-    {lote:'L13',area:120,vista:'CALLE',precio:37378},{lote:'L14',area:120,vista:'CALLE',precio:37378},
-    {lote:'L15',area:120,vista:'CALLE',precio:37378},{lote:'L16',area:120,vista:'CALLE',precio:37378},
-    {lote:'L17',area:120,vista:'CALLE',precio:37378},{lote:'L18',area:120,vista:'ESQUINA',precio:40216},
-    {lote:'L19',area:90,vista:'CALLE',precio:28050},{lote:'L20',area:90,vista:'CALLE',precio:28050},
-    {lote:'L21',area:90,vista:'CALLE',precio:28050},{lote:'M1',area:108,vista:'ESQUINA',precio:35128.5},
-    {lote:'M2',area:108,vista:'CALLE',precio:33643.5},{lote:'M3',area:108,vista:'CALLE',precio:33643.5},
-    {lote:'M4',area:108,vista:'CALLE',precio:33643.5},{lote:'M5',area:108,vista:'CALLE',precio:33643.5},
-    {lote:'M6',area:108,vista:'CALLE',precio:33643.5},{lote:'M7',area:108,vista:'CALLE',precio:33643.5},
-    {lote:'M8',area:108,vista:'CALLE',precio:33643.5},{lote:'M9',area:216,vista:'CALLE',precio:67281.5},
-    {lote:'M12',area:133.65,vista:'ESQUINA',precio:44704},{lote:'M13',area:126.4,vista:'CALLE',precio:39374.5},
-    {lote:'M14',area:126.4,vista:'CALLE',precio:39374.5},{lote:'M15',area:133.65,vista:'ESQUINA',precio:43290.5}
-  ],
-  bdn:[
-    {lote:'A1',medidas:'15.05x20.36',area:305.5,obs:'CERCA AV INGRESO',precio:22760},
-    {lote:'A2',medidas:'15.55x19.68',area:300.8,obs:'CERCA AV INGRESO',precio:22408},
-    {lote:'A3',medidas:'15.00x20.81',area:303.7,obs:'CERCA AV INGRESO',precio:22625},
-    {lote:'A4',medidas:'15.00x20.81',area:320.5,obs:'CERCA AV INGRESO',precio:23880},
-    {lote:'A8',medidas:'13.48x25.30',area:310.0,obs:'',precio:22010},
-    {lote:'B2',medidas:'15.00x20.00',area:300,obs:'CERCA AV INGRESO',precio:22350},
-    {lote:'B3',medidas:'15.00x20.00',area:300,obs:'CERCA AV INGRESO',precio:22350},
-    {lote:'B4',medidas:'15.00x20.00',area:300,obs:'CERCA AV INGRESO',precio:22350},
-    {lote:'B8',medidas:'17.42x20.00',area:326.0,obs:'',precio:22818},
-    {lote:'B9',medidas:'15.45x20.00',area:355.4,obs:'',precio:24878},
-    {lote:'B10',medidas:'15.00x20.00',area:300,obs:'',precio:21600},
-    {lote:'B11',medidas:'15.00x20.00',area:300,obs:'',precio:21600},
-    {lote:'B13',medidas:'15.00x20.00',area:300,obs:'CERCA AV INGRESO',precio:22350},
-    {lote:'B14',medidas:'15.00x20.00',area:300,obs:'CERCA AV INGRESO',precio:22350},
-    {lote:'B15',medidas:'15.00x20.00',area:300,obs:'CERCA AV INGRESO',precio:22350},
-    {lote:'B16',medidas:'15.00x20.00',area:300,obs:'ESQUINA AV INGRESO',precio:22800},
-    {lote:'C3',medidas:'15.00x20.00',area:300,obs:'CERCA AV INGRESO',precio:21900},
-    {lote:'C6',medidas:'15.00x20.00',area:300,obs:'',precio:21600},
-    {lote:'C7',medidas:'15.00x20.00',area:300,obs:'',precio:21600},
-    {lote:'C8',medidas:'16.01x20.02',area:329.4,obs:'',precio:23060},
-    {lote:'C9',medidas:'14.79x16.84',area:308.2,obs:'',precio:21575},
-    {lote:'C10',medidas:'15.00x20.00',area:300,obs:'',precio:21600},
-    {lote:'C11',medidas:'15.00x20.00',area:300,obs:'',precio:21600},
-    {lote:'C12',medidas:'15.00x20.00',area:300,obs:'',precio:21600},
-    {lote:'C14',medidas:'15.00x20.00',area:300,obs:'CERCA AV INGRESO',precio:21900},
-    {lote:'C15',medidas:'15.00x20.00',area:300,obs:'CERCA AV INGRESO',precio:21900},
-    {lote:'C16',medidas:'15.00x20.00',area:300,obs:'ESQUINA AV INGRESO',precio:22800},
-    {lote:'D1',medidas:'17.00x20.00',area:340,obs:'ESQUINA AV INGRESO',precio:25840},
-    {lote:'D2',medidas:'17.00x20.00',area:340,obs:'CERCA AV INGRESO',precio:24820},
-    {lote:'D3',medidas:'17.00x20.00',area:340,obs:'CERCA AV INGRESO',precio:24820},
-    {lote:'D4',medidas:'17.00x20.00',area:340,obs:'CERCA AV INGRESO',precio:24820},
-    {lote:'D5',medidas:'17.00x20.00',area:340,obs:'',precio:23800},
-    {lote:'D6',medidas:'17.00x20.00',area:340,obs:'',precio:23800},
-    {lote:'D7',medidas:'16.07x20.03',area:332.1,obs:'',precio:23247},
-    {lote:'D8',medidas:'14.98x20.00',area:310.7,obs:'',precio:21747},
-    {lote:'D9',medidas:'17.00x20.00',area:340,obs:'',precio:23800},
-    {lote:'D10',medidas:'17.00x20.00',area:340,obs:'',precio:23800},
-    {lote:'D11',medidas:'17.00x20.00',area:340,obs:'',precio:23800},
-    {lote:'D12',medidas:'17.00x20.00',area:340,obs:'',precio:23800},
-    {lote:'D13',medidas:'17.00x20.00',area:340,obs:'',precio:23800},
-    {lote:'D14',medidas:'17.00x20.00',area:340,obs:'ESQUINA AV INGRESO',precio:25840},
-    {lote:'E2',medidas:'18.50x20.26',area:347.1,obs:'',precio:19000},
-    {lote:'E3',medidas:'19.00x17.37',area:304.9,obs:'',precio:17000},
-    {lote:'F2',medidas:'15.20x20.40',area:301.5,obs:'',precio:17000},
-    {lote:'F3',medidas:'14.10x22.52',area:300.9,obs:'',precio:17000},
-    {lote:'F4',medidas:'13.00x24.74',area:307.3,obs:'',precio:22744},
-    {lote:'F5',medidas:'13.00x26.88',area:335.5,obs:'',precio:24993},
-    {lote:'F7',medidas:'13.00x26.89',area:343.9,obs:'',precio:25619}
-  ]
+const DATA={
+  bdn:{name:"Brisas de Naylamp",location:"Lambayeque",theme:"bdn",
+    lots:[
+      {id:"A2",area:300.79,obs:"CERCA AV INGRESO",usd:23632,pen:82712},
+      {id:"A3",area:303.66,obs:"CERCA AV INGRESO",usd:23872,pen:83552},
+      {id:"A4",area:320.52,obs:"CERCA AV INGRESO",usd:25283,pen:88488},
+      {id:"A8",area:309.97,obs:"—",usd:24098,pen:84340},
+      {id:"B4",area:300,obs:"CERCA AV INGRESO",usd:24058,pen:84200},
+      {id:"B8",area:325.96,obs:"—",usd:25612,pen:89639},
+      {id:"B9",area:355.39,obs:"—",usd:27822,pen:97376},
+      {id:"B10",area:300,obs:"—",usd:23486,pen:82200},
+      {id:"B11",area:300,obs:"—",usd:23486,pen:82200},
+      {id:"B13",area:300,obs:"CERCA AV INGRESO",usd:23486,pen:82200},
+      {id:"B14",area:300,obs:"CERCA AV INGRESO",usd:24058,pen:84200},
+      {id:"B16",area:300,obs:"ESQUINA AV INGRESO",usd:24200,pen:84700},
+      {id:"C6",area:300,obs:"—",usd:23629,pen:82700},
+      {id:"C7",area:300,obs:"—",usd:23629,pen:82700},
+      {id:"C8",area:329.38,obs:"—",usd:25747,pen:90112},
+      {id:"C9",area:308.2,obs:"—",usd:24133,pen:84465},
+      {id:"C10",area:300,obs:"—",usd:23629,pen:82700},
+      {id:"C11",area:300,obs:"—",usd:23629,pen:82700},
+      {id:"C12",area:300,obs:"—",usd:23629,pen:82700},
+      {id:"C14",area:300,obs:"B CERCA AV INGRESO",usd:23772,pen:83200},
+      {id:"C15",area:300,obs:"B CERCA AV INGRESO",usd:23772,pen:83200},
+      {id:"C16",area:300,obs:"ESQUINA AV INGRESO",usd:24200,pen:84700},
+      {id:"D1",area:340,obs:"ESQUINA AV INGRESO",usd:27403,pen:95910},
+      {id:"D2",area:340,obs:"B CERCA AV INGRESO",usd:26932,pen:94260},
+      {id:"D3",area:340,obs:"B CERCA AV INGRESO",usd:26932,pen:94260},
+      {id:"D4",area:340,obs:"B CERCA AV INGRESO",usd:26715,pen:93500},
+      {id:"D5",area:340,obs:"—",usd:26618,pen:93160},
+      {id:"D6",area:340,obs:"—",usd:26618,pen:93160},
+      {id:"D7",area:332.1,obs:"—",usd:26015,pen:91050},
+      {id:"D8",area:310.66,obs:"—",usd:24329,pen:85150},
+      {id:"D9",area:340,obs:"—",usd:26618,pen:93160},
+      {id:"D10",area:340,obs:"—",usd:26618,pen:93160},
+      {id:"D11",area:340,obs:"—",usd:26618,pen:93160},
+      {id:"D12",area:340,obs:"—",usd:26618,pen:93160},
+      {id:"D13",area:340,obs:"—",usd:26618,pen:93160},
+      {id:"D14",area:340,obs:"ESQUINA AV INGRESO",usd:27403,pen:95910},
+      {id:"E1",area:386.83,obs:"—",usd:30615,pen:107152},
+      {id:"E2",area:347.08,obs:"—",usd:27172,pen:95100},
+      {id:"E3",area:304.85,obs:"—",usd:23648,pen:82768},
+      {id:"F2",area:301.45,obs:"—",usd:24063,pen:84221},
+      {id:"F3",area:300.87,obs:"—",usd:24061,pen:84213},
+    ]},
+  pdm:{name:"Puerta del Mar",location:"Pimentel",theme:"pdm",
+    lots:[
+      {etapa:1,id:"A2",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"A3",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"A4",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"A5",area:105,vista:"Calle",frente:7,largo:15,usd:38950,pen:136325},
+      {etapa:1,id:"A13",area:120,vista:"Esquina",frente:8,largo:15,usd:45200,pen:158200},
+      {etapa:1,id:"A14",area:105,vista:"Calle",frente:7,largo:15,usd:38950,pen:136325},
+      {etapa:1,id:"A15",area:105,vista:"Calle",frente:7,largo:15,usd:38950,pen:136325},
+      {etapa:1,id:"A16",area:105,vista:"Calle",frente:7,largo:15,usd:38950,pen:136325},
+      {etapa:1,id:"A17",area:105,vista:"Calle",frente:7,largo:15,usd:38950,pen:136325},
+      {etapa:1,id:"A18",area:105,vista:"Calle",frente:7,largo:15,usd:38950,pen:136325},
+      {etapa:1,id:"A19",area:105,vista:"Calle",frente:7,largo:15,usd:38950,pen:136325},
+      {etapa:1,id:"A20",area:105,vista:"Calle",frente:7,largo:15,usd:38950,pen:136325},
+      {etapa:1,id:"A21",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"A22",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"A23",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"B3",area:108,vista:"Calle",frente:6,largo:18,usd:42000,pen:147000},
+      {etapa:1,id:"B4",area:108,vista:"Calle",frente:6,largo:18,usd:42000,pen:147000},
+      {etapa:1,id:"B5",area:108,vista:"Calle",frente:6,largo:18,usd:42000,pen:147000},
+      {etapa:1,id:"B6",area:108,vista:"Calle",frente:6,largo:18,usd:40040,pen:140140},
+      {etapa:1,id:"B7",area:108,vista:"Calle",frente:6,largo:18,usd:40040,pen:140140},
+      {etapa:1,id:"B8",area:108,vista:"Calle",frente:6,largo:18,usd:40040,pen:140140},
+      {etapa:1,id:"B9",area:108,vista:"Calle",frente:6,largo:18,usd:40040,pen:140140},
+      {etapa:1,id:"B12",area:108,vista:"Calle",frente:6,largo:18,usd:40040,pen:140140},
+      {etapa:1,id:"B13",area:108,vista:"Calle",frente:6,largo:18,usd:40040,pen:140140},
+      {etapa:1,id:"C1",area:112.5,vista:"Esquina",frente:7.5,largo:15,usd:45750,pen:160125},
+      {etapa:1,id:"C2",area:117,vista:"Calle",frente:6,largo:19.5,usd:41300,pen:144550},
+      {etapa:1,id:"C3",area:117,vista:"Calle",frente:6,largo:19.5,usd:41300,pen:144550},
+      {etapa:1,id:"C4",area:117,vista:"Calle",frente:6,largo:19.5,usd:41300,pen:144550},
+      {etapa:1,id:"C5",area:117,vista:"Calle",frente:6,largo:19.5,usd:41300,pen:144550},
+      {etapa:1,id:"C9",area:120,vista:"Parque",frente:6,largo:20,usd:43000,pen:150500},
+      {etapa:1,id:"C10",area:120,vista:"Parque",frente:6,largo:20,usd:43000,pen:150500},
+      {etapa:1,id:"C15",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"D1",area:108,vista:"Esquina",frente:6,largo:18,usd:43000,pen:150500},
+      {etapa:1,id:"D2",area:108,vista:"Calle",frente:6,largo:18,usd:42000,pen:147000},
+      {etapa:1,id:"D3",area:108,vista:"Calle",frente:6,largo:18,usd:42000,pen:147000},
+      {etapa:1,id:"D4",area:108,vista:"Calle",frente:6,largo:18,usd:42000,pen:147000},
+      {etapa:1,id:"D5",area:108,vista:"Calle",frente:6,largo:18,usd:42000,pen:147000},
+      {etapa:1,id:"D6",area:108,vista:"Calle",frente:6,largo:18,usd:42000,pen:147000},
+      {etapa:1,id:"D7",area:108,vista:"Calle",frente:6,largo:18,usd:42000,pen:147000},
+      {etapa:1,id:"D8",area:108,vista:"Calle",frente:6,largo:18,usd:42000,pen:147000},
+      {etapa:1,id:"D10",area:107,vista:"Parque",frente:6,largo:18,usd:43300,pen:151550},
+      {etapa:1,id:"D11",area:108,vista:"Parque",frente:6,largo:18,usd:43300,pen:151550},
+      {etapa:1,id:"D12",area:108,vista:"Parque",frente:6,largo:18,usd:43300,pen:151550},
+      {etapa:1,id:"E9",area:128.8,vista:"Esquina",frente:8,largo:16.1,usd:52000,pen:182000},
+      {etapa:1,id:"F3",area:117,vista:"Parque",frente:6.5,largo:18,usd:44680,pen:156380},
+      {etapa:1,id:"F4",area:108,vista:"Parque",frente:6,largo:18,usd:41250,pen:144375},
+      {etapa:1,id:"F5",area:108,vista:"Calle",frente:6,largo:18,usd:40040,pen:140140},
+      {etapa:1,id:"F6",area:108,vista:"Calle",frente:6,largo:18,usd:40040,pen:140140},
+      {etapa:1,id:"F7",area:108,vista:"Calle",frente:6,largo:18,usd:40040,pen:140140},
+      {etapa:1,id:"F8",area:108,vista:"Calle",frente:6,largo:18,usd:40040,pen:140140},
+      {etapa:1,id:"F9",area:108,vista:"Calle",frente:6,largo:18,usd:40040,pen:140140},
+      {etapa:1,id:"F10",area:108,vista:"Calle",frente:6,largo:18,usd:40040,pen:140140},
+      {etapa:1,id:"F11",area:108,vista:"Calle",frente:6,largo:18,usd:40040,pen:140140},
+      {etapa:1,id:"F12",area:108,vista:"Calle",frente:6,largo:18,usd:40040,pen:140140},
+      {etapa:1,id:"F13",area:108,vista:"Calle",frente:6,largo:18,usd:40040,pen:140140},
+      {etapa:1,id:"G1",area:112.5,vista:"Esquina",frente:7.5,largo:15,usd:43720,pen:153020},
+      {etapa:1,id:"G2",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"G3",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"G5",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"G6",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"G7",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"G8",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"G9",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"G10",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"G11",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"G12",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"G14",area:119.31,vista:"Esquina",frente:10.75,largo:11.1,usd:48490,pen:169715},
+      {etapa:1,id:"G15",area:94.34,vista:"Calle",frente:8.5,largo:11.1,usd:35070,pen:122745},
+      {etapa:1,id:"G17",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"G18",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"G19",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"G20",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"G21",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"G22",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"G23",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"G24",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"G25",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"G26",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"G27",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"G28",area:90,vista:"Calle",frente:6,largo:15,usd:33500,pen:117250},
+      {etapa:1,id:"G29",area:112.5,vista:"Esquina",frente:7.5,largo:15,usd:43720,pen:153020},
+      {etapa:2,id:"H1",area:112.5,vista:"Esquina",frente:7.5,largo:15,usd:36560,pen:127960},
+      {etapa:2,id:"H2",area:90,vista:"Calle",frente:6,largo:15,usd:28150,pen:98525},
+      {etapa:2,id:"H3",area:90,vista:"Calle",frente:6,largo:15,usd:28150,pen:98525},
+      {etapa:2,id:"H4",area:90,vista:"Calle",frente:6,largo:15,usd:28150,pen:98525},
+      {etapa:2,id:"H5",area:90,vista:"Calle",frente:6,largo:15,usd:28150,pen:98525},
+      {etapa:2,id:"H6",area:90,vista:"Calle",frente:6,largo:15,usd:28150,pen:98525},
+      {etapa:2,id:"H8",area:90,vista:"Calle",frente:6,largo:15,usd:28150,pen:98525},
+      {etapa:2,id:"H18",area:90,vista:"Calle",frente:6,largo:15,usd:28150,pen:98525},
+      {etapa:2,id:"H19",area:90,vista:"Calle",frente:6,largo:15,usd:28150,pen:98525},
+      {etapa:2,id:"H20",area:90,vista:"Calle",frente:6,largo:15,usd:28150,pen:98525},
+      {etapa:2,id:"H21",area:90,vista:"Calle",frente:6,largo:15,usd:28150,pen:98525},
+      {etapa:2,id:"H22",area:90,vista:"Calle",frente:6,largo:15,usd:28150,pen:98525},
+      {etapa:2,id:"H23",area:90,vista:"Calle",frente:6,largo:15,usd:28150,pen:98525},
+      {etapa:2,id:"H24",area:90,vista:"Calle",frente:6,largo:15,usd:28150,pen:98525},
+      {etapa:2,id:"H25",area:90,vista:"Calle",frente:6,largo:15,usd:28150,pen:98525},
+      {etapa:2,id:"H26",area:90,vista:"Calle",frente:6,largo:15,usd:28150,pen:98525},
+      {etapa:2,id:"H27",area:90,vista:"Calle",frente:6,largo:15,usd:28150,pen:98525},
+      {etapa:2,id:"H28",area:90,vista:"Calle",frente:6,largo:15,usd:28150,pen:98525},
+      {etapa:2,id:"H29",area:112.5,vista:"Esquina",frente:7.5,largo:15,usd:36560,pen:127960},
+      {etapa:2,id:"I4",area:108,vista:"Calle",frente:6,largo:18,usd:33650,pen:117775},
+      {etapa:2,id:"I5",area:108,vista:"Calle",frente:6,largo:18,usd:33650,pen:117775},
+      {etapa:2,id:"I6",area:108,vista:"Calle",frente:6,largo:18,usd:33650,pen:117775},
+      {etapa:2,id:"I7",area:108,vista:"Calle",frente:6,largo:18,usd:33650,pen:117775},
+      {etapa:2,id:"I8",area:108,vista:"Calle",frente:6,largo:18,usd:33650,pen:117775},
+      {etapa:2,id:"I9",area:108,vista:"Calle",frente:6,largo:18,usd:33650,pen:117775},
+      {etapa:2,id:"I11",area:108,vista:"Parque",frente:6,largo:18,usd:36250,pen:126875},
+      {etapa:2,id:"I12",area:108,vista:"Parque",frente:6,largo:18,usd:36250,pen:126875},
+      {etapa:2,id:"I13",area:108,vista:"Parque",frente:6,largo:18,usd:36250,pen:126875},
+      {etapa:2,id:"I14",area:108,vista:"Esquina",frente:6,largo:18,usd:36500,pen:127750},
+      {etapa:2,id:"J1",area:128.8,vista:"Esquina",frente:8,largo:16.1,usd:40186,pen:140650},
+      {etapa:2,id:"J2",area:96.6,vista:"Calle",frente:6,largo:16.1,usd:30100,pen:105350},
+      {etapa:2,id:"J6",area:96.6,vista:"Calle",frente:6,largo:16.1,usd:30100,pen:105350},
+      {etapa:2,id:"K2",area:108,vista:"Calle",frente:6,largo:18,usd:35130,pen:122955},
+      {etapa:2,id:"K3",area:108,vista:"Calle",frente:6,largo:18,usd:35130,pen:122955},
+      {etapa:2,id:"K4",area:108,vista:"Parque",frente:6,largo:18,usd:36250,pen:126875},
+      {etapa:2,id:"K5",area:108,vista:"Parque",frente:6,largo:18,usd:36250,pen:126875},
+      {etapa:2,id:"K6",area:108,vista:"Parque",frente:6,largo:18,usd:36250,pen:126875},
+      {etapa:2,id:"K7",area:108,vista:"Parque",frente:6,largo:18,usd:36250,pen:126875},
+      {etapa:2,id:"K8",area:108,vista:"Parque",frente:6,largo:18,usd:36250,pen:126875},
+      {etapa:2,id:"K9",area:108,vista:"Calle",frente:6,largo:18,usd:35130,pen:122955},
+      {etapa:2,id:"K10",area:108,vista:"Calle",frente:6,largo:18,usd:35130,pen:122955},
+      {etapa:2,id:"K11",area:108,vista:"Calle",frente:6,largo:18,usd:35130,pen:122955},
+      {etapa:2,id:"K12",area:108,vista:"Calle",frente:6,largo:18,usd:35130,pen:122955},
+      {etapa:2,id:"K13",area:108,vista:"Calle",frente:6,largo:18,usd:35130,pen:122955},
+      {etapa:2,id:"K14",area:108,vista:"Calle",frente:6,largo:18,usd:35130,pen:122955},
+      {etapa:2,id:"K15",area:108,vista:"Calle",frente:6,largo:18,usd:35130,pen:122955},
+      {etapa:2,id:"K16",area:108,vista:"Calle",frente:6,largo:18,usd:35130,pen:122955},
+      {etapa:2,id:"K17",area:108,vista:"Calle",frente:6,largo:18,usd:35130,pen:122955},
+      {etapa:2,id:"K18",area:108,vista:"Calle",frente:6,largo:18,usd:35130,pen:122955},
+      {etapa:2,id:"K19",area:108,vista:"Calle",frente:6,largo:18,usd:35130,pen:122955},
+      {etapa:2,id:"K20",area:108,vista:"Calle",frente:6,largo:18,usd:35130,pen:122955},
+      {etapa:2,id:"K21",area:108,vista:"Calle",frente:6,largo:18,usd:35130,pen:122955},
+      {etapa:2,id:"K22",area:108,vista:"Calle",frente:6,largo:18,usd:35130,pen:122955},
+      {etapa:2,id:"K23",area:135,vista:"Esquina",frente:7.5,largo:18,usd:43720,pen:153020},
+      {etapa:2,id:"L2",area:120,vista:"Parque",frente:6,largo:20,usd:39000,pen:136500},
+      {etapa:2,id:"L3",area:120,vista:"Parque",frente:6,largo:20,usd:39000,pen:136500},
+      {etapa:2,id:"L4",area:120,vista:"Parque",frente:6,largo:20,usd:39000,pen:136500},
+      {etapa:2,id:"L5",area:120,vista:"Parque",frente:6,largo:20,usd:39000,pen:136500},
+      {etapa:2,id:"L6",area:120,vista:"Parque",frente:6,largo:20,usd:39000,pen:136500},
+      {etapa:2,id:"L8",area:103.2,vista:"Calle",frente:6,largo:17.2,usd:32150,pen:112525},
+      {etapa:2,id:"L9",area:103.2,vista:"Calle",frente:6,largo:17.2,usd:32150,pen:112525},
+      {etapa:2,id:"L10",area:103.2,vista:"Calle",frente:6,largo:17.2,usd:32150,pen:112525},
+      {etapa:2,id:"L11",area:103.2,vista:"Calle",frente:6,largo:17.2,usd:32150,pen:112525},
+      {etapa:2,id:"L12",area:137.6,vista:"Esquina",frente:8,largo:17.2,usd:46010,pen:161035},
+      {etapa:2,id:"L13",area:120,vista:"Calle",frente:6,largo:20,usd:37350,pen:130725},
+      {etapa:2,id:"L14",area:120,vista:"Calle",frente:6,largo:20,usd:37350,pen:130725},
+      {etapa:2,id:"L15",area:120,vista:"Calle",frente:6,largo:20,usd:37350,pen:130725},
+      {etapa:2,id:"L16",area:120,vista:"Calle",frente:6,largo:20,usd:37350,pen:130725},
+      {etapa:2,id:"L17",area:120,vista:"Calle",frente:6,largo:20,usd:37350,pen:130725},
+      {etapa:2,id:"L18",area:120,vista:"Esquina",frente:8,largo:15,usd:40220,pen:140770},
+      {etapa:2,id:"L19",area:90,vista:"Calle",frente:6,largo:15,usd:28150,pen:98525},
+      {etapa:2,id:"L20",area:90,vista:"Calle",frente:6,largo:15,usd:28150,pen:98525},
+      {etapa:2,id:"L21",area:90,vista:"Calle",frente:6,largo:15,usd:28150,pen:98525},
+      {etapa:2,id:"M1",area:108,vista:"Esquina",frente:6,largo:18,usd:35130,pen:122955},
+      {etapa:2,id:"M2",area:108,vista:"Calle",frente:6,largo:18,usd:33650,pen:117775},
+      {etapa:2,id:"M3",area:108,vista:"Calle",frente:6,largo:18,usd:33650,pen:117775},
+      {etapa:2,id:"M4",area:108,vista:"Calle",frente:6,largo:18,usd:33650,pen:117775},
+      {etapa:2,id:"M5",area:108,vista:"Calle",frente:6,largo:18,usd:33650,pen:117775},
+      {etapa:2,id:"M6",area:108,vista:"Calle",frente:6,largo:18,usd:33650,pen:117775},
+      {etapa:2,id:"M7",area:108,vista:"Calle",frente:6,largo:18,usd:33650,pen:117775},
+      {etapa:2,id:"M8",area:108,vista:"Calle",frente:6,largo:18,usd:33650,pen:117775},
+      {etapa:2,id:"M9",area:216,vista:"Calle",frente:12,largo:18,usd:66000,pen:231000},
+      {etapa:2,id:"M12",area:133.65,vista:"Esquina",frente:9,largo:16.71,usd:44710,pen:156485},
+      {etapa:2,id:"M13",area:126.4,vista:"Calle",frente:7.56,largo:16.71,usd:39380,pen:137830},
+      {etapa:2,id:"M14",area:126.4,vista:"Calle",frente:7.56,largo:16.71,usd:39380,pen:137830},
+      {etapa:2,id:"M15",area:133.65,vista:"Esquina",frente:8,largo:16.71,usd:43300,pen:151550}
+    ]}
 };
 
-// ─── HELPERS ─────────────────────────────────────────────────────────────────
-var TC=3.5;
-function fmt(n){return Math.round(n).toLocaleString('es-PE');}
-function fmtDec(n){return n.toLocaleString('es-PE',{minimumFractionDigits:2,maximumFractionDigits:2});}
-function fmtUSD(n){return '$'+Math.round(n).toLocaleString('en-US');}
-// TEA 22% → tasa mensual equivalente
-function amort(saldo,n){
-  if(n<=0||saldo<=0)return 0;
-  var i=Math.pow(1.22,1/12)-1;
-  return saldo*(i*Math.pow(1+i,n))/(Math.pow(1+i,n)-1);
-}
-// ─── FINANCIAMIENTO DIRECTO: TEA 22% sobre todo el saldo, hasta 120 meses ───
+// ─── CONFIGURACIÓN COMERCIAL ────────────────────────────────────────────────
+var TEA=0.22, TASA=Math.pow(1+TEA,1/12)-1;
 var PLAZOS=[12,24,36,48,60,72,84,96,108,120];
-var INICIALES_REF=[10,15,20,25];
-function calcFin(saldo,plazo){
-  return {cuota:amort(saldo,plazo)};
+var PDM_E1_LIBRES=['D1','D2','D3','D4','E9','G8','G9','G21','G22']; // etapa 1 liberada para cotizar
+
+var INFO={
+  bdn:{
+    nombre:'Condominio Brisas de Naylamp — Lambayeque',
+    corto:'Brisas de Naylamp',
+    maps:'https://maps.app.goo.gl/9eBU3XBxrexJwq1EA',
+    ubic:'A 5 minutos de la ciudad de Lambayeque y 10 minutos de Chiclayo, en el Caserío San Luis. Se entra por la Panamericana Norte, a la altura del Molino Santa Ana.',
+    ubicCorto:'A 10 min de Chiclayo y 5 min de Lambayeque 🌿',
+    highlights:'🌿 Lotes para casa de campo desde 300 m², en un condominio cerrado de 65 lotes\n🏡 Pórtico de ingreso y cerco perimetral ya ejecutados; área social en obra\n📄 Terreno inscrito en SUNARP (Partida N° 02204081), sin cargas ni gravámenes',
+    producto:'Lotes para casa de campo *desde 300 m²*, distribuidos en 6 manzanas (A a la F) dentro de un condominio cerrado de 65 lotes, sobre un terreno de 3.4 hectáreas.',
+    obras:'✅ Pórtico de ingreso ejecutado (estructura metálica, columnas en piedra y portón de madera)\n✅ Cerco perimetral y cerco vivo de huaranguillo plantado con riego\n✅ Vías internas afirmadas y veredas que conectan las seis manzanas\n✅ Lotes replanteados en campo con hitos: el día de tu visita te paras justo en tu lote\n🏗️ En obra: salón multiusos y pérgola de hamacas\n📅 Zona de parrillas, fogatas y juegos para niños en las siguientes etapas',
+    servicios:'💧 Agua por pozo tubular propio, con estudio geofísico e hidrogeológico, tanque elevado y caja de agua en cada lote\n🚰 Red interna de alcantarillado con planta de tratamiento propia y caja de desagüe por lote\n⚡ El predio cuenta con suministro eléctrico; cada propietario tramita su instalación domiciliaria con ENSA/Electronorte o instala paneles solares\n🛣️ Trocha carrozable principal de 7.00 m y secundaria de 5.40 m, afirmadas',
+    legal:'📄 Partida registral SUNARP N° *02204081* — inscrita, verificable en línea, sin cargas ni gravámenes\n📝 La compra es por *acciones y derechos* (copropiedad reconocida por el Código Civil): tu nombre queda inscrito en la partida matriz con el porcentaje que corresponde a tu lote\n🏛️ Certificado de Zonificación y Vías — zonificación compatible con casas de campo\n🧪 7 calicatas de estudio de suelos, sin riesgos geotécnicos críticos\n✍️ Contrato firmado ante notario desde el inicio; al terminar de pagar se emite la minuta para tu escritura pública',
+    entrega:'La entrega del proyecto completo está proyectada para el *tercer trimestre de 2027*.',
+    urgencia:'El área social está en plena obra: el salón multiusos y la pérgola de hamacas ya están levantados. Cada avance que entregamos se refleja en la lista de precios, y de los 65 lotes cada mes quedan menos.',
+    ventaja:'Por el precio de 50 m² en la ciudad, aquí tienes 300 m² con agua, desagüe, condominio cerrado y área social.',
+    penalidad:'30%'
+  },
+  pdm:{
+    nombre:'Residencial Puerta del Mar — Pimentel',
+    corto:'Puerta del Mar',
+    maps:'https://maps.app.goo.gl/c59dVKco4DjqTWzC8',
+    ubic:'A 50 metros de la autopista Chiclayo–Pimentel, 10 minutos de Chiclayo por la Av. Prolongación Bolognesi y 3 minutos del balneario de Pimentel. Colinda con el Colegio Militar Elías Aguirre.',
+    ubicCorto:'A 3 min del balneario de Pimentel y 10 min de Chiclayo 🏖️',
+    highlights:'🏖️ Lotes urbanizados de 90 a 135 m², a 3 minutos de la playa de Pimentel\n🏗️ Agua, desagüe y electrificación concluidos al 100%; pistas en adoquinado\n📄 Licencia de Habilitación Urbana aprobada y partida inscrita en SUNARP',
+    producto:'Lotes urbanizados de *90, 105, 108, 117, 120 m² y más*, con frente a calle, parque o esquina, dentro de una habilitación urbana de 4.6 hectáreas.',
+    obras:'✅ Agua potable, alcantarillado y electrificación concluidos al 100%\n✅ Veredas, sardineles y buzones concluidos\n✅ Pórtico de ingreso, cerco perimétrico y caseta de seguridad operativa\n✅ Drenaje pluvial por gravedad (protección ante el Fenómeno El Niño)\n🏗️ En obra: calzadas con adoquín de concreto intertrabado\n📅 Próxima etapa: parques, áreas verdes y juegos para niños',
+    servicios:'💧 Agua y desagüe de EPSEL, con punto en cada lote\n⚡ Energía eléctrica y alumbrado público de ENSA, con punto de luz en cada lote\n🛣️ Pistas y veredas pavimentadas\n🌳 Parques, áreas verdes y juegos para niños\n🏥 Alrededor: Hospital Heyssen, universidades USS, César Vallejo y Alas Peruanas, colegios San Agustín, Peruano Chino e Innova',
+    legal:'📄 Partida registral en SUNARP N° *11469105* — verificable en línea\n🏛️ Licencia de Habilitación Urbana aprobada, Resolución N° *000018-2025 MDP/GDTI* de la Municipalidad de Pimentel (Modalidad C, vigente hasta marzo 2028)\n💧 Factibilidad de agua y desagüe aprobada por EPSEL — Resolución N° 289\n⚡ Redes eléctricas aprobadas por ENSA/Distriluz\n🧪 Estudio de mecánica de suelos: suelo bueno a excelente, sin napa freática\n🏗️ Zonificación RDM: puedes construir hasta 4 pisos más azotea, según el metraje de tu lote',
+    entrega:'La entrega está proyectada para el *cuarto trimestre de 2026*, al culminar pistas y parques.',
+    urgencia:'Las pistas están en la etapa final de adoquinado y, cuando terminen, el precio sube: gerencia ya tiene proyectado un incremento de +10% en la lista. Los lotes de esquina y frente a parque son siempre los primeros en irse.',
+    ventaja:'En zonas consolidadas de Pimentel el m² ya supera los S/ 1,500. Aquí compras infraestructura terminada a un precio todavía competitivo.',
+    penalidad:'50%'
+  }
+};
+
+var CUENTAS={
+  PEN:'🏦 *BCP* — Cuenta Soles: 305-2055529-0-25\n     CCI: 002-305-002055529025-11\n\n🏦 *BBVA* — Cuenta Soles: 0011-0285-01-00197309\n     CCI: 011-285-000100197309-46\n\nA nombre de *Portada Blanca Constructora & Inmobiliaria* · RUC 20611225645',
+  USD:'🏦 *BCP* — Cuenta Dólares: 305-2055532-1-66\n     CCI: 002-305-002055532166-18\n\n🏦 *BBVA* — Cuenta Dólares: 0011-0285-01-00200539\n     CCI: 011-285-000100200539-43\n\nA nombre de *Portada Blanca Constructora & Inmobiliaria* · RUC 20611225645'
+};
+
+// ─── ESTADO ─────────────────────────────────────────────────────────────────
+var proy=null, moneda='PEN', activo='m1';
+
+// ─── HELPERS ────────────────────────────────────────────────────────────────
+function fmt(n){return Number(n).toLocaleString('es-PE',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function fmt0(n){return Math.round(Number(n)).toLocaleString('es-PE');}
+function sx(){return moneda==='PEN'?'S/':'$';}
+function dinero(n){return sx()+' '+fmt0(n);}
+function dinero2(n){return sx()+' '+fmt(n);}
+function cuotaMensual(saldo,n){
+  if(!(saldo>0)||!(n>0))return 0;
+  return saldo*(TASA*Math.pow(1+TASA,n))/(Math.pow(1+TASA,n)-1);
 }
-// Precio de lista vigente por proyecto (piso comercial en soles)
-var PISO={pdm:100000,bdn:83000};
-function addWorkDays(n){
-  var d=new Date();var added=0;
-  while(added<n){d.setDate(d.getDate()+1);var day=d.getDay();if(day!==0&&day!==6)added++;}
+function lotesDisponibles(p){
+  return DATA[p].lots.filter(function(l){
+    if(p==='pdm'&&l.etapa===1&&PDM_E1_LIBRES.indexOf(l.id)<0)return false;
+    return true;
+  });
+}
+function precioLote(l){return moneda==='PEN'?l.pen:l.usd;}
+function desdePrecio(p){
+  var ls=lotesDisponibles(p);
+  return Math.min.apply(null,ls.map(precioLote));
+}
+function loteActual(){
+  if(!proy)return null;
+  var id=document.getElementById('f-lote').value;
+  return DATA[proy].lots.find(function(l){return l.id===id;})||null;
+}
+function fechaHabil(n){
+  var d=new Date(),a=0;
+  while(a<n){d.setDate(d.getDate()+1);var w=d.getDay();if(w!==0&&w!==6)a++;}
   return d.toLocaleDateString('es-PE',{weekday:'long',day:'numeric',month:'long'});
 }
 
-// ─── SIMULADOR ───────────────────────────────────────────────────────────────
-function onProyChange(){
-  var proy=document.getElementById('f-proyecto').value;
+// ─── FORMULARIO ─────────────────────────────────────────────────────────────
+function setProy(p){
+  proy=p; document.documentElement.style.setProperty('--t-dark','var(--'+p+'-dark)');
+  document.documentElement.style.setProperty('--t-accent','var(--'+p+'-accent)');
+  document.documentElement.style.setProperty('--t-soft','var(--'+p+'-soft)');
+  document.getElementById('tab-bdn').className='proj-tab'+(p==='bdn'?' on-bdn':'');
+  document.getElementById('tab-pdm').className='proj-tab'+(p==='pdm'?' on-pdm':'');
+  document.getElementById('hdr-sub').textContent=INFO[p].nombre;
+  llenarLotes();
+}
+function llenarLotes(){
   var sel=document.getElementById('f-lote');
   sel.innerHTML='<option value="">— Selecciona un lote —</option>';
-  document.getElementById('f-precio-usd').value='';
-  document.getElementById('f-precio-pen').value='';
-  document.getElementById('f-m2').value='';
-  if(!proy||!PRECIOS[proy])return;
-  PRECIOS[proy].forEach(function(p){
-    var opt=document.createElement('option');
-    opt.value=p.lote;
-    var desc=proy==='pdm'
-      ?'Lote '+p.lote+' — '+p.vista+' — '+p.area+'m² — $'+Math.round(p.precio).toLocaleString('en-US')
-      :'Lote '+p.lote+' — '+p.medidas+' — '+p.area+'m² — $'+Math.round(p.precio).toLocaleString('en-US');
-    opt.textContent=desc;
-    opt.dataset.precio=p.precio;
-    opt.dataset.area=p.area;
-    sel.appendChild(opt);
+  if(!proy)return;
+  lotesDisponibles(proy).forEach(function(l){
+    var o=document.createElement('option'); o.value=l.id;
+    var det=proy==='pdm'?('Etapa '+l.etapa+' · '+l.vista):(l.obs&&l.obs!=='—'?l.obs:'Interior');
+    o.textContent='Lote '+l.id+' — '+l.area+' m² — '+det+' — S/ '+fmt0(l.pen);
+    sel.appendChild(o);
   });
-  document.getElementById('hdr-sub').textContent=
-    proy==='pdm'?'Residencial Puerta del Mar — Pimentel ':'Condominio Brisas de Naylamp — Lambayeque ';
+  document.getElementById('f-precio').value='';
+  document.getElementById('f-area').value='';
 }
-
-function onLoteChange(){
-  var sel=document.getElementById('f-lote');
-  var opt=sel.options[sel.selectedIndex];
-  if(!opt||!opt.dataset.precio){
-    document.getElementById('f-precio-usd').value='';
-    document.getElementById('f-precio-pen').value='';
-    document.getElementById('f-m2').value='';return;
-  }
-  var pusd=parseFloat(opt.dataset.precio);
-  document.getElementById('f-precio-usd').value=Math.round(pusd);
-  document.getElementById('f-precio-pen').value='S/ '+fmt(pusd*TC);
-  document.getElementById('f-m2').value=opt.dataset.area+' m²';
-  checkPiso();
+function onLote(){
+  var l=loteActual();
+  if(!l){document.getElementById('f-precio').value='';document.getElementById('f-area').value='';return;}
+  document.getElementById('f-precio').value=precioLote(l);
+  document.getElementById('f-area').value=l.area+' m²';
+  onPrecio();
 }
-
-function onPrecioChange(){
-  var pusd=parseFloat(document.getElementById('f-precio-usd').value)||0;
-  document.getElementById('f-precio-pen').value=pusd>0?'S/ '+fmt(pusd*TC):'';
-  checkPiso();
+function onPrecio(){
+  var l=loteActual(); var av=document.getElementById('alert-precio');
+  var v=parseFloat(document.getElementById('f-precio').value)||0;
+  if(l&&v>0&&v<precioLote(l)){
+    av.style.display='block';
+    av.textContent='El precio está por debajo del precio de lista ('+dinero(precioLote(l))+'). Solo puede bajarse con autorización de gerencia.';
+  } else av.style.display='none';
 }
-
-// TC is fixed at 3.5
-
-function onIniChange(){
-  var ini=parseFloat(document.getElementById('f-ini').value);
-  document.querySelectorAll('.ini-chip').forEach(function(b){
-    b.classList.toggle('active',parseFloat(b.dataset.ini)===ini);
-  });
+function onMoneda(){
+  moneda=document.getElementById('f-moneda').value;
+  var id=document.getElementById('f-lote').value;
+  llenarLotes();
+  if(id){document.getElementById('f-lote').value=id; onLote();}
 }
 function setIni(v){
   document.getElementById('f-ini').value=v;
-  document.getElementById('fi-ini').classList.remove('has-error');
-  document.getElementById('f-ini').classList.remove('invalid');
-  onIniChange();
+  document.getElementById('f-ini-w').classList.remove('err');
+  onIni();
+}
+function onIni(){
+  var v=parseFloat(document.getElementById('f-ini').value);
+  document.querySelectorAll('.chip').forEach(function(c){c.classList.toggle('on',parseFloat(c.dataset.i)===v);});
 }
 function llenarPlazos(){
-  var sel=document.getElementById('f-plazo');
-  sel.innerHTML='<option value="">— Seleccionar —</option>';
-  PLAZOS.forEach(function(p){
-    var o=document.createElement('option');o.value=p;o.textContent=p+' meses';sel.appendChild(o);
-  });
-}
-// Aviso si el precio queda por debajo del precio de lista vigente del proyecto
-function checkPiso(){
-  var proy=document.getElementById('f-proyecto').value;
-  var pusd=parseFloat(document.getElementById('f-precio-usd').value)||0;
-  var av=document.getElementById('piso-warn');
-  if(!proy||!pusd||!PISO[proy]){av.style.display='none';return;}
-  if(pusd*TC<PISO[proy]){
-    av.innerHTML='⚠️ El precio queda en S/ '+fmt(pusd*TC)+', por debajo del precio de lista vigente del proyecto (desde S/ '+fmt(PISO[proy])+'). Confirma con gerencia antes de enviarlo.';
-    av.style.display='block';
-  } else av.style.display='none';
-}
-
-function validateAndRender(){
-  var valid=true;
-  var req=[
-    {id:'f-cliente',fi:'fi-cliente',chk:function(v){return v.trim()!==''}},
-    {id:'f-asesor', fi:'fi-asesor', chk:function(v){return v!==''}},
-    {id:'f-proyecto',fi:'fi-proyecto',chk:function(v){return v!==''}},
-    {id:'f-lote',   fi:'fi-lote',  chk:function(v){return v!==''}},
-    {id:'f-ini',    fi:'fi-ini',   chk:function(v){return parseFloat(v)>=10}},
-    {id:'f-plazo',  fi:'fi-plazo', chk:function(v){return v!==''}}
-  ];
-  req.forEach(function(r){
-    var el=document.getElementById(r.id);
-    var fi=document.getElementById(r.fi);
-    if(fi){
-      if(!r.chk(el.value)){fi.classList.add('has-error');el.classList.add('invalid');valid=false;}
-      else{fi.classList.remove('has-error');el.classList.remove('invalid');}
-    }
-  });
-  var pusd=parseFloat(document.getElementById('f-precio-usd').value)||0;
-  if(pusd<=0){document.getElementById('f-precio-usd').classList.add('invalid');valid=false;}
-  else{document.getElementById('f-precio-usd').classList.remove('invalid');}
-  if(!valid){document.getElementById('gen-ok').style.display='none';return;}
-  renderAll();
-  document.getElementById('res-section').style.display='block';
-  document.getElementById('tabs-wrap').style.display='block';
-  var ok=document.getElementById('gen-ok');ok.style.display='block';
-  setTimeout(function(){ok.style.display='none';},4000);
-}
-
-function renderAll(){
-  var cliente=document.getElementById('f-cliente').value.trim();
-  var asesor=document.getElementById('f-asesor').value;
-  var proy=document.getElementById('f-proyecto').value;
-  var lote=document.getElementById('f-lote').value;
-  var pusd=parseFloat(document.getElementById('f-precio-usd').value)||0;
-  var ini_pct=parseFloat(document.getElementById('f-ini').value)||10;
-  var plazo=parseInt(document.getElementById('f-plazo').value)||60;
-  var moneda=document.getElementById('f-moneda').value;
-  var m2=document.getElementById('f-m2').value;
-  var ppen=pusd*TC;
-  var ini_usd=pusd*(ini_pct/100);
-  var ini_pen=ppen*(ini_pct/100);
-  var saldo_usd=pusd-ini_usd;
-  var saldo_pen=ppen-ini_pen;
-  var fin_usd=calcFin(saldo_usd,plazo);
-  var fin_pen=calcFin(saldo_pen,plazo);
-
-  // Display currency
-  var P = moneda==='usd'
-    ? {p:fmtUSD(pusd), ini:fmtUSD(ini_usd), saldo:fmtUSD(saldo_usd), cuota:fmtUSD(fin_usd.cuota), sym:'USD'}
-    : {p:'S/ '+fmt(ppen), ini:'S/ '+fmt(ini_pen), saldo:'S/ '+fmt(saldo_pen), cuota:'S/ '+fmtDec(fin_pen.cuota), sym:'PEN'};
-
-  // Plan de pago del saldo según el tramo de inicial (estrategia vigente)
-  var planTxt='📆 *'+plazo+' cuotas de '+P.cuota+'*';
-  var planCorto=plazo+' cuotas de '+P.cuota;
-
-  // Project info
-  var pn=proy==='pdm'?'Residencial Puerta del Mar — Pimentel':'Condominio Brisas de Naylamp — Lambayeque';
-  var ubicacion=proy==='pdm'
-    ?'A solo 3 minutos del balneario de Pimentel 🏖️ y cerca al filo de la pista 🛣️\n📍 https://maps.app.goo.gl/c59dVKco4DjqTWzC8'
-    :'A 10 minutos de Chiclayo 🏙️ y a 5 minutos de Lambayeque 🌿\n📍 https://maps.app.goo.gl/9eBU3XBxrexJwq1EA';
-  var ubicacion_short=proy==='pdm'
-    ?'A 3 min del balneario de Pimentel 🏖️ 📍 https://maps.app.goo.gl/c59dVKco4DjqTWzC8'
-    :'A 10 min de Chiclayo y 5 min de Lambayeque 🌿 📍 https://maps.app.goo.gl/9eBU3XBxrexJwq1EA';
-  var urgencia=proy==='pdm'
-    ?'*Puerta del Mar* es una habilitación urbana con los *lotes ya independizados* 📄 — cada lote con su propia partida registral. La obra sigue avanzando y cada avance mueve el precio de lista hacia arriba. Quien compra hoy asegura el precio de hoy. 📈'
-    :'*Brisas de Naylamp* ya pasó la etapa de preventa 🔓 y el área social avanza: la zona de hamacas y el salón multiusos ya tienen obra. Cada avance se refleja en el precio de lista y los lotes disponibles son cada vez menos. 📈';
-  var docs=proy==='pdm'
-    ?'📄 Partida registral propia del lote en Sunarp _(lote independizado)_\n🏗️ Habilitación Urbana aprobada\n📋 Certificado de Zonificación y Vías\n🗺️ Plano de lotización y parques'
-    :'📄 Partida Registral en Sunarp\n📝 La transferencia es por *acciones y derechos* sobre la partida del condominio — te lo explicamos con el contrato en la mano, sin letra chica\n📋 Certificado de Zonificación y Vías\n🗺️ Plano de agua y desagüe aprobado';
-  var infra=proy==='pdm'
-    ?'🌳 Parques\n💧 Agua y desagüe\n⚡ Luz\n🛣️ Pistas y veredas'
-    :'🛣️ Vías afirmadas y veredas\n💧 Agua por pozo tubular con tanque elevado\n🚰 Desagüe\n🌿 Área social en desarrollo: zona de hamacas y salón multiusos (ya con avance de obra); zona de fogatas y parrillas en una etapa posterior';
-  var desde=proy==='pdm'?'S/ 100,000':'S/ 83,000';
-
-  var fracTxt='';
-  var finBloque='• Inicial desde *10%* del valor del lote\n'
-    +'• Plazo de *hasta 120 meses*\n'
-    +'• Financiamiento *100% directo* — sin banco, sin trámites de crédito';
-
-  document.getElementById('r-precio').textContent=P.p+(moneda==='usd'?' / S/ '+fmt(ppen):'');
-  document.getElementById('r-ini').textContent=P.ini+' ('+ini_pct+'%)';
-  document.getElementById('r-cuota').innerHTML=P.cuota+'<div style="font-size:11px;color:#777;font-weight:700">'+plazo+' meses · TEA 22%</div>';
-
-  var cuentas=moneda==='usd'
-    ?'🏦 *BBVA*\n   Cuenta Dólares ($): 0011-0285-01-00200539\n   CCI: 011-285-000100200539-43\n\n🏦 *BCP*\n   Cuenta Dólares ($): 305-2055532-1-66\n   CCI: 002-305-002055532166-18\n\nA nombre de: *Portada Blanca Constructora & Inmobiliaria*\nRUC: 20611225645'
-    :'🏦 *BBVA*\n   Cuenta Soles: 0011-0285-01-00197309\n   CCI: 011-285-000100197309-46\n\n🏦 *BCP*\n   Cuenta Soles: 305-2055529-0-25\n   CCI: 002-305-002055529025-11\n\nA nombre de: *Portada Blanca Constructora & Inmobiliaria*\nRUC: 20611225645';
-  var sep=moneda==='usd'?'$500 USD':'S/ 1,500';
-  var fechaFirma=addWorkDays(2);
-  var loteRef='Lote '+lote+' ('+m2+')';
-
-  // Ficha proyecto
-  var fichaShort, fichaLong;
-  if(proy==='pdm'){
-    fichaShort='*Residencial Puerta del Mar — Pimentel* 🏖️\n\n'
-      +'🏠 Lotes urbanizados de *90, 108 y 120 m²* — desde *'+desde+'*\n'
-      +'📄 Habilitación urbana con *lotes independizados* (partida propia por lote)\n'
-      +'🌳 Parques · 💧 Agua y desagüe · ⚡ Luz · 🛣️ Pistas y veredas\n\n'
-      +'📍 '+ubicacion_short+'\n\n'
-      +'💰 Financiamiento directo: inicial desde 10% y hasta *120 meses* de plazo';
-    fichaLong='*'+cliente+'*, te cuento todo sobre *Residencial Puerta del Mar — Pimentel* 🏖️✨\n\n'
-      +'_Un proyecto residencial cerca al mar, con habilitación urbana y los lotes ya independizados._ 💛\n\n'
-      +'*📍 UBICACIÓN*\n'+ubicacion+'\n\n'
-      +'*🏠 TIPO DE PRODUCTO*\nLotes urbanizados de *90, 108 y 120 m²* — precios desde *'+desde+'*\n\n'
-      +'*🏗️ INFRAESTRUCTURA*\n'+infra+'\n\n'
-      +'*🔐 SEGURIDAD JURÍDICA*\n'+docs+'\n\n'
-      +'*💰 FINANCIAMIENTO*\n'+finBloque+'\n\n'
-      +'🚗 *Visita sin compromiso — movilidad propia para recogerte.*\n\n'
-      +'🎥 Mira el proyecto en video: youtube.com/@PortadaBlanca\n\n'
-      +'_"La puerta de ingreso a tu felicidad"_ — Portada Blanca 💛';
-  } else {
-    fichaShort='*Condominio Brisas de Naylamp — Lambayeque* 🌿\n\n'
-      +'🏞️ Lotes para casa de campo *desde 300 m²* — desde *'+desde+'*\n'
-      +'🛣️ Vías afirmadas y veredas · 💧 Agua por pozo tubular · 🚰 Desagüe\n'
-      +'🌿 Área social en desarrollo: zona de hamacas y salón multiusos\n\n'
-      +'📍 '+ubicacion_short+'\n\n'
-      +'💰 Financiamiento directo: inicial desde 10% y hasta *120 meses* de plazo';
-    fichaLong='*'+cliente+'*, te cuento todo sobre *Condominio Brisas de Naylamp — Lambayeque* 🌿✨\n\n'
-      +'_Tu casa de campo a minutos de la ciudad: la paz que buscas, sin alejarte de todo lo que necesitas._ 💛\n\n'
-      +'*📍 UBICACIÓN*\n'+ubicacion+'\n\n'
-      +'*🏠 TIPO DE PRODUCTO*\nLotes para casa de campo *desde 300 m²* — precios desde *'+desde+'*\n\n'
-      +'*🏗️ INFRAESTRUCTURA*\n'+infra+'\n\n'
-      +'*🔐 SEGURIDAD JURÍDICA*\n'+docs+'\n\n'
-      +'*💰 FINANCIAMIENTO*\n'+finBloque+'\n\n'
-      +'🚗 *Visita sin compromiso — movilidad propia para recogerte.*\n\n'
-      +'🎥 Mira el proyecto en video: youtube.com/@PortadaBlanca\n\n'
-      +'_"La puerta de ingreso a tu felicidad"_ — Portada Blanca 💛';
-  }
-
-  // ── MENSAJES ──────────────────────────────────────────────────────────────
-  setV('m1',
-    '¡Hola *'+cliente+'*! 👋 Soy *'+asesor+'* de *Portada Blanca*.\n\nVi que te interesaste en *'+pn+'*. 🏡 Trabajamos con transparencia, todos los documentos en regla y *financiamiento 100% directo*, sin banco. 🔐\n\nTenemos movilidad propia para llevarte a conocerlo sin compromiso. 🚗 ¿Te cuento más?',
-    '¡Hola *'+cliente+'*! 👋✨\nSoy *'+asesor+'* de *Portada Blanca Constructora & Inmobiliaria*.\n\nVi que te interesaste en *'+pn+'* — y quiero contarte por qué cada vez más familias eligen invertir con nosotros. 🏡🌟\n\nEn Portada Blanca trabajamos con *transparencia total*: todos los documentos en regla y el *financiamiento es 100% directo con nosotros*, sin banco de por medio. 🔐💯\n\n📍 '+ubicacion+'\n\nY para que lo conozcas *sin ningún compromiso*, contamos con movilidad propia para llevarte cuando gustes. 🚗\n\n¿Te cuento más sobre los lotes disponibles? 😊'
-  );
-
-  setV('m17',fichaShort,fichaLong);
-
-  setV('m18',
-    '*'+cliente+'*, te resumo los dos 👇\n\n'
-    +'🏖️ *Puerta del Mar — Pimentel*\nLotes urbanizados de 90, 108 y 120 m², ya independizados. A 3 min del balneario. Desde *S/ 100,000*.\n_Ideal para construir tu casa o invertir cerca al mar._\n\n'
-    +'🌿 *Brisas de Naylamp — Lambayeque*\nLotes para casa de campo desde 300 m². A 10 min de Chiclayo y 5 de Lambayeque. Desde *S/ 83,000*.\n_Ideal si buscas espacio, verde y tranquilidad._\n\n'
-    +'Ambos con financiamiento directo, inicial desde 10% y hasta 120 meses. ¿Cuál te llama más? 💬',
-
-    '*'+cliente+'*, los dos proyectos son muy distintos y cada uno responde a una necesidad diferente. Te lo pongo simple 👇\n\n'
-    +'*🏖️ RESIDENCIAL PUERTA DEL MAR — Pimentel*\n'
-    +'• Lotes *urbanizados* de 90, 108 y 120 m²\n'
-    +'• Habilitación urbana con *lotes independizados* — cada lote con su partida registral\n'
-    +'• Agua, desagüe, luz, pistas, veredas y parques\n'
-    +'• A 3 minutos del balneario de Pimentel 🏖️\n'
-    +'• Precios desde *S/ 100,000*\n'
-    +'👉 _Para quien quiere construir su casa o invertir en una zona que crece cada año._\n\n'
-    +'*🌿 CONDOMINIO BRISAS DE NAYLAMP — Lambayeque*\n'
-    +'• Lotes para *casa de campo desde 300 m²* — más del triple de área\n'
-    +'• Vías afirmadas, veredas, agua por pozo tubular con tanque elevado y desagüe\n'
-    +'• Área social en desarrollo: zona de hamacas y salón multiusos\n'
-    +'• A 10 minutos de Chiclayo y 5 de Lambayeque 🌿\n'
-    +'• Precios desde *S/ 83,000*\n'
-    +'👉 _Para quien busca espacio, aire libre y un refugio familiar cerca de la ciudad._\n\n'
-    +'*💰 En los dos:* financiamiento 100% directo, inicial desde 10% y hasta 120 meses de plazo. ✅\n\n'
-    +'🚗 Podemos visitar los dos el mismo día, sin compromiso. ¿Te organizo la ruta? 💬'
-  );
-
-  setV('m2',
-    '*'+cliente+'*, para que tengas tranquilidad desde el inicio 👇\n\n'+docs+'\n\nTodo verificable en Sunarp. En Portada Blanca no vendemos promesas — vendemos terrenos con todo en orden. 🔐',
-    '*'+cliente+'*, sé que cuando se trata de una inversión importante, *la confianza lo es todo*. 🤝\n\nPor eso quiero mostrarte con *hechos*, no solo palabras. Aquí los documentos que respaldan *'+pn+'* 👇\n\n'+docs+'\n\nTodo está en regla y disponible para que lo revises con quien tú consideres. 🔍✅\n\n_En Portada Blanca no vendemos promesas. Vendemos terrenos con todo en orden._ 💪🏽'
-  );
-
-  setV('m3',
-    '*'+cliente+'*, aquí tu simulación para el *'+loteRef+'* 👇\n\n📍 *'+pn+'*\n💰 Precio: *'+P.p+'*'+(moneda==='usd'?' (S/ '+fmt(ppen)+')':'')+'\n✅ Inicial ('+ini_pct+'%): *'+P.ini+'*'+fracTxt+'\n⏳ Plazo: '+plazo+' meses\n\n'+planTxt+'\n\nFinanciamiento 100% directo. Sin banco. 🙌',
-    '*'+cliente+'*, imagínate tener tu lote en *'+pn+'* pagando cómodamente mes a mes... 🌟\n\nTe hice tu *simulación personalizada* 👇\n\n📍 *Proyecto:* '+pn+'\n📌 *'+loteRef+'*\n💰 *Precio:* '+P.p+(moneda==='usd'?' / S/ '+fmt(ppen):'')+'\n✅ *Inicial ('+ini_pct+'%):* '+P.ini+fracTxt+'\n💵 *Saldo a financiar:* '+P.saldo+'\n⏳ *Plazo:* '+plazo+' meses\n\n*TU PLAN DE PAGO*\n'+planTxt+'\n\nEl financiamiento es *100% directo* con nosotros. Sin banco, sin trámites, sin rechazos. 🙌\n\n¿Ajustamos el plazo o la inicial? 💬'
-  );
-
-  setV('m4',
-    '*'+cliente+'*, ¿cuándo te viene bien visitar *'+pn+'*? 🏡\nTenemos movilidad para recogerte sin costo. 🚗 Sin compromiso — solo ven y conoce. 😊',
-    '*'+cliente+'*, hay algo que ninguna foto puede reemplazar: _¡ver el terreno con tus propios ojos!_ 🏞️✨\n\nCuando estás ahí — sientes la ubicación, ves el avance real del proyecto — todo cobra vida y la decisión se vuelve más fácil. 💡\n\nTe propongo una *visita guiada* a *'+pn+'*, sin ningún compromiso. Si puedes venir con tu pareja o alguien de confianza, ¡mucho mejor! 👨‍👩‍👧❤️\n\n🚗 *Tenemos movilidad propia para recogerte sin ningún costo.*\n\n¿Qué día te viene mejor? 📅'
-  );
-
-  setV('m5pre',
-    '*'+cliente+'*, ¡bien por dar este paso! 👏\nLos lotes disponibles son limitados — tu visita te pone en ventaja. ⚡ Estaré ahí para ayudarte a encontrar la mejor opción. _¡Nos vemos pronto!_ 🚗',
-    '*'+cliente+'*, que hayas decidido visitar *'+pn+'* dice mucho de ti — no cualquiera da ese paso. 💛🏡\n\n⚠️ Los lotes disponibles son limitados y el precio puede subir en cualquier momento. *Tu visita te pone en ventaja* frente a quienes aún lo están pensando.\n\nEstaré ahí para mostrarte todo y ayudarte a encontrar la opción que *más se ajuste a lo que buscas*. 💬\n\n_¡Nos vemos pronto!_ 🚗✨'
-  );
-
-  setV('m5a',
-    '¡Hola *'+cliente+'*! 👋 Confirmo nuestra visita de mañana a *'+pn+'*. 🏡\n🚗 ¿Confirmamos hora y punto de encuentro? _¡Mañana te va a encantar!_ 🌟',
-    '¡Hola *'+cliente+'*! 👋😊\n\nTe escribo para *confirmar* nuestra visita de mañana a *'+pn+'*. 🏡\n\nContamos con movilidad para recogerte. 🚗 ¿Confirmamos el punto de encuentro y la hora?\n\nSi necesitas reagendar, avísame con tiempo. 🙏\n\n_¡Mañana te vas a llevar una muy buena impresión!_ 🌟✨'
-  );
-
-  setV('m5b',
-    '¡Buenos días *'+cliente+'*! ☀️ *¡Hoy conoces '+pn+'!* 🏡 Estoy listo/a para recibirte. _¡Nos vemos pronto!_ 🚗💨',
-    '¡*Buenos días '+cliente+'*! ☀️✨\n\n*¡Hoy es el gran día!* — en unas horas conocerás *'+pn+'* en persona. 🏡🎉\n\nEstaré puntual para recibirte. 😊 Cualquier cosa antes de llegar, escríbeme. 📲\n\n_¡Nos vemos pronto!_ 🚗💨'
-  );
-
-  setV('m6',
-    '*'+cliente+'*, ¿qué fue lo que más te gustó? 🤩\n*'+loteRef+'* sigue disponible — '+planCorto+'. ¿Damos el siguiente paso? 💬🔑',
-    '*'+cliente+'*, espero que hayas llegado bien a casa. 😊🏠\n\nFue un gusto mostrarte *'+pn+'* hoy. 🏡✨ ¿Qué fue lo que *más te gustó*? 🤩\n\n*'+loteRef+'* sigue disponible 💛\n\n'+planTxt+'\n\n¿Hablamos para dar el siguiente paso? 💬🔑'
-  );
-
-  setV('m7',
-    '*'+cliente+'*, gracias por la videollamada. 🙏 ¿Quedó alguna duda? 💬 _Recuerda: el '+loteRef+' te está esperando._ 🔑 ¿Coordinamos la visita? 🚗',
-    '*'+cliente+'*, gracias por la videollamada hoy. 🙏📱\n\nFue genial mostrarte *'+pn+'* en vivo. 🏡 Sé que hay cosas que se sienten *mejor en persona* — por eso te renuevo la invitación. 🚗 Tenemos movilidad sin costo.\n\n¿Quedó alguna duda que pueda resolver? 🤔💬\n\n_Recuerda: el '+loteRef+' te está esperando._ 🔑🏡'
-  );
-
-  setV('m8a',
-    '*'+cliente+'*, entiendo — y quiero mostrarte los números reales 👇\n\n💰 Precio: '+P.p+'\n✅ Inicial ('+ini_pct+'%): '+P.ini+fracTxt+'\n\n'+planTxt+'\n\nFinanciamiento directo — sin banco, sin rechazos. 💪',
-    '*'+cliente+'*, entiendo perfectamente — el precio es un factor muy importante. 🤝\n\nPermíteme mostrarte los números reales del *'+loteRef+'* en *'+pn+'* 👇\n\n💰 Precio: *'+P.p+(moneda==='usd'?' / S/ '+fmt(ppen):'')+'\n✅ Inicial ('+ini_pct+'%): *'+P.ini+'*'+fracTxt+'\n💵 Saldo: '+P.saldo+'\n\n'+planTxt+'\n\nFinanciamiento *100% directo* con nosotros. Sin banco, sin rechazos. 💪\n\n¿Ajustamos el plazo para que la cuota sea más cómoda? 💬'
-  );
-
-  var plazoRows='';
-  PLAZOS.forEach(function(pl){
-    var f=calcFin(moneda==='usd'?saldo_usd:saldo_pen,pl);
-    var c=moneda==='usd'?fmtUSD(f.cuota):'S/ '+fmtDec(f.cuota);
-    plazoRows+='📆 *'+pl+' meses* → '+c+'/mes\n';
-  });
-  setV('m8b',
-    '*'+cliente+'*, con tu inicial de '+ini_pct+'% la cuota se ajusta al plazo que elijas 👇\n'+plazoRows+'💯 ¿Con cuál te sientes cómodo/a? 💬',
-    '*'+cliente+'*, esa es la mejor parte — la cuota *se ajusta al plazo que tú elijas*. 😊\n\n_Escenarios para el '+loteRef+' con inicial de '+ini_pct+'%_ 👇\n\n'+plazoRows+'\n¿Con cuál te sentirías más cómodo/a? 💬'
-  );
-
-  setV('m8c',
-    '*'+cliente+'*, '+ubicacion_short+'\n\nLa zona crece y tu inversión se valoriza. ¿Coordinamos la visita? 🚗',
-    '*'+cliente+'*, te entiendo — y esa duda es muy válida. 😊\n\n*'+pn+'* está en una ubicación estratégica 👇\n\n'+ubicacion+'\n\n'+(proy==='pdm'?'La demanda de terrenos cerca al mar crece cada año — tu inversión se valoriza sola con el tiempo. 📈':'Un entorno tranquilo, verde y cerca de todo lo que necesitas. La demanda de terrenos en la zona crece constantemente. 📈')+'\n\n_La mejor forma de comprobarlo es visitando el proyecto._ 🚗✨'
-  );
-
-  setV('m8d',
-    '*'+cliente+'*, todo verificable en *Sunarp*. 🔍\n\n'+docs+'\n\nEn Portada Blanca no tenemos nada que ocultar. 🔐',
-    '*'+cliente+'*, tienes toda la razón en preguntar. 🤝\n\nEn *'+pn+'* la documentación está *100% en orden y verificable* 👇\n\n'+docs+'\n\nTodo inscrito y verificable en *Sunarp* — puedes consultarlo tú mismo/a o con un abogado de confianza. 🔍\n\n_¿Quieres que te comparta los documentos ahora?_ 📲'
-  );
-
-  setV('m8e',
-    '*'+cliente+'*, ¡perfecto! Te propongo que vengan juntos a ver el proyecto. 🚗 Así decides con *toda la información* y acompañado. ¿Qué día les viene bien? 📅',
-    '*'+cliente+'*, eso habla muy bien de ti — *las decisiones importantes se toman mejor en familia*. 👨‍👩‍👧❤️\n\nTe propongo que vengan juntos a *'+pn+'*. Les muestro el lote, los documentos y la simulación financiera — y deciden con *toda la información sobre la mesa*. Sin compromiso. 😊\n\n🚗 Tenemos movilidad para recogerlos sin costo. ¿Qué día podrían venir? 📅'
-  );
-
-  setV('m8f',
-    '*'+cliente+'*, ⚠️ '+urgencia+'\n\nEl "más adelante" puede tener un costo real. ¿Lo analizamos juntos? 💬',
-    '*'+cliente+'*, lo entiendo — no quiero presionarte. Pero sí quiero ser honesto/a antes de que tomes esa decisión. 🤝\n\n⚠️ '+urgencia+'\n\n_Esperar puede significar pagar más por el mismo lote — o encontrarlo ya vendido._ 😟\n\n¿Qué es lo que haría que este sea el *momento correcto*? Cuéntame y buscamos la forma. 💬'
-  );
-
-  setV('m8g',
-    '*'+cliente+'*, el financiamiento es *100% directo* con nosotros — inicial desde 10% y hasta 120 meses de plazo. Sin banco, sin rechazos. ✅ ¿Lo vemos juntos? 💬',
-    '*'+cliente+'*, ¡esta es exactamente la situación para la que fue pensado nuestro financiamiento! 🙌\n\nEn Portada Blanca el financiamiento es *100% directo* con nosotros. ✅\n\n✅ Inicial desde 10%'+fracTxt+'\n✅ Hasta *120 meses* de plazo\n✅ Sin banco · Sin rechazos · Sin trámites de crédito\n\n'+planTxt+'\n\nSi puedes con *'+P.cuota+' al mes*, puedes tener tu lote en *'+pn+'*. ¿Conversamos? 😊💬'
-  );
-
-  setV('m8h',
-    '*'+cliente+'*, ¿estás comparando con lotes sin Sunarp, sin habilitación? 🤔 Un terreno informal "más barato" puede costarte mucho más después. 😟\n\nEl *'+loteRef+'* en '+pn+' → '+planCorto+'. Seguridad jurídica total. 🔐 ¿Lo analizamos? 💬',
-    '*'+cliente+'*, entiendo que quieras asegurarte de que vale la pena. 🤝\n\nPermíteme una pregunta: _¿estás comparando con terrenos que tienen la misma seguridad jurídica?_ 🤔\n\nUn lote sin partida registral, sin habilitación o sin documentos en regla puede parecer más barato — pero si hay problemas legales después, recuperar ese dinero puede ser imposible. 😟\n\nEn Portada Blanca pagas por *seguridad total*:\n'+(proy==='pdm'?'✅ Partida registral propia del lote · ✅ Habilitación Urbana aprobada':'✅ Partida en Sunarp · ✅ Zonificación y vías aprobadas')+' · ✅ Financiamiento directo\n📆 '+planCorto+'\n\n_No estás pagando solo por tierra. Estás pagando por la tranquilidad de que tu inversión está protegida._ 🔐\n\n¿Ajustamos el plazo para que sea más cómodo? 💬'
-  );
-
-  setV('m9',
-    '¡Hola *'+cliente+'*! 😊 ¿Cómo sigues con la decisión del *'+loteRef+'*?\n\n⚠️ '+urgencia+' 🙏 ¿Qué te frenó? Cuéntame. 💬',
-    '¡Hola *'+cliente+'*! ¿Cómo estás? 😊👋\n\nHace unos días hablamos sobre el *'+loteRef+'* en *'+pn+'* — quería saber cómo ibas con la decisión. 🏡\n\n⚠️ '+urgencia+'\n\n_No quiero que pierdas esta oportunidad por esperar unos días de más._ 🙏\n\n¿Qué fue lo que te frenó? Cuéntame — estoy aquí para ayudarte. 💬🤝'
-  );
-
-  setV('m10',
-    '*'+cliente+'*, mira esto 👇\n\n📸 _[Adjuntar voucher de depósito real de '+pn+']_\n\nVenta real de esta semana. Los lotes se van cerrando — el tuyo todavía está disponible. ¿Lo aseguramos? 🔑',
-    '*'+cliente+'*, quiero mostrarte algo que *habla por sí solo* 👇\n\n📸 _[Adjuntar foto del voucher de depósito de venta real en '+pn+']_\n\nEsta es una venta real de esta semana en *'+pn+'*. ✅🏡\n\nCada semana se cierran lotes — los que esperan se encuentran con que el lote que querían ya no está o el precio subió. 📈😟\n\n'+urgencia+'\n\nEl *'+loteRef+'* todavía está disponible. ¿Lo aseguramos hoy? 🔑🎉'
-  );
-
-  setV('m11',
-    '¡Hola *'+cliente+'*! 😊 ¿Cómo vas con el depósito del *'+loteRef+'*?\n\nCon *'+sep+' de separación* el lote queda asegurado. 🔐 Cualquier consulta, aquí estoy. 🙏\n\n'+cuentas,
-    '¡Hola *'+cliente+'*! 😊\n\nTe escribo porque quedamos en coordinar el depósito del *'+loteRef+'* en *'+pn+'*. 🏡\n\nRecuerda que con *'+sep+' de separación* el lote queda reservado a tu nombre. 🔐 Después coordinas la inicial (*'+P.ini+'*) y el contrato. 📝\n\nSi algo se complicó, dímelo con confianza. 🤝\n\n'+cuentas+'\n\n¿Cómo vas? 🙏'
-  );
-
-  setV('m14',
-    '*'+cliente+'*, asegura el *'+loteRef+'* hoy con *'+sep+'*. 🔑\n\n1️⃣ '+sep+' separación · 2️⃣ Inicial '+P.ini+' · 3️⃣ Firma del contrato · 4️⃣ *¡El lote es tuyo!* 🏡\n\n📆 Luego: '+planCorto+'\n\n'+cuentas,
-    '*'+cliente+'*, ¡llegó el momento de hacer tuyo ese lote! 🔑🎉🏡\n\nPuedes asegurar el *'+loteRef+'* en *'+pn+'* con *solo '+sep+' de separación*. ✅\n\n*El proceso es muy sencillo* 👇\n\n1️⃣ Depositas *'+sep+'* de separación\n2️⃣ Coordinas tu inicial de *'+P.ini+'* ('+ini_pct+'%)'+'\n3️⃣ Firmamos el contrato\n4️⃣ *¡El lote es tuyo!* 🏡🎊\n\nPuedes depositar en 👇\n\n'+cuentas+'\n\n_Envíame el comprobante y yo me encargo de todo._ ¿Lo hacemos *ahora*? 💪😊'
-  );
-
-  setV('m12',
-    '*'+cliente+'*, ⚠️ '+urgencia+'\n\nEl *'+loteRef+'* sigue disponible — por ahora. Con *'+sep+'* lo aseguramos. ¿Lo hacemos? 💬',
-    '*'+cliente+'*, quiero contarte algo *antes de que sea tarde*. ⚠️\n\n'+urgencia+'\n\nEl *'+loteRef+'* todavía está disponible — pero *no puedo garantizarlo por mucho tiempo más*. 🔑\n\n_¿Qué necesitas para tomar la decisión hoy?_ 💬\n\nCon *'+sep+' de separación* lo aseguramos mientras coordinamos todo lo demás. ✅'
-  );
-
-  setV('m15a',
-    '*¡'+cliente+', recibimos tu depósito!* 🎉🏡 Separación del *'+loteRef+'* confirmada. 🔐 _¡Felicitaciones por esta gran decisión!_ 🙌',
-    '*¡'+cliente+', recibimos tu depósito!* 🎉🏡🎊\n\nQueda *confirmada* la separación del *'+loteRef+'* en *'+pn+'*. ¡Tu inversión ya está protegida! 🔐\n\n_¡Felicitaciones por esta gran decisión!_ 🙌💛\n\nEn un momento te escribo con los datos para preparar el contrato. 📋'
-  );
-
-  setV('m15b',
-    '*'+cliente+'*, para el contrato necesito 📋\n\n1️⃣ *DNI* del titular\n2️⃣ *Email*\n3️⃣ *Celular*\n\nFirma en *Notaría Rivas* — a media cuadra de nuestra oficina. 📍\n📅 *Tentativa:* '+fechaFirma+' · 💡 *S/ 40*\n\n_Quedo a la espera de los documentos._ 🙏',
-    '*'+cliente+'*, para preparar tu contrato necesitamos los siguientes datos 📋👇\n\nPor favor envíame:\n\n1️⃣ *DNI* del titular\n2️⃣ *Correo electrónico*\n3️⃣ *Número de celular*\n\nCoordinamos la firma en la *Notaría Rivas*, a *media cuadra de nuestra oficina*. 📍🏢\n\n📅 *Fecha tentativa de firma:* '+fechaFirma+' _(2 días hábiles)_\n💡 *Costo de firma notarial: S/ 40* (se paga en notaría el día de la firma)\n\n_Quedo a la espera de los documentos._ 🙏'
-  );
-
-  setV('m16',
-    '*¡'+cliente+', bienvenido/a a la familia Portada Blanca!* 🎉🏡💛\nEl *'+loteRef+'* ya es tuyo. Soy *'+asesor+'*, tu contacto de siempre. 😊 _¡Gracias por elegir Portada Blanca!_ 💛',
-    '*¡'+cliente+', bienvenido/a a la familia Portada Blanca!* 🎉🏡💛\n\nEs un honor que hayas confiado en nosotros. El *'+loteRef+'* en *'+pn+'* ya es tuyo — ¡me alegra muchísimo! 🙌✨\n\nEn Portada Blanca el compromiso *no termina con la firma* — estamos aquí en cada etapa. 💼🤝\n\nEscríbeme cuando necesites algo. Soy *'+asesor+'* y seguiré siendo tu contacto. 😊📲\n\nY si conoces a alguien que busque un lote seguro, con gusto lo atiendo. 🤝\n\n_¡Gracias por elegir Portada Blanca!_ 💛🌟'
-  );
-}
-
-// ─── UI FUNCTIONS ─────────────────────────────────────────────────────────────
-function setV(id,short,long){
-  var s=document.getElementById(id+'_s');
-  var l=document.getElementById(id+'_l');
-  if(s)s.textContent=short;
-  if(l)l.textContent=long||short;
-}
-function toggleVer(btnEl){
-  var card=btnEl.closest('.msg-card');
-  var isShort=btnEl.dataset.ver==='short';
-  card.querySelectorAll('.ver-btn').forEach(function(b){b.classList.remove('active');});
-  btnEl.classList.add('active');
-  var s=card.querySelector('.ver-short');
-  var l=card.querySelector('.ver-long');
-  if(s)s.style.display=isShort?'block':'none';
-  if(l)l.style.display=isShort?'none':'block';
-}
-function copyVer(id){
-  var card=document.getElementById('card-'+id);
-  if(!card)return;
-  var activeBtn=card.querySelector('.ver-btn.active');
-  var isShort=!activeBtn||activeBtn.dataset.ver==='short';
-  var el=isShort?card.querySelector('.ver-short'):card.querySelector('.ver-long');
-  var text=el?el.textContent:'';
-  if(!text)return;
-  if(navigator.clipboard&&navigator.clipboard.writeText){
-    navigator.clipboard.writeText(text).then(function(){showCopied(card);}).catch(function(){fallbackCopy(text,card);});
-  } else {fallbackCopy(text,card);}
-}
-function fallbackCopy(text,card){
-  var ta=document.createElement('textarea');
-  ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
-  document.body.appendChild(ta);ta.focus();ta.select();
-  try{document.execCommand('copy');showCopied(card);}catch(e){}
-  document.body.removeChild(ta);
-}
-function showCopied(card){
-  var btns=card.querySelectorAll('.copy-btn');
-  btns.forEach(function(b){b.innerHTML='<i class="ti ti-check"></i> ¡Copiado!';});
-  setTimeout(function(){btns.forEach(function(b){b.innerHTML='<i class="ti ti-copy"></i> Copiar mensaje';});},2000);
-}
-function showTab(id,btn){
-  document.querySelectorAll('.tab-panel').forEach(function(p){p.classList.remove('active');});
-  document.querySelectorAll('.tab-btn').forEach(function(b){b.classList.remove('active');});
-  document.getElementById(id).classList.add('active');
-  btn.classList.add('active');
-  btn.scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'});
+  var s=document.getElementById('f-plazo');
+  s.innerHTML='<option value="">— Seleccionar —</option>';
+  PLAZOS.forEach(function(p){var o=document.createElement('option');o.value=p;o.textContent=p+' meses';s.appendChild(o);});
 }
 llenarPlazos();
-function showSub(id,btn){
-  btn.closest('.tab-panel').querySelectorAll('.sub-panel').forEach(function(p){p.classList.remove('active');});
-  btn.closest('.sub-tabs-header').querySelectorAll('.sub-tab-btn').forEach(function(b){b.classList.remove('active');});
-  document.getElementById(id).classList.add('active');
-  btn.classList.add('active');
+
+// ─── GENERAR ────────────────────────────────────────────────────────────────
+function generar(){
+  var ok=true;
+  function chk(w,c){var e=document.getElementById(w);if(c){e.classList.remove('err');}else{e.classList.add('err');ok=false;}}
+  chk('f-cli-w',document.getElementById('f-cli').value.trim()!=='');
+  chk('f-ase-w',document.getElementById('f-ase').value!=='|');
+  chk('f-lote-w',document.getElementById('f-lote').value!=='');
+  chk('f-ini-w',parseFloat(document.getElementById('f-ini').value)>=10);
+  chk('f-plazo-w',document.getElementById('f-plazo').value!=='');
+  if(!proy){alert('Primero selecciona el proyecto');return;}
+  if(!ok)return;
+  render();
+  document.getElementById('pre').style.display='none';
+  document.getElementById('work').style.display='grid';
+  document.getElementById('res').style.display='grid';
+  var o=document.getElementById('ok'); o.style.display='block';
+  setTimeout(function(){o.style.display='none';},3500);
+}
+
+function render(){
+  var I=INFO[proy], L=loteActual();
+  var cli=document.getElementById('f-cli').value.trim();
+  var ap=document.getElementById('f-ase').value.split('|');
+  var ase=ap[0], cel=ap[1];
+  var precio=parseFloat(document.getElementById('f-precio').value)||precioLote(L);
+  var iniPct=parseFloat(document.getElementById('f-ini').value);
+  var plazo=parseInt(document.getElementById('f-plazo').value,10);
+  var inicial=precio*iniPct/100, saldo=precio-inicial, cuota=cuotaMensual(saldo,plazo);
+  var loteRef='Lote '+L.id+' de '+L.area+' m²';
+  var detalle=proy==='pdm'?('Etapa '+L.etapa+', con frente a '+String(L.vista).toLowerCase()):(L.obs&&L.obs!=='—'?L.obs.toLowerCase():'ubicación interior');
+  var desde=dinero(desdePrecio(proy));
+  var firma=fechaHabil(2);
+  var sep=moneda==='PEN'?'S/ 500':'$150';
+
+  document.getElementById('r-precio').textContent=dinero(precio);
+  document.getElementById('r-m2').textContent=loteRef;
+  document.getElementById('r-ini').textContent=dinero(inicial);
+  document.getElementById('r-inipct').textContent=iniPct+'% del precio';
+  document.getElementById('r-saldo').textContent=dinero(saldo);
+  document.getElementById('r-cuota').textContent=dinero2(cuota);
+  document.getElementById('r-plazo').textContent=plazo+' meses · TEA 22%';
+
+  var M=[];
+  function add(id,grupo,nombre,cuando,tag,tip,texto){M.push({id:id,grupo:grupo,nombre:nombre,cuando:cuando,tag:tag,tip:tip,texto:texto});}
+
+  // ── 1. ATRAER ─────────────────────────────────────────────────────────────
+  add('m1','Atraer','Primer contacto','Dentro de la primera hora','Apertura',
+    'Responde rápido y no mandes todo de golpe: el objetivo de este mensaje es que te conteste, no que lo lea todo.',
+    '¡Hola *'+cli+'*! 👋 Soy *'+ase+'*, de *Portada Blanca*.\n\n'
+    +'Vi que te interesó *'+I.corto+'* y te cuento lo esencial en un minuto 👇\n\n'
+    +I.highlights+'\n\n'
+    +'💰 El financiamiento es *directo con nosotros*: inicial desde el 10%, sin banco y sin evaluación crediticia. Solo necesitas DNI, correo y un recibo de servicio.\n\n'
+    +'Tenemos lotes desde *'+desde+'* y puedo armarte una simulación con la cuota exacta del lote que más te guste.\n\n'
+    +'¿Te la preparo? 😊');
+
+  add('m2','Atraer','Ficha del proyecto','Cuando pide "más información"','Ficha',
+    'Mándalo junto con el file en PDF y 2 o 3 fotos reales de obra. Que vea documentos, no promesas.',
+    '*'+cli+'*, aquí tienes todo sobre *'+I.nombre+'* 👇\n\n'
+    +'*📍 UBICACIÓN*\n'+I.ubic+'\n'+I.maps+'\n\n'
+    +'*🏠 EL PRODUCTO*\n'+I.producto+'\nPrecios desde *'+desde+'*.\n\n'
+    +'*🏗️ LO QUE YA ESTÁ HECHO*\n'+I.obras+'\n\n'
+    +'*🔌 SERVICIOS*\n'+I.servicios+'\n\n'
+    +'*💰 CÓMO SE PAGA*\n• Inicial desde el 10% del valor del lote\n• Saldo hasta en 120 meses, TEA 22%\n• Financiamiento 100% directo: sin banco, sin evaluación crediticia\n• Solo DNI, correo y un recibo de servicio\n\n'
+    +'📅 '+I.entrega+'\n\n'
+    +'🚗 Lo mejor es que lo veas: tenemos movilidad propia para llevarte sin costo y sin compromiso. ¿Qué día te queda bien?');
+
+  add('m3','Atraer','¿Cuál me conviene?','Cuando consulta por los dos proyectos','Comparativa',
+    'No desmerezcas ninguno: pregunta si busca inversión o para vivir, y deja que él elija. Puedes mostrarle los dos el mismo día.',
+    '*'+cli+'*, son dos proyectos muy distintos y cada uno responde a algo diferente. Te lo resumo 👇\n\n'
+    +'*🏖️ RESIDENCIAL PUERTA DEL MAR — Pimentel*\n'
+    +'Lotes urbanizados de 90 a 135 m², a 3 minutos de la playa y a 50 m de la autopista.\n'
+    +'Agua, desagüe y luz concluidos al 100%; pistas en adoquinado y entrega proyectada para el cuarto trimestre de 2026.\n'
+    +'Habilitación Urbana aprobada. Desde *'+dinero(desdePrecio('pdm'))+'*.\n'
+    +'_Para quien quiere construir su casa pronto o invertir en una zona ya consolidada._\n\n'
+    +'*🌿 CONDOMINIO BRISAS DE NAYLAMP — Lambayeque*\n'
+    +'Lotes para casa de campo desde 300 m², a 10 min de Chiclayo y 5 de Lambayeque.\n'
+    +'Condominio cerrado con pórtico, cerco perimetral y área social en obra (salón multiusos, hamacas, parrillas y fogatas).\n'
+    +'Terreno inscrito en SUNARP. Desde *'+dinero(desdePrecio('bdn'))+'*.\n'
+    +'_Para quien busca espacio, aire libre y un lugar de descanso familiar._\n\n'
+    +'En ambos el financiamiento es directo, con inicial desde 10% y hasta 120 meses. ✅\n\n'
+    +'Cuéntame algo para orientarte mejor: ¿lo piensas más como inversión o para construir tu casa? 💬');
+
+  // ── 2. CONVENCER ──────────────────────────────────────────────────────────
+  add('m4','Convencer','Documentos y respaldo legal','Cuando pregunta si es seguro','Confianza',
+    'Comparte el file completo y, si puedes, abre SUNARP en pantalla con él. Nada elimina el miedo como ver la partida en tiempo real.',
+    '*'+cli+'*, en una compra así la confianza lo es todo, y prefiero mostrártelo con documentos 👇\n\n'
+    +I.legal+'\n\n'
+    +'Todo esto es verificable por ti mismo: puedes entrar a la web de SUNARP desde tu celular y buscar la partida, o revisarlo con un abogado de confianza. Te envío el file completo del proyecto para que lo tengas.\n\n'
+    +(proy==='bdn'
+      ? '📝 Y te lo digo de frente desde ahora: hoy no es un lote independizado, es copropiedad inscrita. Es la figura con la que funcionan los condominios campestres en todo el Perú, y lo importante es que tu porcentaje queda a tu nombre en SUNARP, es transferible y heredable. Te lo explico con el contrato en la mano cuando quieras.\n\n'
+      : '📝 Un detalle importante: hoy el lote se vende como *bien futuro*, porque el proyecto está en obra. Cuando la Municipalidad apruebe la recepción de obras y se inscriba la independización, se firma la escritura pública y el lote pasa a tu nombre en Registros Públicos.\n\n')
+    +'_En Portada Blanca no vendemos promesas: vendemos lotes con todo en orden._ 🔐');
+
+  add('m5','Convencer','Cotización personalizada','Después de que elige un lote','Financiero',
+    'Nunca des el precio total sin la cuota. Cuando el cliente ve la cuota mensual, el precio deja de asustar.',
+    '*'+cli+'*, te preparé la simulación del lote que te gustó 👇\n\n'
+    +'📍 *'+I.nombre+'*\n'
+    +'📌 *'+loteRef+'* — '+detalle+'\n\n'
+    +'💰 Precio: *'+dinero(precio)+'*\n'
+    +'✅ Inicial ('+iniPct+'%): *'+dinero(inicial)+'*\n'
+    +'💵 Saldo a financiar: '+dinero(saldo)+'\n'
+    +'📆 *'+plazo+' cuotas de '+dinero2(cuota)+'* (TEA 22%)\n\n'
+    +'El financiamiento es *100% directo* con nosotros: sin banco, sin trámites de crédito y sin rechazos. Y puedes hacer prepagos a capital cuando tengas liquidez extra, para bajar el saldo y los intereses.\n\n'
+    +'Si quieres una cuota más cómoda, ajustamos el plazo o subimos un poco la inicial y te la recalculo al instante. ¿Qué te parece? 💬');
+
+  add('m6','Convencer','Invitación a la visita','Día 2 o 3 de conversación','Visita',
+    'La visita es la herramienta de cierre más fuerte. Ofrece movilidad y propón dos opciones de día: es más fácil elegir que decidir.',
+    '*'+cli+'*, hay algo que ninguna foto reemplaza: pararte en el terreno. 🏞️\n\n'
+    +'Cuando estás ahí ves el avance real, la ubicación, el tamaño del lote, y la decisión se vuelve mucho más fácil.\n\n'
+    +'Te propongo una *visita guiada a '+I.corto+'*, sin ningún compromiso. '
+    +(proy==='pdm'
+      ? 'Vas a ver el pórtico, las veredas terminadas y las calzadas en adoquinado — las obras hablan solas.'
+      : 'Vas a ver el pórtico terminado, el cerco vivo, el área social en obra y tu lote ya replanteado con hitos en el terreno.')+'\n\n'
+    +'🚗 Tenemos *movilidad propia y sin costo* para recogerte. Si puedes venir con tu pareja o alguien de confianza, mucho mejor: así deciden juntos. 👨‍👩‍👧\n\n'
+    +'¿Te acomoda más un día de semana o el sábado por la mañana? 📅');
+
+  add('m7','Convencer','Confirmación de la cita','24 horas antes','Pre-visita',
+    'Confirma siempre el día anterior: reduce a la mitad las citas que se caen.',
+    '¡Hola *'+cli+'*! 😊 Te escribo para confirmar nuestra visita de mañana a *'+I.corto+'*.\n\n'
+    +'🚗 Paso por ti sin costo. ¿Me confirmas la hora y el punto de encuentro?\n\n'
+    +'Lleva tu DNI por el control de ingreso. Si surge algo y necesitas reagendar, avísame con tiempo y lo movemos sin problema. 🙏\n\n'
+    +'Te va a gustar lo que vas a ver. ¡Nos vemos mañana! ✨');
+
+  add('m8','Convencer','Recordatorio del día','2 a 3 horas antes','Pre-visita',
+    'Mensaje corto y con energía. Si el cliente no responde, llama.',
+    '¡Buenos días, *'+cli+'*! ☀️\n\n'
+    +'Hoy conoces *'+I.corto+'*. Salgo puntual a recogerte y llevo el file del proyecto para que lo revises con calma ahí mismo. 📄\n\n'
+    +'Cualquier cosa antes de salir, escríbeme por aquí. ¡Nos vemos en un rato! 🚗💨');
+
+  // ── 3. CERRAR ─────────────────────────────────────────────────────────────
+  add('m9','Cerrar','Seguimiento post-visita','Máximo 24 horas después','Post-visita',
+    'Es el momento de mayor temperatura del proceso. No dejes pasar un día sin escribir.',
+    '*'+cli+'*, espero que hayas llegado bien. 😊\n\n'
+    +'Fue un gusto mostrarte *'+I.corto+'* ayer. Cuéntame, ¿qué fue lo que más te gustó? 🤩\n\n'
+    +'El *'+loteRef+'* sigue disponible: '+dinero(precio)+', con inicial de '+dinero(inicial)+' y '+plazo+' cuotas de *'+dinero2(cuota)+'*.\n\n'
+    +'Si te quedó alguna duda del contrato, los documentos o el financiamiento, te la resuelvo ahora mismo. Y si ya lo tienes decidido, con *'+sep+' de separación* lo reservamos a tu nombre mientras preparamos todo. 🔑\n\n'
+    +'¿Cómo lo ves? 💬');
+
+  add('m10','Cerrar','Seguimiento post-videollamada','El mismo día','Videollamada',
+    'Después de una videollamada, el siguiente paso siempre es la visita presencial.',
+    '*'+cli+'*, gracias por el tiempo de hoy. 🙏\n\n'
+    +'Te dejo por aquí el resumen de lo que vimos:\n\n'
+    +'📌 *'+loteRef+'* — '+dinero(precio)+'\n'
+    +'✅ Inicial ('+iniPct+'%): '+dinero(inicial)+'\n'
+    +'📆 '+plazo+' cuotas de *'+dinero2(cuota)+'*\n\n'
+    +'Sé que hay cosas que se sienten mucho mejor en persona: el tamaño del lote, el entorno, el avance de obra. Por eso te renuevo la invitación a visitarlo, con movilidad sin costo. 🚗\n\n'
+    +'¿Te organizo la visita para este fin de semana? 📅');
+
+  add('m11','Cerrar','Reactivación','5 a 7 días sin respuesta','Reactivación',
+    'Nunca escribas solo "¿ya decidiste?". Reactiva con información nueva: avance de obra, un lote que se vendió, un cambio de precio.',
+    '¡Hola *'+cli+'*! ¿Cómo has estado? 😊\n\n'
+    +'Te escribo porque el *'+loteRef+'* que estabas viendo sigue disponible, y quería contarte cómo va el proyecto:\n\n'
+    +'⚠️ '+I.urgencia+'\n\n'
+    +'No quiero que lo pierdas por dejar pasar unos días. Y si algo te frenó —el precio, la cuota, el momento— dímelo con confianza y buscamos la forma. Para eso estoy. 🤝\n\n'
+    +'¿Lo conversamos? 💬');
+
+  add('m12','Cerrar','Avance de obra y prueba social','1 o 2 veces por semana','Prueba social',
+    (proy==='pdm'
+      ? 'En Puerta del Mar usa fotos de obra o vouchers de ventas reales: no tenemos testimonios de clientes autorizados en este proyecto.'
+      : 'En Brisas de Naylamp sí hay testimonios de clientes autorizados. Combínalos con fotos del avance del área social.'),
+    '*'+cli+'*, te comparto cómo avanza *'+I.corto+'* esta semana 👇\n\n'
+    +'📸 _[Adjuntar 2 o 3 fotos reales del avance de obra]_\n\n'
+    +I.urgencia+'\n\n'
+    +'Te lo cuento porque el *'+loteRef+'* todavía está disponible y es de los que más preguntan. Mientras siga en lista, tu cuota se mantiene en *'+dinero2(cuota)+'*.\n\n'
+    +'¿Lo aseguramos antes de que suba? 🔑');
+
+  add('m13','Cerrar','Separación del lote','Cuando ya está decidido','Cierre',
+    'No busques el cierre total de golpe: busca la separación. «No te pido que firmes hoy, solo que reserves tu ubicación mientras decides».',
+    '*'+cli+'*, ¡llegó el momento de hacer tuyo ese lote! 🔑\n\n'
+    +'Puedes asegurar el *'+loteRef+'* con *'+sep+' de separación*, y queda bloqueado a tu nombre por 5 días mientras completamos todo.\n\n'
+    +'*El proceso es simple* 👇\n'
+    +'1️⃣ Depositas la separación y firmamos la hoja de separación\n'
+    +'2️⃣ Me envías DNI, correo y un recibo de servicio\n'
+    +'3️⃣ Pagas tu inicial de *'+dinero(inicial)+'* ('+iniPct+'%)\n'
+    +'4️⃣ Firmamos el contrato ante notario\n'
+    +'5️⃣ Arrancan tus '+plazo+' cuotas de '+dinero2(cuota)+'\n\n'
+    +'Puedes depositar aquí 👇\n\n'+CUENTAS[moneda]+'\n\n'
+    +'Envíame el voucher y yo me encargo del resto. ¿Lo hacemos hoy? 💪');
+
+  add('m14','Cerrar','Pendiente de depósito','1 o 2 días después de acordarlo','Seguimiento',
+    'Si se demora, pregunta qué pasó antes de insistir con el depósito. Casi siempre hay una duda detrás, no falta de interés.',
+    '¡Hola *'+cli+'*! 😊\n\n'
+    +'Quedamos en coordinar el depósito de separación del *'+loteRef+'*. ¿Cómo vas con eso?\n\n'
+    +'Con *'+sep+'* el lote queda reservado a tu nombre y nadie más puede tomarlo mientras preparas la inicial de '+dinero(inicial)+'. 🔐\n\n'
+    +'Si algo se complicó o quieres ajustar la inicial o el plazo para que te acomode mejor, dímelo con confianza y lo vemos. 🤝\n\n'
+    +CUENTAS[moneda]);
+
+  add('m15','Cerrar','Cierre con urgencia real','Cuando lleva días dándole vueltas','Urgencia',
+    'Urgencia real, nunca inventada: avance de obra, lista de precios o lotes que ya se vendieron. Muéstrale el plano con los lotes tomados.',
+    '*'+cli+'*, quiero ser honesto contigo antes de que pase más tiempo. 🤝\n\n'
+    +'⚠️ '+I.urgencia+'\n\n'
+    +'El *'+loteRef+'* sigue disponible hoy, pero no puedo garantizártelo mucho más: no se bloquea sin separación.\n\n'
+    +'Hoy lo tienes en '+dinero(precio)+', con cuotas de *'+dinero2(cuota)+'*. Esperar puede significar pagar más por el mismo lote, o encontrarlo ya vendido. 😟\n\n'
+    +'Dime qué necesitas para decidir hoy y lo resolvemos juntos. Con *'+sep+'* lo aseguramos mientras tanto. 💬');
+
+  // ── 4. POST-VENTA ─────────────────────────────────────────────────────────
+  add('m16','Post-venta','Depósito recibido','Apenas llega el voucher','Confirmación',
+    'Confirma el mismo día. La ansiedad post-compra se cura con comunicación rápida.',
+    '*¡'+cli+', recibimos tu depósito!* 🎉\n\n'
+    +'Queda confirmada la separación del *'+loteRef+'* en *'+I.nombre+'*. El lote ya está bloqueado a tu nombre. 🔐\n\n'
+    +'¡Felicitaciones por la decisión! 🙌 En un momento te escribo con los datos que necesito para preparar tu contrato.\n\n'
+    +'Cualquier cosa, aquí estoy. 😊');
+
+  add('m17','Post-venta','Datos para el contrato','Dentro de las 24 horas','Contrato',
+    'Explícale la reserva de propiedad, la construcción desde el 25% y la penalidad del '+I.penalidad+' ANTES de la firma. Decirlo claro desde el inicio evita reclamos después.',
+    '*'+cli+'*, para preparar tu contrato necesito estos datos 👇\n\n'
+    +'1️⃣ *DNI* del titular (y del cónyuge si corresponde)\n'
+    +'2️⃣ *Estado civil* y domicilio\n'
+    +'3️⃣ *Correo electrónico*\n'
+    +'4️⃣ *Número de celular*\n'
+    +'5️⃣ Un *recibo de servicio* (agua, luz o teléfono)\n\n'
+    +'📅 Fecha tentativa de firma: *'+firma+'*\n'
+    +'💡 La legalización de firma en notaría la asume el cliente (S/ 40).\n\n'
+    +'Antes de firmar te voy a explicar con calma tres puntos del contrato, para que no te quede ninguna sorpresa: la propiedad queda reservada a nombre de la empresa hasta que termines de pagar, puedes construir recién desde el 25% pagado, y si el contrato se resuelve por falta de pago o desistimiento se retiene el '+I.penalidad+' de lo pagado.\n\n'
+    +'Te paso el cronograma de pagos cuota por cuota para que lo revisemos juntos. 📋\n\n'
+    +'Quedo atento a tus documentos. 🙏');
+
+  add('m18','Post-venta','Bienvenida y referidos','Después de la firma','Bienvenida',
+    'El mejor momento para pedir referidos es justo después de la firma, cuando la emoción está arriba.',
+    '*¡'+cli+', bienvenido a la familia Portada Blanca!* 🎉🏡\n\n'
+    +'El *'+loteRef+'* en *'+I.nombre+'* ya es tuyo. Es un honor que hayas confiado en nosotros. 💛\n\n'
+    +'Tres cosas prácticas para que todo fluya 👇\n'
+    +'📲 Envía el voucher de cada cuota a cobranzas (*953 820 522*) y guarda todos tus vouchers: el notario te los va a pedir para la escritura.\n'
+    +'📈 Si en algún momento tienes liquidez extra, puedes amortizar a capital escribiendo a cobranzas@portadablanca.com\n'
+    +'📸 Te seguiré enviando fotos del avance de obra para que veas cómo crece tu inversión.\n\n'
+    +'Soy *'+ase+'* ('+cel+') y sigo siendo tu contacto para lo que necesites. 😊\n\n'
+    +'Y si conoces a alguien que esté buscando un lote seguro, con gusto lo atiendo de mi parte. 🤝\n\n'
+    +'_¡Gracias por elegir Portada Blanca!_ 💛');
+
+  // ── OBJECIONES ────────────────────────────────────────────────────────────
+  var OBJ=[];
+  if(proy==='pdm'){
+    OBJ=[
+      {t:'💸 "El precio me parece alto"',q:'Cuando compara precios sin mirar obras',
+       m:'*'+cli+'*, te entiendo, y por eso prefiero comparar con números sobre la mesa. 🤝\n\nEl *'+loteRef+'* está en '+dinero(precio)+', y eso incluye agua, desagüe y luz ya instalados, veredas concluidas y pistas en adoquinado. No es un terreno al que después le falte todo.\n\nEn zonas consolidadas de Pimentel el m² ya supera los S/ 1,500. Aquí estás comprando infraestructura terminada a un precio que todavía es competitivo.\n\nY sobre todo: no lo pagas de golpe. Con '+iniPct+'% de inicial son '+plazo+' cuotas de *'+dinero2(cuota)+'*. ¿Ajustamos el plazo para que te acomode mejor? 💬'},
+      {t:'🏖️ "Queda lejos del mar"',q:'Cuando esperaba estar frente a la playa',
+       m:'*'+cli+'*, estamos a solo 3 minutos de la playa, y esa distancia en realidad juega a tu favor. 🏖️\n\nEstar literalmente frente al mar significa exposición directa a la brisa marina y la salinidad, que acelera el deterioro de chapas, rejas, bisagras y fachadas.\n\nEn Puerta del Mar disfrutas la cercanía sin ese desgaste, y además usamos materiales y aditivos pensados para prevenir el salitre.\n\nTienes el mar a 3 minutos y la ciudad a 10. Ese equilibrio es lo que hace que la zona se esté valorizando tanto. 📈'},
+      {t:'🏗️ "¿Las obras avanzan de verdad?"',q:'Cuando desconfía del avance',
+       m:'*'+cli+'*, esa es justo la diferencia con otros proyectos, y la mejor forma de comprobarlo es verlo. 👀\n\nYa están *concluidos al 100%*: agua potable, alcantarillado y electrificación. También veredas, sardineles, buzones, pórtico de ingreso, cerco perimétrico y caseta de seguridad.\n\n🏗️ En obra ahora mismo: las calzadas con adoquín de concreto.\n📅 Entrega proyectada: cuarto trimestre de 2026.\n\nTe invito a verlo tú mismo, con movilidad sin costo. Las obras hablan solas. 🚗'},
+      {t:'🔍 "¿Cómo sé que no es una estafa?"',q:'Cuando pide garantías',
+       m:'*'+cli+'*, haces muy bien en preguntarlo. Revisemos los documentos juntos ahora mismo 👇\n\n📄 Partida registral SUNARP N° *11469105* — la puedes verificar desde tu celular\n🏛️ Licencia de Habilitación Urbana N° *000018-2025 MDP/GDTI*, Municipalidad de Pimentel\n💧 Factibilidad de agua y desagüe de EPSEL — Resolución N° 289\n⚡ Redes eléctricas aprobadas por ENSA/Distriluz\n\nTodos son documentos oficiales, emitidos por la entidad competente. Te envío el file completo del proyecto para que lo revises con quien tú quieras. 📲\n\nY si prefieres, te acompaño a la oficina: Cl. Izaga 778, Chiclayo.'},
+      {t:'💰 "No tengo para la inicial"',q:'Cuando el capital es el freno',
+       m:'*'+cli+'*, esto es justo para lo que está pensado nuestro financiamiento. ✅\n\nLa inicial mínima es el 10%: para el *'+loteRef+'* son *'+dinero(precio*0.10)+'*. Nada de evaluación crediticia ni historial bancario; solo DNI, correo y un recibo de servicio.\n\nY para empezar, la separación es de *'+sep+'*: con eso el lote queda bloqueado a tu nombre mientras completas la inicial.\n\nSi quieres, armamos el plan al revés: dime cuánto puedes pagar al mes y buscamos el lote y el plazo que calcen con eso. 💬'},
+      {t:'📊 "La TEA de 22% es alta"',q:'Cuando compara tasas',
+       m:'*'+cli+'*, te entiendo, pero mírala en contexto. 📊\n\n22% TEA es de las tasas más bajas del rubro en financiamiento directo: en otros proyectos de la zona no bajan del 27%. Y aquí no hay banco de por medio, ni evaluación crediticia, ni comisiones de desembolso.\n\nAdemás tienes *prepago a capital*: cada vez que tengas liquidez extra puedes amortizar, bajar el saldo y pagar menos intereses. Solo escribes a cobranzas y te enviamos la propuesta.\n\nSi quieres pagar menos intereses, la vía más directa es subir un poco la inicial o acortar el plazo. ¿Te calculo las dos opciones? 💬'},
+      {t:'⏳ "Prefiero esperar a que estén las pistas"',q:'Cuando quiere postergar',
+       m:'*'+cli+'*, lo entiendo, pero quiero que tomes la decisión con toda la información. 🤝\n\nLas pistas están en la etapa final de adoquinado: es el último trabajo pendiente. Y cuando terminen, el precio sube — gerencia ya tiene proyectado un incremento de +10% en la lista.\n\nEsperar no te va a dar un mejor lote: te va a dar el mismo lote más caro, si es que sigue disponible.\n\nHoy el *'+loteRef+'* está en '+dinero(precio)+'. Con '+sep+' lo aseguras al precio de hoy. ¿Lo bloqueamos? 🔑'},
+      {t:'🏘️ "Vi otro proyecto más barato"',q:'Cuando compara con la competencia',
+       m:'*'+cli+'*, antes de compararlos por precio, hazle al otro proyecto estas tres preguntas 🤔\n\n1️⃣ ¿Tiene la licencia de habilitación urbana aprobada?\n2️⃣ ¿Tiene agua, desagüe y luz ya instalados en cada lote?\n3️⃣ ¿Veredas y electrificación concluidas?\n\nMuchos proyectos ofrecen precios bajos porque venden sin obras o con el terreno sin sanear. Eso no es más barato: es más riesgoso.\n\nEn Puerta del Mar la infraestructura es real y verificable hoy. Si quieres, visitamos los dos y lo comparas con tus propios ojos. 🚗'}
+    ];
+  } else {
+    OBJ=[
+      {t:'📜 "Me da miedo lo de acciones y derechos"',q:'La objeción número uno en BDN',
+       m:'*'+cli+'*, esa desconfianza es muy válida: ha habido casos mal manejados. La diferencia está en cómo se hace. 🤝\n\nEn Brisas de Naylamp las acciones y derechos se inscriben en SUNARP, en la *Partida N° 02204081*, sin cargas ni gravámenes. El contrato se firma ante notario, y al terminar tu pago recibes la minuta para tramitar tu escritura pública e inscribirla.\n\nEs copropiedad legal, reconocida por el Código Civil peruano: tu nombre queda inscrito con el porcentaje que corresponde a tu lote, y eso es transferible y heredable.\n\nLo informal sería vender sin inscribir y sin escritura. Aquí es exactamente lo contrario.\n\n¿Quieres que busquemos juntos la partida en la web de SUNARP ahora mismo? 📲'},
+      {t:'💧 "¿Y el agua? ¿Cómo la garantizan?"',q:'La pregunta clave en un proyecto de campo',
+       m:'*'+cli+'*, esta es justo la gran diferencia con otros proyectos de campo. 💧\n\nTenemos un expediente técnico completo: un estudio geofísico e hidrogeológico confirmó zona favorable para pozo tubular a 35 metros de profundidad.\n\nEl sistema incluye cámara de bombeo, tanque elevado para distribución por gravedad, red interna de alcantarillado con cámaras de inspección y una planta de tratamiento propia del condominio. Cada lote tiene su caja de agua y su caja de desagüe.\n\nHay proyectos que venden campo sin ningún servicio. Aquí el sistema lo diseñó un ingeniero colegiado y los planos están en el file del proyecto, que te puedo enviar ahora. 📄'},
+      {t:'🛣️ "El camino de acceso no está pavimentado"',q:'Cuando llega por la trocha',
+       m:'*'+cli+'*, tienes razón, y te lo digo de frente: es un camino vecinal de tierra, como en la gran mayoría de condominios campestres del Perú. 🛣️\n\nY mira el otro lado: eso es justamente lo que mantiene la tranquilidad y la privacidad de la zona. Es perfectamente transitable para cualquier vehículo, y estamos a solo 4 minutos en auto desde la Panamericana.\n\nConforme crezca el condominio y la zona, el mejoramiento vial llega solo — y cuando llega, tu lote vale más. 📈'},
+      {t:'📐 "No tengo título independizado"',q:'Cuando le preocupa no tener partida propia',
+       m:'*'+cli+'*, es correcto, y prefiero que lo tengas claro desde ahora: hoy adquieres copropiedad, con tu nombre en SUNARP como propietario de un porcentaje del terreno y tu lote asignado en el plano de lotización. 📐\n\nAsí funcionan los condominios rurales y campestres en todo el Perú.\n\nLa independización depende de pasos técnicos y del cambio de zonificación conforme la zona se urbanice. El terreno ya está inscrito, saneado y con plano interno, que son justamente los pasos previos.\n\nY aunque no se independice, tu copropiedad está inscrita, es transferible y heredable. Tu inversión está protegida por ley en cualquier escenario. 🔐'},
+      {t:'🏦 "El banco no me va a financiar"',q:'Cuando pensaba en crédito hipotecario',
+       m:'*'+cli+'*, correcto: los bancos exigen partida independizada. Y por eso nosotros no te mandamos al banco. 🙌\n\nEl financiamiento es *100% directo con Portada Blanca*:\n✅ Inicial desde el 10%\n✅ Hasta 120 meses de plazo\n✅ Sin evaluación crediticia ni historial bancario\n✅ Solo DNI, correo y un recibo de servicio\n✅ Prepago a capital cuando quieras, sin penalidad\n\nPara el *'+loteRef+'*: inicial de '+dinero(inicial)+' y '+plazo+' cuotas de *'+dinero2(cuota)+'*.\n\n¿Te parece si lo vemos con calma? 💬'},
+      {t:'🏡 "¿Puedo construir mi casa ahí?"',q:'Cuando piensa en construir',
+       m:'*'+cli+'*, sí. 🏡 La zonificación permite casas de campo y uso residencial campestre, y puedes construir respetando los linderos del plano interno del condominio.\n\nPara la luz tienes dos caminos: solicitar el servicio a ENSA/Electronorte presentando tu contrato de compra, o instalar paneles solares, que hoy es una opción moderna y de bajo costo.\n\nUn punto importante para que lo tengas presente: puedes empezar a construir una vez entregado formalmente el lote y habiendo pagado al menos el *25%* del precio. Te lo explico con el contrato en la mano antes de firmar. 📄'},
+      {t:'🦟 "¿Hay zancudos? Es zona de campo"',q:'Cuando le preocupa el entorno natural',
+       m:'*'+cli+'*, es una zona de campo, así que sí hay vida natural, igual que en cualquier casa de playa o de campo del norte del Perú. 🌿\n\nLo que más influye es cómo construyes: mallas en las ventanas y vegetación que repele en lugar de atraer insectos hacen toda la diferencia. Además la zona tiene clima cálido y seco, entre 15 y 25°C.\n\nY algo que sí controlamos nosotros: las aguas residuales van a una planta de tratamiento diseñada por ingenieros, no a pozos improvisados. Eso evita el principal foco de insectos en proyectos de campo. ✅'},
+      {t:'🏘️ "Vi otro terreno más barato en la zona"',q:'Cuando compara con ventas informales',
+       m:'*'+cli+'*, antes de compararlo por precio, hazle tres preguntas a ese terreno 🤔\n\n1️⃣ ¿Está inscrito en SUNARP?\n2️⃣ ¿Tiene estudio técnico de agua y un sistema de desagüe diseñado?\n3️⃣ ¿Te firman contrato ante notario?\n\nMuchos terrenos campestres más baratos son ventas informales, sin respaldo registral ni servicios.\n\nY mira el valor real: en Chiclayo o Lambayeque el m² urbano cuesta entre S/ 800 y S/ 1,500. Aquí estás por debajo de S/ 300 el m², con agua, desagüe, condominio cerrado y área social.\n\nPor el precio de 50 m² en la ciudad, tienes 300 m² aquí. Lo barato sin documentos termina saliendo muy caro. 💬'}
+    ];
+  }
+  OBJ.push({t:'⚖️ "¿Qué pasa si un mes no puedo pagar?"',q:'Duda sobre el contrato — respóndela ANTES de la firma',
+    m:'*'+cli+'*, te lo explico con total claridad, porque prefiero que lo sepas desde ahora y no después. 🤝\n\nCon *2 cuotas impagas* —seguidas o alternas— el contrato se resuelve de pleno derecho y la empresa retiene el *'+I.penalidad+' de lo pagado* como penalidad. El resto se devuelve sin intereses.\n\nPor eso te pido una sola cosa: si alguna vez tienes un problema, acércate *antes* de llegar a esas dos cuotas. Siempre es mejor conversar una alternativa a tiempo que perder parte de lo invertido.\n\nTambién puedes solicitar un refinanciamiento, que se evalúa caso por caso.\n\nY por el otro lado: si en algún momento te sobra liquidez, puedes amortizar a capital y reducir el saldo y los intereses. 💬'});
+  OBJ.push({t:'📅 "¿Cuándo el lote será legalmente mío?"',q:'Duda sobre el contrato',
+    m:'*'+cli+'*, te lo explico paso a paso. 📄\n\n'
+    +(proy==='pdm'
+      ? 'Se necesitan tres cosas: que termines de pagar el íntegro del precio, que la Municipalidad apruebe la recepción de obras y la independización, y que se firme e inscriba la escritura pública. Con esa inscripción en SUNARP, tú figuras como propietario del lote.\n\nMientras tanto, la propiedad queda reservada a favor de la empresa: es la garantía normal de una venta a crédito directo.\n\nNo te voy a dar una fecha exacta de escritura, porque depende de la municipalidad y de SUNARP, y prefiero no prometerte algo que no controlo. Lo que sí está definido es el compromiso de la empresa en el contrato: dejar el lote independizado, inscrito y con escritura.'
+      : 'Al terminar de pagar el íntegro del precio, se emite la minuta de compraventa para que tramites tu escritura pública en notaría y la inscribas en la Partida N° 02204081 de SUNARP. Ahí tu nombre queda registrado como copropietario del terreno, con el porcentaje que corresponde a tu lote.\n\nMientras terminas de pagar, la propiedad queda reservada a favor de la empresa: es la garantía normal de una venta a crédito directo.\n\nY quiero ser transparente contigo: en esta modalidad la empresa no está obligada a independizar el lote. Lo que sí tienes es copropiedad inscrita, transferible y heredable.')
+    +'\n\n¿Quieres que revisemos el contrato juntos antes de firmar? Lo hacemos con calma, cláusula por cláusula. 📋'});
+  OBJ.push({t:'🧱 "¿Desde cuándo puedo construir?"',q:'Duda sobre el contrato',
+    m:'*'+cli+'*, puedes iniciar la construcción cuando hayas pagado al menos el *25% del precio total*'+(proy==='bdn'?', con el lote ya entregado formalmente y previa evaluación de la empresa.':' y con autorización escrita de la empresa.')+' 🧱\n\nAntes de eso no se construye ni se cerca, y empezar a construir no cambia tus cuotas ni significa que el lote ya esté a tu nombre: la reserva de propiedad se mantiene hasta el pago total.\n\nPara el *'+loteRef+'*, el 25% equivale a *'+dinero(precio*0.25)+'*. Según tu plan de pagos, llegarías a ese punto en unos '+Math.max(1,Math.ceil((precio*0.25-inicial)/Math.max(cuota,1)))+' meses después de la inicial.\n\n¿Te armo el cronograma para que veas exactamente cuándo? 📅'});
+
+  pintar(M,OBJ,I);
+}
+
+// ─── PINTAR ─────────────────────────────────────────────────────────────────
+var MSGS=[];
+function pintar(M,OBJ,I){
+  MSGS=M;
+  var nav=document.getElementById('nav'), stage=document.getElementById('stage');
+  nav.innerHTML=''; stage.innerHTML='';
+  var grupoPrev='';
+  M.forEach(function(m,i){
+    if(m.grupo!==grupoPrev){
+      var s=document.createElement('div'); s.className='sep'; s.textContent=m.grupo; nav.appendChild(s); grupoPrev=m.grupo;
+    }
+    var b=document.createElement('button');
+    b.id='nav-'+m.id;
+    b.innerHTML='<span class="n">'+(i+1)+'</span><span>'+m.nombre+'</span>';
+    b.onclick=function(){ir(m.id);};
+    nav.appendChild(b);
+
+    var d=document.createElement('div'); d.className='step'; d.id='step-'+m.id;
+    d.innerHTML='<div class="card">'
+      +'<div class="card-top"><div class="num">'+(i+1)+'</div>'
+      +'<div class="tt"><b>'+m.nombre+'</b><span>'+m.cuando+'</span></div>'
+      +'<span class="tag">'+m.tag+'</span></div>'
+      +'<div class="card-body">'
+      +'<div class="tip">💡 <div><b>Tip:</b> '+m.tip+'</div></div>'
+      +'<div class="chat"><div class="bubble" id="txt-'+m.id+'"></div>'
+      +'<div class="meta"><span id="len-'+m.id+'"></span></div></div>'
+      +'<button class="copy" onclick="copiar(\''+m.id+'\',this)">Copiar mensaje</button>'
+      +'</div></div>';
+    stage.appendChild(d);
+    document.getElementById('txt-'+m.id).innerHTML=wa(m.texto);
+    document.getElementById('len-'+m.id).textContent=m.texto.length+' caracteres';
+  });
+
+  // Objeciones
+  var sep=document.createElement('div'); sep.className='sep'; sep.textContent='Objeciones'; nav.appendChild(sep);
+  var bo=document.createElement('button'); bo.id='nav-obj';
+  bo.innerHTML='<span class="n">!</span><span>Respuestas a objeciones</span>';
+  bo.onclick=function(){ir('obj');}; nav.appendChild(bo);
+
+  var od=document.createElement('div'); od.className='step'; od.id='step-obj';
+  var subnav='', subs='';
+  OBJ.forEach(function(o,i){
+    subnav+='<button class="sb'+(i===0?' on':'')+'" onclick="sub(\'o'+i+'\',this)">'+o.t+'</button>';
+    subs+='<div class="sub'+(i===0?' on':'')+'" id="sub-o'+i+'">'
+      +'<div class="card"><div class="card-top"><div class="num">!</div>'
+      +'<div class="tt"><b>'+o.t+'</b><span>'+o.q+'</span></div><span class="tag">Objeción</span></div>'
+      +'<div class="card-body"><div class="chat"><div class="bubble" id="txt-o'+i+'"></div></div>'
+      +'<button class="copy" onclick="copiar(\'o'+i+'\',this)">Copiar respuesta</button></div></div></div>';
+  });
+  od.innerHTML='<div class="never"><h3>Lo que nunca debemos prometer</h3><ul>'
+    +'<li>No prometer una fecha exacta de escritura pública ni de inscripción: dependen de la municipalidad y de SUNARP.</li>'
+    +'<li>No decir que puede construir desde ya: la construcción se habilita desde el 25% pagado.</li>'
+    +'<li>No ofrecer descuentos por adelantar cuotas. El contrato dice expresamente que no procede.</li>'
+    +'<li>No suavizar la penalidad de '+I.penalidad+'. Explicarla completa desde el inicio evita reclamos después.</li>'
+    +'<li>No aceptar ni sugerir pagos a cuentas personales o del asesor. Solo las cuentas oficiales BBVA y BCP.</li>'
+    +'</ul></div>'
+    +'<div class="subnav">'+subnav+'</div>'+subs;
+  stage.appendChild(od);
+  OBJ.forEach(function(o,i){
+    document.getElementById('txt-o'+i).innerHTML=wa(o.m);
+    MSGS.push({id:'o'+i,texto:o.m});
+  });
+
+  ir('m1');
+}
+function wa(t){
+  return t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+    .replace(/\*([^*\n]+)\*/g,'<b>$1</b>')
+    .replace(/_([^_\n]+)_/g,'<i>$1</i>');
+}
+function ir(id){
+  activo=id;
+  document.querySelectorAll('.step').forEach(function(s){s.classList.remove('on');});
+  document.querySelectorAll('.nav button').forEach(function(b){b.classList.remove('on');});
+  var s=document.getElementById('step-'+id); if(s)s.classList.add('on');
+  var b=document.getElementById('nav-'+id); if(b)b.classList.add('on');
+  if(window.innerWidth<900){document.getElementById('stage').scrollIntoView({behavior:'smooth',block:'start'});}
+}
+function sub(id,btn){
+  var p=btn.parentElement.parentElement;
+  p.querySelectorAll('.sub').forEach(function(s){s.classList.remove('on');});
+  p.querySelectorAll('.sb').forEach(function(b){b.classList.remove('on');});
+  document.getElementById('sub-'+id).classList.add('on');
+  btn.classList.add('on');
+}
+function copiar(id,btn){
+  var m=MSGS.find(function(x){return x.id===id;}); if(!m)return;
+  var fin=function(){btn.classList.add('done');btn.textContent='¡Copiado!';
+    setTimeout(function(){btn.classList.remove('done');btn.textContent=id.charAt(0)==='o'?'Copiar respuesta':'Copiar mensaje';},1800);};
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(m.texto).then(fin,function(){manual(m.texto,fin);});}
+  else manual(m.texto,fin);
+}
+function manual(t,cb){
+  var a=document.createElement('textarea'); a.value=t; a.style.position='fixed'; a.style.opacity='0';
+  document.body.appendChild(a); a.select();
+  try{document.execCommand('copy');cb();}catch(e){alert('Copia manual:\n\n'+t);}
+  document.body.removeChild(a);
 }
 </script>
 </body>
