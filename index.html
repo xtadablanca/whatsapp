@@ -5,20 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mensajes WhatsApp — Portada Blanca</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Arial',sans-serif;background:#f4f4f8;color:#1a1a2e;padding:1.5rem 1rem 3rem}
+body{font-family:'Figtree','Segoe UI',Arial,sans-serif;background:#f4f4f8;color:#1a1a2e;padding:1.5rem 1rem 3rem}
 .wrap{max-width:860px;margin:0 auto}
-.seq-hdr{background:#22285D;border-radius:16px;padding:1.25rem 1.5rem;margin-bottom:1.5rem;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.seq-hdr{background:#183450;border-radius:16px;padding:1.25rem 1.5rem;margin-bottom:1.5rem;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .seq-hdr-t{color:#fff;font-size:18px;font-weight:700;margin:0}
-.seq-hdr-s{color:#EBFFC4;font-size:12px;margin-top:3px;font-weight:600}
+.seq-hdr-s{color:#6ACDC9;font-size:12px;margin-top:3px;font-weight:600}
 .pill{font-size:11px;font-weight:700;padding:4px 12px;border-radius:20px;white-space:nowrap;display:inline-block}
-.pill-purple{background:#4519FF;color:#fff}
-.pill-green{background:#EBFFC4;color:#1a4a00}
+.pill-purple{background:#5F339A;color:#fff}
+.pill-green{background:#d9f3f2;color:#0d5c58}
 .pill-blue{background:#e6f0ff;color:#0a3080}
 .pill-orange{background:#fff0e0;color:#7a3500}
 .pill-red{background:#fce8e8;color:#7a0000}
-.pill-trust{background:#eae6ff;color:#22285D}
+.pill-trust{background:#ede7f7;color:#183450}
 .pill-teal{background:#e0f5f0;color:#0a5a44}
 .pill-gray{background:#ebebeb;color:#444}
 .aida-bar{display:flex;gap:6px;margin-bottom:8px;flex-wrap:wrap}
@@ -26,9 +28,9 @@ body{font-family:'Arial',sans-serif;background:#f4f4f8;color:#1a1a2e;padding:1.5
 .aida-A{background:#fce8e8;color:#7a0000}
 .aida-I{background:#e6f0ff;color:#0a3080}
 .aida-D{background:#fff0e0;color:#7a3500}
-.aida-Ac{background:#EBFFC4;color:#1a4a00}
+.aida-Ac{background:#d9f3f2;color:#0d5c58}
 .calc-box{background:#eeeef4;border-radius:14px;padding:1.25rem;margin-bottom:1rem}
-.sec-title{font-size:13px;font-weight:700;color:#4519FF;text-transform:uppercase;letter-spacing:.07em;margin:0 0 12px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.sec-title{font-size:13px;font-weight:700;color:#5F339A;text-transform:uppercase;letter-spacing:.07em;margin:0 0 12px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:10px}
 .grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:10px}
 .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:10px}
@@ -36,45 +38,50 @@ body{font-family:'Arial',sans-serif;background:#f4f4f8;color:#1a1a2e;padding:1.5
 .fi label{font-size:12px;color:#555;font-weight:600}
 .fi label .req{color:#e24b4a}
 .fi input,.fi select{font-size:13px;padding:7px 10px;border:1.5px solid #ccc;border-radius:8px;background:#fff;color:#1a1a2e;outline:none;transition:border .15s}
-.fi input:focus,.fi select:focus{border-color:#4519FF}
+.fi input:focus,.fi select:focus{border-color:#5F339A}
 .fi input.invalid,.fi select.invalid{border-color:#e24b4a;background:#fff5f5}
 .err-msg{font-size:11px;color:#e24b4a;margin-top:2px;display:none}
 .fi.has-error .err-msg{display:block}
 .tc-row{display:flex;align-items:center;gap:8px;margin-top:8px;background:#fff;border-radius:8px;padding:8px 12px;border:1px solid #ddd}
 .tc-row label{font-size:12px;color:#555;font-weight:600;white-space:nowrap}
 .tc-row input{font-size:13px;padding:5px 8px;border:1.5px solid #ccc;border-radius:6px;width:70px}
-.tc-row span{font-size:12px;color:#4519FF;font-weight:700}
+.tc-row span{font-size:12px;color:#5F339A;font-weight:700}
 .res-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}
 .res-card{background:#fff;border:1px solid #ddd;border-radius:10px;padding:10px 12px;text-align:center}
 .res-lbl{font-size:11px;color:#777;margin-bottom:4px}
-.res-val{font-size:16px;font-weight:700;color:#4519FF}
-.frac-box{background:#fff;border:1.5px solid #EBFFC4;border-radius:12px;padding:12px 14px;margin-top:10px;display:none}
-.frac-title{font-size:12px;font-weight:700;color:#1a4a00;margin-bottom:10px;display:flex;align-items:center;gap:6px}
+.res-val{font-size:16px;font-weight:700;color:#5F339A}
+.frac-box{background:#fff;border:1.5px solid #6ACDC9;border-radius:12px;padding:12px 14px;margin-top:10px;display:none}
+.frac-title{font-size:12px;font-weight:700;color:#0d5c58;margin-bottom:10px;display:flex;align-items:center;gap:6px}
 .frac-grid{display:grid;gap:8px}
-.frac-row{display:flex;justify-content:space-between;align-items:center;font-size:13px;padding:6px 10px;background:#f8fff4;border-radius:8px}
+.frac-row{display:flex;justify-content:space-between;align-items:center;font-size:13px;padding:6px 10px;background:#eefaf9;border-radius:8px}
 .frac-label{color:#555;font-weight:600}
-.frac-val{color:#22285D;font-weight:700}
+.frac-val{color:#183450;font-weight:700}
+.ini-chips{display:flex;gap:5px;flex-wrap:wrap;align-items:center;margin-top:5px}
+.ini-chip{font-size:11px;font-weight:700;padding:4px 11px;border:1.5px solid #cbb8e4;border-radius:20px;background:#fff;color:#5F339A;cursor:pointer;transition:all .15s}
+.ini-chip:hover{background:#ede7f7}
+.ini-chip.active{background:#5F339A;color:#fff;border-color:#5F339A}
+.ini-hint{font-size:10px;color:#888}
 .ver-toggle{display:flex;gap:6px;margin-bottom:8px}
 .ver-btn{padding:4px 14px;font-size:12px;font-weight:700;border:1.5px solid #ccc;border-radius:20px;background:#f0f0f6;color:#555;cursor:pointer;transition:all .15s}
-.ver-btn:hover{background:#eae6ff;color:#4519FF;border-color:#4519FF}
-.ver-btn.active{background:#4519FF;color:#fff;border-color:#4519FF}
+.ver-btn:hover{background:#ede7f7;color:#5F339A;border-color:#5F339A}
+.ver-btn.active{background:#5F339A;color:#fff;border-color:#5F339A}
 .tabs-wrap{background:#fff;border:1px solid #ddd;border-radius:14px;margin-bottom:1rem;overflow:hidden}
 .tabs-header{display:flex;overflow-x:auto;border-bottom:1.5px solid #e0e0e8;background:#f8f8fc;scrollbar-width:thin}
 .tab-btn{flex-shrink:0;padding:9px 14px;font-size:11.5px;font-weight:700;color:#777;background:transparent;border:none;cursor:pointer;border-bottom:3px solid transparent;transition:all .15s;white-space:nowrap}
-.tab-btn:hover{color:#4519FF;background:#f0f0ff}
-.tab-btn.active{color:#4519FF;border-bottom:3px solid #4519FF;background:#fff}
+.tab-btn:hover{color:#5F339A;background:#f3eefa}
+.tab-btn.active{color:#5F339A;border-bottom:3px solid #5F339A;background:#fff}
 .tabs-body{padding:1.25rem}
 .tab-panel{display:none}
 .tab-panel.active{display:block}
 .sub-tabs-header{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
 .sub-tab-btn{padding:6px 14px;font-size:12px;font-weight:700;color:#555;background:#f0f0f6;border:1.5px solid #ddd;border-radius:20px;cursor:pointer;transition:all .15s}
-.sub-tab-btn:hover{background:#eae6ff;color:#4519FF;border-color:#4519FF}
-.sub-tab-btn.active{background:#4519FF;color:#fff;border-color:#4519FF}
+.sub-tab-btn:hover{background:#ede7f7;color:#5F339A;border-color:#5F339A}
+.sub-tab-btn.active{background:#5F339A;color:#fff;border-color:#5F339A}
 .sub-panel{display:none}
 .sub-panel.active{display:block}
 .msg-card{background:#f8f8fc;border:1px solid #e8e8f0;border-radius:12px;padding:1rem 1.25rem;margin-bottom:12px}
 .msg-hdr{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:8px;gap:8px;flex-wrap:wrap}
-.msg-num{width:26px;height:26px;border-radius:50%;background:#4519FF;color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+.msg-num{width:26px;height:26px;border-radius:50%;background:#5F339A;color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
 .msg-meta{flex:1;margin-left:10px;min-width:0}
 .msg-name{font-size:13px;font-weight:700;color:#1a1a2e}
 .msg-when{font-size:11px;color:#777;margin-top:2px}
@@ -83,11 +90,11 @@ body{font-family:'Arial',sans-serif;background:#f4f4f8;color:#1a1a2e;padding:1.5
 .copy-btn{margin-top:10px;background:transparent;border:1px solid #ccc;border-radius:8px;padding:5px 14px;font-size:12px;color:#555;cursor:pointer;display:flex;align-items:center;gap:6px;width:fit-content;transition:background .15s}
 .copy-btn:hover{background:#f0f0f6}
 .divider{border:none;border-top:1px solid #e0e0e8;margin:12px 0}
-.tip{background:#EBFFC4;border-radius:10px;padding:10px 14px;margin-bottom:12px;font-size:12px;color:#1a4a00;display:flex;gap:8px;align-items:flex-start;line-height:1.5}
+.tip{background:#6ACDC9;border-radius:10px;padding:10px 14px;margin-bottom:12px;font-size:12px;color:#0d5c58;display:flex;gap:8px;align-items:flex-start;line-height:1.5}
 .tip i{font-size:15px;flex-shrink:0;margin-top:1px}
-.validate-btn{display:block;width:100%;padding:10px;background:#4519FF;color:#fff;border:none;border-radius:10px;font-size:14px;font-weight:700;cursor:pointer;margin-top:12px;transition:background .15s}
-.validate-btn:hover{background:#3310cc}
-.gen-ok{background:#EBFFC4;color:#1a4a00;border-radius:10px;padding:10px 14px;font-size:13px;font-weight:600;text-align:center;margin-top:10px;display:none;border:1.5px solid #a5d6a7}
+.validate-btn{display:block;width:100%;padding:10px;background:#5F339A;color:#fff;border:none;border-radius:10px;font-size:14px;font-weight:700;cursor:pointer;margin-top:12px;transition:background .15s}
+.validate-btn:hover{background:#44246f}
+.gen-ok{background:#6ACDC9;color:#0d5c58;border-radius:10px;padding:10px 14px;font-size:13px;font-weight:600;text-align:center;margin-top:10px;display:none;border:1.5px solid #a5d6a7}
 .precio-edit-note{font-size:11px;color:#888;margin-top:3px}
 @media(max-width:600px){.grid4,.grid3{grid-template-columns:1fr 1fr}.grid2{grid-template-columns:1fr}.res-grid{grid-template-columns:1fr}}
 </style>
@@ -98,9 +105,9 @@ body{font-family:'Arial',sans-serif;background:#f4f4f8;color:#1a1a2e;padding:1.5
 <div class="seq-hdr">
   <div>
     <p class="seq-hdr-t">Mensajes WhatsApp — Portada Blanca</p>
-    <p class="seq-hdr-s" id="hdr-sub">Brisas de Naylamp · Puerta del Mar · Financiamiento</p>
+    <p class="seq-hdr-s" id="hdr-sub">Brisas de Naylamp · Puerta del Mar · Financiamiento vigente (nov 2026)</p>
   </div>
-  <span class="pill pill-purple">17 MENSAJES</span>
+  <span class="pill pill-purple">18 MENSAJES</span>
 </div>
 
 <div class="calc-box">
@@ -126,7 +133,7 @@ body{font-family:'Arial',sans-serif;background:#f4f4f8;color:#1a1a2e;padding:1.5
     </div>
     <div class="fi">
       <label>Precio en Soles (TC 3.5)</label>
-      <input type="text" id="f-precio-pen" readonly style="background:#eae6ff;color:#22285D;font-weight:700;border-color:#c0b8ff">
+      <input type="text" id="f-precio-pen" readonly style="background:#ede7f7;color:#183450;font-weight:700;border-color:#cbb8e4">
     </div>
     <div class="fi">
       <label>Área (m²)</label>
@@ -136,20 +143,33 @@ body{font-family:'Arial',sans-serif;background:#f4f4f8;color:#1a1a2e;padding:1.5
 
   <div class="tc-row">
     <label>💱 Tipo de cambio fijo:</label>
-    <span id="tc-display" style="font-size:13px;font-weight:700;color:#4519FF">S/ 3.50 por USD</span>
+    <span id="tc-display" style="font-size:13px;font-weight:700;color:#5F339A">S/ 3.50 por USD</span>
   </div>
 
   <div class="divider"></div>
   <div class="grid3">
-    <div class="fi" id="fi-ini"><label>Inicial (%) <span class="req">*</span></label><input type="number" id="f-ini" value="" placeholder="Mín 10%" min="10" max="100" oninput="onIniChange()"><span class="err-msg">Mínimo 10%</span></div>
+    <div class="fi" id="fi-ini"><label>Inicial (%) <span class="req">*</span></label>
+      <input type="number" id="f-ini" value="" placeholder="Personalizable — mín 10%" min="10" max="100" oninput="onIniChange()">
+      <div class="ini-chips">
+        <button type="button" class="ini-chip" data-ini="10" onclick="setIni(10)">10%</button>
+        <button type="button" class="ini-chip" data-ini="15" onclick="setIni(15)">15%</button>
+        <button type="button" class="ini-chip" data-ini="20" onclick="setIni(20)">20%</button>
+        <button type="button" class="ini-chip" data-ini="25" onclick="setIni(25)">25%</button>
+        <span class="ini-hint">o escribe otro %</span>
+      </div>
+      <span class="err-msg">Mínimo 10%</span></div>
     <div class="fi" id="fi-plazo"><label>Plazo (meses) <span class="req">*</span></label>
-      <select id="f-plazo"><option value="">— Seleccionar —</option><option value="12">12</option><option value="24">24</option><option value="36">36</option><option value="48">48</option><option value="60">60</option><option value="72">72</option><option value="84">84</option><option value="96">96</option><option value="108">108</option><option value="120">120</option></select>
+      <select id="f-plazo"><option value="">— Seleccionar —</option></select>
       <span class="err-msg">Selecciona el plazo</span></div>
     <div class="fi">
       <label>Moneda en mensajes</label>
       <select id="f-moneda"><option value="pen">Soles (S/)</option><option value="usd">Dólares (USD)</option></select>
     </div>
   </div>
+  </div>
+
+  <div style="font-size:12px;background:#ede7f7;color:#183450;border-radius:8px;padding:8px 12px;margin-top:8px"><b>Financiamiento directo:</b> inicial desde 10% · plazo hasta 120 meses · todas las cuotas con interés (TEA 22%)</div>
+  <div id="piso-warn" style="display:none;font-size:12px;background:#fff5f5;color:#7a0000;border:1px solid #e24b4a;border-radius:8px;padding:8px 12px;margin-top:8px"></div>
 
   <button class="validate-btn" onclick="validateAndRender()"><i class="ti ti-refresh" style="vertical-align:-2px"></i> Generar mensajes personalizados</button>
   <div class="gen-ok" id="gen-ok">✅ ¡Mensajes generados! Revisa cada pestaña abajo.</div>
@@ -160,10 +180,6 @@ body{font-family:'Arial',sans-serif;background:#f4f4f8;color:#1a1a2e;padding:1.5
       <div class="res-card"><div class="res-lbl">Inicial</div><div class="res-val" id="r-ini">—</div></div>
       <div class="res-card"><div class="res-lbl">Cuota mensual</div><div class="res-val" id="r-cuota">—</div></div>
     </div>
-    <div class="frac-box" id="frac-box">
-      <div class="frac-title" id="frac-title"><i class="ti ti-calendar-stats"></i> Fraccionamiento de inicial — campaña de julio</div>
-      <div class="frac-grid" id="frac-grid"></div>
-    </div>
   </div>
 </div>
 
@@ -171,20 +187,21 @@ body{font-family:'Arial',sans-serif;background:#f4f4f8;color:#1a1a2e;padding:1.5
   <div class="tabs-header">
     <button class="tab-btn active" onclick="showTab('t1',this)">1. Primer contacto</button>
     <button class="tab-btn" onclick="showTab('t17',this)">2. Ficha proyecto</button>
-    <button class="tab-btn" onclick="showTab('t2',this)">3. Docs y confianza</button>
-    <button class="tab-btn" onclick="showTab('t3',this)">4. Simulación</button>
-    <button class="tab-btn" onclick="showTab('t4',this)">5. Invit. visita</button>
-    <button class="tab-btn" onclick="showTab('t5',this)">6. Conf. cita</button>
-    <button class="tab-btn" onclick="showTab('t6',this)">7. Post-visita</button>
-    <button class="tab-btn" onclick="showTab('t7',this)">8. Post-videollamada</button>
-    <button class="tab-btn" onclick="showTab('t8',this)">9. En duda 💬</button>
-    <button class="tab-btn" onclick="showTab('t9',this)">10. Reactivación</button>
-    <button class="tab-btn" onclick="showTab('t10',this)">11. Prueba social</button>
-    <button class="tab-btn" onclick="showTab('t11',this)">12. Pend. depósito</button>
-    <button class="tab-btn" onclick="showTab('t14',this)">13. Separación</button>
-    <button class="tab-btn" onclick="showTab('t12',this)">14. Cierre urgencia</button>
-    <button class="tab-btn" onclick="showTab('t15',this)">15. Post-depósito 🎉</button>
-    <button class="tab-btn" onclick="showTab('t16',this)">16. Felicitaciones 🏡</button>
+    <button class="tab-btn" onclick="showTab('t18',this)">3. ¿Cuál me conviene?</button>
+    <button class="tab-btn" onclick="showTab('t2',this)">4. Docs y confianza</button>
+    <button class="tab-btn" onclick="showTab('t3',this)">5. Simulación</button>
+    <button class="tab-btn" onclick="showTab('t4',this)">6. Invit. visita</button>
+    <button class="tab-btn" onclick="showTab('t5',this)">7. Conf. cita</button>
+    <button class="tab-btn" onclick="showTab('t6',this)">8. Post-visita</button>
+    <button class="tab-btn" onclick="showTab('t7',this)">9. Post-videollamada</button>
+    <button class="tab-btn" onclick="showTab('t8',this)">10. En duda 💬</button>
+    <button class="tab-btn" onclick="showTab('t9',this)">11. Reactivación</button>
+    <button class="tab-btn" onclick="showTab('t10',this)">12. Prueba social</button>
+    <button class="tab-btn" onclick="showTab('t11',this)">13. Pend. depósito</button>
+    <button class="tab-btn" onclick="showTab('t14',this)">14. Separación</button>
+    <button class="tab-btn" onclick="showTab('t12',this)">15. Cierre urgencia</button>
+    <button class="tab-btn" onclick="showTab('t15',this)">16. Post-depósito 🎉</button>
+    <button class="tab-btn" onclick="showTab('t16',this)">17. Felicitaciones 🏡</button>
   </div>
   <div class="tabs-body">
 
@@ -207,6 +224,17 @@ body{font-family:'Arial',sans-serif;background:#f4f4f8;color:#1a1a2e;padding:1.5
         <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
         <div class="bubble"><p class="ver-short" id="m17_s" style="display:block"></p><p class="ver-long" id="m17_l" style="display:none"></p></div>
         <button class="copy-btn" onclick="copyVer('m17')"><i class="ti ti-copy"></i> Copiar mensaje</button>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="t18">
+      <div class="tip"><i class="ti ti-bulb"></i><b>INTERÉS</b> — Cuando el prospecto no sabe cuál de los dos proyectos le conviene. Compara producto, uso y precio de entrada sin desmerecer ninguno.</div>
+      <div class="aida-bar"><span class="aida-tag aida-I">INTERÉS</span><span class="aida-tag aida-D">DESEO</span></div>
+      <div class="msg-card" id="card-m18">
+        <div class="msg-hdr"><div class="msg-num">3</div><div class="msg-meta"><div class="msg-name">Comparativa Puerta del Mar vs. Brisas de Naylamp</div><div class="msg-when">Cuando dice "¿cuál me conviene?" o consulta por ambos</div></div><span class="pill pill-blue">Comparativa</span></div>
+        <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
+        <div class="bubble"><p class="ver-short" id="m18_s" style="display:block"></p><p class="ver-long" id="m18_l" style="display:none"></p></div>
+        <button class="copy-btn" onclick="copyVer('m18')"><i class="ti ti-copy"></i> Copiar mensaje</button>
       </div>
     </div>
 
@@ -351,7 +379,7 @@ body{font-family:'Arial',sans-serif;background:#f4f4f8;color:#1a1a2e;padding:1.5
     </div>
 
     <div class="tab-panel" id="t9">
-      <div class="tip"><i class="ti ti-bulb"></i><b>ATENCIÓN + DESEO</b> — Reactivación diferenciada por proyecto: PDM → incremento por avance; BDN → precio de preventa.</div>
+      <div class="tip"><i class="ti ti-bulb"></i><b>ATENCIÓN + DESEO</b> — Reactivación diferenciada por proyecto: PDM → lotes independizados y avance de obra; BDN → avance del área social y precio de lista.</div>
       <div class="aida-bar"><span class="aida-tag aida-A">ATENCIÓN</span><span class="aida-tag aida-D">DESEO</span></div>
       <div class="msg-card" id="card-m9">
         <div class="msg-hdr"><div class="msg-num">10</div><div class="msg-meta"><div class="msg-name">Reactivación — prospecto frío</div><div class="msg-when">5–7 días sin respuesta</div></div><span class="pill pill-red">Reactivación</span></div>
@@ -364,6 +392,7 @@ body{font-family:'Arial',sans-serif;background:#f4f4f8;color:#1a1a2e;padding:1.5
     <div class="tab-panel" id="t10">
       <div class="tip"><i class="ti ti-bulb"></i><b>DESEO + ACCIÓN</b> — Prueba social con voucher de venta real. Lo que otros lograron convierte mejor que cualquier argumento.</div>
       <div class="aida-bar"><span class="aida-tag aida-D">DESEO</span><span class="aida-tag aida-Ac">ACCIÓN</span></div>
+      <div class="tip" style="background:#fff5f5;border-left:3px solid #e24b4a"><i class="ti ti-alert-triangle"></i> <b>Solo hay testimonios de clientes autorizados en Brisas de Naylamp y Santa Lucía.</b> En Puerta del Mar usa vouchers de venta real o fotos del avance de obra — nunca la imagen de un cliente sin su autorización.</div>
       <div class="msg-card" id="card-m10">
         <div class="msg-hdr"><div class="msg-num">11</div><div class="msg-meta"><div class="msg-name">Prueba social — voucher de venta real</div><div class="msg-when">Cuando el prospecto necesita validación externa</div></div><span class="pill pill-trust">Prueba social</span></div>
         <div class="ver-toggle"><button class="ver-btn active" data-ver="short" onclick="toggleVer(this)">📱 Versión corta</button><button class="ver-btn" data-ver="long" onclick="toggleVer(this)">📝 Versión completa</button></div>
@@ -547,11 +576,20 @@ var TC=3.5;
 function fmt(n){return Math.round(n).toLocaleString('es-PE');}
 function fmtDec(n){return n.toLocaleString('es-PE',{minimumFractionDigits:2,maximumFractionDigits:2});}
 function fmtUSD(n){return '$'+Math.round(n).toLocaleString('en-US');}
-function cuotaMensual(saldo,plazo){
-  if(plazo<=0||saldo<=0)return 0;
-  var tma=Math.pow(1.22,1/12)-1;
-  return saldo*(tma*Math.pow(1+tma,plazo))/(Math.pow(1+tma,plazo)-1);
+// TEA 22% → tasa mensual equivalente
+function amort(saldo,n){
+  if(n<=0||saldo<=0)return 0;
+  var i=Math.pow(1.22,1/12)-1;
+  return saldo*(i*Math.pow(1+i,n))/(Math.pow(1+i,n)-1);
 }
+// ─── FINANCIAMIENTO DIRECTO: TEA 22% sobre todo el saldo, hasta 120 meses ───
+var PLAZOS=[12,24,36,48,60,72,84,96,108,120];
+var INICIALES_REF=[10,15,20,25];
+function calcFin(saldo,plazo){
+  return {cuota:amort(saldo,plazo)};
+}
+// Precio de lista vigente por proyecto (piso comercial en soles)
+var PISO={pdm:100000,bdn:83000};
 function addWorkDays(n){
   var d=new Date();var added=0;
   while(added<n){d.setDate(d.getDate()+1);var day=d.getDay();if(day!==0&&day!==6)added++;}
@@ -594,17 +632,46 @@ function onLoteChange(){
   document.getElementById('f-precio-usd').value=Math.round(pusd);
   document.getElementById('f-precio-pen').value='S/ '+fmt(pusd*TC);
   document.getElementById('f-m2').value=opt.dataset.area+' m²';
+  checkPiso();
 }
 
 function onPrecioChange(){
   var pusd=parseFloat(document.getElementById('f-precio-usd').value)||0;
   document.getElementById('f-precio-pen').value=pusd>0?'S/ '+fmt(pusd*TC):'';
+  checkPiso();
 }
 
 // TC is fixed at 3.5
 
 function onIniChange(){
-  // just trigger recalc display if needed
+  var ini=parseFloat(document.getElementById('f-ini').value);
+  document.querySelectorAll('.ini-chip').forEach(function(b){
+    b.classList.toggle('active',parseFloat(b.dataset.ini)===ini);
+  });
+}
+function setIni(v){
+  document.getElementById('f-ini').value=v;
+  document.getElementById('fi-ini').classList.remove('has-error');
+  document.getElementById('f-ini').classList.remove('invalid');
+  onIniChange();
+}
+function llenarPlazos(){
+  var sel=document.getElementById('f-plazo');
+  sel.innerHTML='<option value="">— Seleccionar —</option>';
+  PLAZOS.forEach(function(p){
+    var o=document.createElement('option');o.value=p;o.textContent=p+' meses';sel.appendChild(o);
+  });
+}
+// Aviso si el precio queda por debajo del precio de lista vigente del proyecto
+function checkPiso(){
+  var proy=document.getElementById('f-proyecto').value;
+  var pusd=parseFloat(document.getElementById('f-precio-usd').value)||0;
+  var av=document.getElementById('piso-warn');
+  if(!proy||!pusd||!PISO[proy]){av.style.display='none';return;}
+  if(pusd*TC<PISO[proy]){
+    av.innerHTML='⚠️ El precio queda en S/ '+fmt(pusd*TC)+', por debajo del precio de lista vigente del proyecto (desde S/ '+fmt(PISO[proy])+'). Confirma con gerencia antes de enviarlo.';
+    av.style.display='block';
+  } else av.style.display='none';
 }
 
 function validateAndRender(){
@@ -651,57 +718,45 @@ function renderAll(){
   var ini_pen=ppen*(ini_pct/100);
   var saldo_usd=pusd-ini_usd;
   var saldo_pen=ppen-ini_pen;
-  var cuota_usd=cuotaMensual(saldo_usd,plazo);
-  var cuota_pen=cuotaMensual(saldo_pen,plazo);
+  var fin_usd=calcFin(saldo_usd,plazo);
+  var fin_pen=calcFin(saldo_pen,plazo);
 
   // Display currency
   var P = moneda==='usd'
-    ? {p:fmtUSD(pusd), ini:fmtUSD(ini_usd), saldo:fmtUSD(saldo_usd), cuota:fmtUSD(cuota_usd), sym:'USD'}
-    : {p:'S/ '+fmt(ppen), ini:'S/ '+fmt(ini_pen), saldo:'S/ '+fmt(saldo_pen), cuota:'S/ '+fmtDec(cuota_pen), sym:'PEN'};
+    ? {p:fmtUSD(pusd), ini:fmtUSD(ini_usd), saldo:fmtUSD(saldo_usd), cuota:fmtUSD(fin_usd.cuota), sym:'USD'}
+    : {p:'S/ '+fmt(ppen), ini:'S/ '+fmt(ini_pen), saldo:'S/ '+fmt(saldo_pen), cuota:'S/ '+fmtDec(fin_pen.cuota), sym:'PEN'};
+
+  // Plan de pago del saldo según el tramo de inicial (estrategia vigente)
+  var planTxt='📆 *'+plazo+' cuotas de '+P.cuota+'*';
+  var planCorto=plazo+' cuotas de '+P.cuota;
 
   // Project info
   var pn=proy==='pdm'?'Residencial Puerta del Mar — Pimentel':'Condominio Brisas de Naylamp — Lambayeque';
   var ubicacion=proy==='pdm'
     ?'A solo 3 minutos del balneario de Pimentel 🏖️ y cerca al filo de la pista 🛣️\n📍 https://maps.app.goo.gl/c59dVKco4DjqTWzC8'
-    :'A 5 minutos del Mall Aventura 🏬 de Chiclayo y a 5 minutos de Lambayeque\n📍 https://maps.app.goo.gl/9eBU3XBxrexJwq1EA';
+    :'A 10 minutos de Chiclayo 🏙️ y a 5 minutos de Lambayeque 🌿\n📍 https://maps.app.goo.gl/9eBU3XBxrexJwq1EA';
   var ubicacion_short=proy==='pdm'
     ?'A 3 min del balneario de Pimentel 🏖️ 📍 https://maps.app.goo.gl/c59dVKco4DjqTWzC8'
-    :'A 5 min del Mall Aventura de Chiclayo 🏬 📍 https://maps.app.goo.gl/9eBU3XBxrexJwq1EA';
+    :'A 10 min de Chiclayo y 5 min de Lambayeque 🌿 📍 https://maps.app.goo.gl/9eBU3XBxrexJwq1EA';
   var urgencia=proy==='pdm'
-    ?'En *Puerta del Mar* la entrega es a *fines de 2026* 🏗️ y el avance de obras es constante — cada etapa completada incrementa el precio. Los que compran hoy aseguran el mejor precio y reciben su lote este año. 📈'
-    :'*Brisas de Naylamp* está en etapa de preventa — el mejor momento para comprar al precio más bajo. Una vez cerrada esta etapa, los precios suben y no vuelven. 🔒';
+    ?'*Puerta del Mar* es una habilitación urbana con los *lotes ya independizados* 📄 — cada lote con su propia partida registral. La obra sigue avanzando y cada avance mueve el precio de lista hacia arriba. Quien compra hoy asegura el precio de hoy. 📈'
+    :'*Brisas de Naylamp* ya pasó la etapa de preventa 🔓 y el área social avanza: la zona de hamacas y el salón multiusos ya tienen obra. Cada avance se refleja en el precio de lista y los lotes disponibles son cada vez menos. 📈';
   var docs=proy==='pdm'
-    ?'📄 Partida Registral en Sunarp\n🏗️ Habilitación Urbana aprobada\n📋 Certificado de Zonificación y Vías\n🗺️ Plano de lotización y parques'
-    :'📄 Partida Registral en Sunarp\n📋 Certificado de Zonificación y Vías\n🗺️ Plano de agua y desagüe aprobado';
+    ?'📄 Partida registral propia del lote en Sunarp _(lote independizado)_\n🏗️ Habilitación Urbana aprobada\n📋 Certificado de Zonificación y Vías\n🗺️ Plano de lotización y parques'
+    :'📄 Partida Registral en Sunarp\n📝 La transferencia es por *acciones y derechos* sobre la partida del condominio — te lo explicamos con el contrato en la mano, sin letra chica\n📋 Certificado de Zonificación y Vías\n🗺️ Plano de agua y desagüe aprobado';
+  var infra=proy==='pdm'
+    ?'🌳 Parques\n💧 Agua y desagüe\n⚡ Luz\n🛣️ Pistas y veredas'
+    :'🛣️ Vías afirmadas y veredas\n💧 Agua por pozo tubular con tanque elevado\n🚰 Desagüe\n🌿 Área social en desarrollo: zona de hamacas y salón multiusos (ya con avance de obra); zona de fogatas y parrillas en una etapa posterior';
+  var desde=proy==='pdm'?'S/ 100,000':'S/ 83,000';
 
-  // Fraccionamiento campaña julio
-  var maxC=0;
-  if(ini_pct>=10&&ini_pct<=14)maxC=2;
-  else if(ini_pct>=15&&ini_pct<=19)maxC=3;
-  else if(ini_pct>=20&&ini_pct<=24)maxC=4;
-  else if(ini_pct>=25)maxC=5;
   var fracTxt='';
-  if(maxC>1){
-    var fracBox=document.getElementById('frac-box');
-    var fracGrid=document.getElementById('frac-grid');
-    var fracTitle=document.getElementById('frac-title');
-    fracTitle.innerHTML='<i class="ti ti-calendar-stats"></i> Fraccionamiento de inicial — campaña julio ('+ini_pct+'%)';
-    var fhtml='';
-    for(var q=1;q<=maxC;q++){
-      var cu=moneda==='usd'?fmtUSD(ini_usd/q):'S/ '+fmtDec(ini_pen/q);
-      fhtml+='<div class="frac-row"><span class="frac-label">'+q+' cuota'+(q>1?'s':'')+' de inicial</span><span class="frac-val">'+cu+' c/u</span></div>';
-    }
-    fracGrid.innerHTML=fhtml;
-    fracBox.style.display='block';
-    var cu1=moneda==='usd'?fmtUSD(ini_usd/maxC):'S/ '+fmtDec(ini_pen/maxC);
-    fracTxt='\n🗓️ *Campaña julio:* puedes fraccionar la inicial en hasta *'+maxC+' cuotas* de '+cu1+' c/u';
-  } else {
-    document.getElementById('frac-box').style.display='none';
-  }
+  var finBloque='• Inicial desde *10%* del valor del lote\n'
+    +'• Plazo de *hasta 120 meses*\n'
+    +'• Financiamiento *100% directo* — sin banco, sin trámites de crédito';
 
   document.getElementById('r-precio').textContent=P.p+(moneda==='usd'?' / S/ '+fmt(ppen):'');
-  document.getElementById('r-ini').textContent=P.ini+' ('+ini_pct+'%)'+( maxC>1?' — hasta '+maxC+' cuotas':'');
-  document.getElementById('r-cuota').textContent=P.cuota+'/mes · '+plazo+' meses';
+  document.getElementById('r-ini').textContent=P.ini+' ('+ini_pct+'%)';
+  document.getElementById('r-cuota').innerHTML=P.cuota+'<div style="font-size:11px;color:#777;font-weight:700">'+plazo+' meses · TEA 22%</div>';
 
   var cuentas=moneda==='usd'
     ?'🏦 *BBVA*\n   Cuenta Dólares ($): 0011-0285-01-00200539\n   CCI: 011-285-000100200539-43\n\n🏦 *BCP*\n   Cuenta Dólares ($): 305-2055532-1-66\n   CCI: 002-305-002055532166-18\n\nA nombre de: *Portada Blanca Constructora & Inmobiliaria*\nRUC: 20611225645'
@@ -714,46 +769,37 @@ function renderAll(){
   var fichaShort, fichaLong;
   if(proy==='pdm'){
     fichaShort='*Residencial Puerta del Mar — Pimentel* 🏖️\n\n'
-      +'🏠 Lotes residenciales de 90, 108 y 120 m²\n'
-      +'💡 Proyecto de habilitación urbana completa\n'
+      +'🏠 Lotes urbanizados de *90, 108 y 120 m²* — desde *'+desde+'*\n'
+      +'📄 Habilitación urbana con *lotes independizados* (partida propia por lote)\n'
       +'🌳 Parques · 💧 Agua y desagüe · ⚡ Luz · 🛣️ Pistas y veredas\n\n'
       +'📍 '+ubicacion_short+'\n\n'
-      +'🔐 Partida Registral en Sunarp · Habilitación Urbana aprobada\n'
-      +'💰 Financiamiento directo Hasta 120 meses';
+      +'💰 Financiamiento directo: inicial desde 10% y hasta *120 meses* de plazo';
     fichaLong='*'+cliente+'*, te cuento todo sobre *Residencial Puerta del Mar — Pimentel* 🏖️✨\n\n'
-      +'_Un proyecto residencial cerca a la playa, con habilitación urbana completa y seguridad jurídica total._ 💛\n\n'
+      +'_Un proyecto residencial cerca al mar, con habilitación urbana y los lotes ya independizados._ 💛\n\n'
       +'*📍 UBICACIÓN*\n'+ubicacion+'\n\n'
-      +'*🏠 TIPO DE PRODUCTO*\nLotes residenciales de *90, 108 y 120 m²*\n\n'
-      +'*🏗️ INFRAESTRUCTURA COMPLETA*\n'
-      +'🌳 Parques\n💧 Agua y desagüe\n⚡ Luz\n🛣️ Pistas y veredas\n\n'
-      +'*🔐 SEGURIDAD JURÍDICA*\n'
-      +'📄 Partida Registral en Sunarp\n🏗️ Habilitación Urbana aprobada\n📋 Certificado de Zonificación y Vías\n\n'
-      +'*💰 FINANCIAMIENTO*\n'
-      +'• Inicial desde 10% · fraccionable campaña julio\n'
-      +'• Financiamiento directo 100% — sin banco\n'
-      +'• hasta 120 meses\n\n'
+      +'*🏠 TIPO DE PRODUCTO*\nLotes urbanizados de *90, 108 y 120 m²* — precios desde *'+desde+'*\n\n'
+      +'*🏗️ INFRAESTRUCTURA*\n'+infra+'\n\n'
+      +'*🔐 SEGURIDAD JURÍDICA*\n'+docs+'\n\n'
+      +'*💰 FINANCIAMIENTO*\n'+finBloque+'\n\n'
       +'🚗 *Visita sin compromiso — movilidad propia para recogerte.*\n\n'
+      +'🎥 Mira el proyecto en video: youtube.com/@PortadaBlanca\n\n'
       +'_"La puerta de ingreso a tu felicidad"_ — Portada Blanca 💛';
   } else {
     fichaShort='*Condominio Brisas de Naylamp — Lambayeque* 🌿\n\n'
-      +'🏞️ Lotes para casa de campo *desde 300 m²* — cerca de la ciudad y de todo lo que necesitas\n'
-      +'🌳 Parques · 💧 Agua y desagüe · ⚡ Luz · 🛣️ Pistas y veredas\n\n'
+      +'🏞️ Lotes para casa de campo *desde 300 m²* — desde *'+desde+'*\n'
+      +'🛣️ Vías afirmadas y veredas · 💧 Agua por pozo tubular · 🚰 Desagüe\n'
+      +'🌿 Área social en desarrollo: zona de hamacas y salón multiusos\n\n'
       +'📍 '+ubicacion_short+'\n\n'
-      +'🔐 Partida Registral en Sunarp · Zonificación y Vías aprobados\n'
-      +'💰 Financiamiento directo Hasta 120 meses';
+      +'💰 Financiamiento directo: inicial desde 10% y hasta *120 meses* de plazo';
     fichaLong='*'+cliente+'*, te cuento todo sobre *Condominio Brisas de Naylamp — Lambayeque* 🌿✨\n\n'
-      +'_Un proyecto pensado en darte la paz y tranquilidad que buscas, cerca de la ciudad y de todo lo que necesitas._ 💛\n\n'
+      +'_Tu casa de campo a minutos de la ciudad: la paz que buscas, sin alejarte de todo lo que necesitas._ 💛\n\n'
       +'*📍 UBICACIÓN*\n'+ubicacion+'\n\n'
-      +'*🏠 TIPO DE PRODUCTO*\nLotes para casa de campo — en un entorno tranquilo y verde, a minutos de Chiclayo\n\n'
-      +'*🏗️ INFRAESTRUCTURA*\n'
-      +'🌳 Parques\n💧 Plano de agua y desagüe aprobado\n📋 Certificado de Zonificación y Vías\n\n'
-      +'*🔐 SEGURIDAD JURÍDICA*\n'
-      +'📄 Partida Registral en Sunarp\n📋 Certificado de Zonificación y Vías\n🗺️ Plano de agua y desagüe aprobado\n\n'
-      +'*💰 FINANCIAMIENTO*\n'
-      +'• Inicial desde 10% · fraccionable campaña julio\n'
-      +'• Financiamiento directo 100% — sin banco\n'
-      +'• hasta 120 meses\n\n'
+      +'*🏠 TIPO DE PRODUCTO*\nLotes para casa de campo *desde 300 m²* — precios desde *'+desde+'*\n\n'
+      +'*🏗️ INFRAESTRUCTURA*\n'+infra+'\n\n'
+      +'*🔐 SEGURIDAD JURÍDICA*\n'+docs+'\n\n'
+      +'*💰 FINANCIAMIENTO*\n'+finBloque+'\n\n'
       +'🚗 *Visita sin compromiso — movilidad propia para recogerte.*\n\n'
+      +'🎥 Mira el proyecto en video: youtube.com/@PortadaBlanca\n\n'
       +'_"La puerta de ingreso a tu felicidad"_ — Portada Blanca 💛';
   }
 
@@ -765,14 +811,39 @@ function renderAll(){
 
   setV('m17',fichaShort,fichaLong);
 
+  setV('m18',
+    '*'+cliente+'*, te resumo los dos 👇\n\n'
+    +'🏖️ *Puerta del Mar — Pimentel*\nLotes urbanizados de 90, 108 y 120 m², ya independizados. A 3 min del balneario. Desde *S/ 100,000*.\n_Ideal para construir tu casa o invertir cerca al mar._\n\n'
+    +'🌿 *Brisas de Naylamp — Lambayeque*\nLotes para casa de campo desde 300 m². A 10 min de Chiclayo y 5 de Lambayeque. Desde *S/ 83,000*.\n_Ideal si buscas espacio, verde y tranquilidad._\n\n'
+    +'Ambos con financiamiento directo, inicial desde 10% y hasta 120 meses. ¿Cuál te llama más? 💬',
+
+    '*'+cliente+'*, los dos proyectos son muy distintos y cada uno responde a una necesidad diferente. Te lo pongo simple 👇\n\n'
+    +'*🏖️ RESIDENCIAL PUERTA DEL MAR — Pimentel*\n'
+    +'• Lotes *urbanizados* de 90, 108 y 120 m²\n'
+    +'• Habilitación urbana con *lotes independizados* — cada lote con su partida registral\n'
+    +'• Agua, desagüe, luz, pistas, veredas y parques\n'
+    +'• A 3 minutos del balneario de Pimentel 🏖️\n'
+    +'• Precios desde *S/ 100,000*\n'
+    +'👉 _Para quien quiere construir su casa o invertir en una zona que crece cada año._\n\n'
+    +'*🌿 CONDOMINIO BRISAS DE NAYLAMP — Lambayeque*\n'
+    +'• Lotes para *casa de campo desde 300 m²* — más del triple de área\n'
+    +'• Vías afirmadas, veredas, agua por pozo tubular con tanque elevado y desagüe\n'
+    +'• Área social en desarrollo: zona de hamacas y salón multiusos\n'
+    +'• A 10 minutos de Chiclayo y 5 de Lambayeque 🌿\n'
+    +'• Precios desde *S/ 83,000*\n'
+    +'👉 _Para quien busca espacio, aire libre y un refugio familiar cerca de la ciudad._\n\n'
+    +'*💰 En los dos:* financiamiento 100% directo, inicial desde 10% y hasta 120 meses de plazo. ✅\n\n'
+    +'🚗 Podemos visitar los dos el mismo día, sin compromiso. ¿Te organizo la ruta? 💬'
+  );
+
   setV('m2',
     '*'+cliente+'*, para que tengas tranquilidad desde el inicio 👇\n\n'+docs+'\n\nTodo verificable en Sunarp. En Portada Blanca no vendemos promesas — vendemos terrenos con todo en orden. 🔐',
     '*'+cliente+'*, sé que cuando se trata de una inversión importante, *la confianza lo es todo*. 🤝\n\nPor eso quiero mostrarte con *hechos*, no solo palabras. Aquí los documentos que respaldan *'+pn+'* 👇\n\n'+docs+'\n\nTodo está en regla y disponible para que lo revises con quien tú consideres. 🔍✅\n\n_En Portada Blanca no vendemos promesas. Vendemos terrenos con todo en orden._ 💪🏽'
   );
 
   setV('m3',
-    '*'+cliente+'*, aquí tu simulación para el *'+loteRef+'* 👇\n\n📍 *'+pn+'*\n💰 Precio: *'+P.p+'*'+(moneda==='usd'?' (S/ '+fmt(ppen)+')':'')+'\n✅ Inicial ('+ini_pct+'%): *'+P.ini+'*'+fracTxt+'\n📆 Cuota: *'+P.cuota+'*\n⏳ Plazo: '+plazo+' meses \n\nFinanciamiento 100% directo. Sin banco. 🙌',
-    '*'+cliente+'*, imagínate tener tu lote en *'+pn+'* pagando cómodamente mes a mes... 🌟\n\nTe hice tu *simulación personalizada* 👇\n\n📍 *Proyecto:* '+pn+'\n📌 *'+loteRef+'*\n💰 *Precio:* '+P.p+(moneda==='usd'?' / S/ '+fmt(ppen):'')+'\n✅ *Inicial ('+ini_pct+'%):* '+P.ini+'\n💵 *Saldo a financiar:* '+P.saldo+'\n📆 *Cuota mensual:* *'+P.cuota+'*\n⏳ *Plazo:* '+plazo+' meses '+fracTxt+'\n\nEl financiamiento es *100% directo* con nosotros. Sin banco, sin trámites, sin rechazos. 🙌\n\n¿Ajustamos el plazo o la inicial? 💬'
+    '*'+cliente+'*, aquí tu simulación para el *'+loteRef+'* 👇\n\n📍 *'+pn+'*\n💰 Precio: *'+P.p+'*'+(moneda==='usd'?' (S/ '+fmt(ppen)+')':'')+'\n✅ Inicial ('+ini_pct+'%): *'+P.ini+'*'+fracTxt+'\n⏳ Plazo: '+plazo+' meses\n\n'+planTxt+'\n\nFinanciamiento 100% directo. Sin banco. 🙌',
+    '*'+cliente+'*, imagínate tener tu lote en *'+pn+'* pagando cómodamente mes a mes... 🌟\n\nTe hice tu *simulación personalizada* 👇\n\n📍 *Proyecto:* '+pn+'\n📌 *'+loteRef+'*\n💰 *Precio:* '+P.p+(moneda==='usd'?' / S/ '+fmt(ppen):'')+'\n✅ *Inicial ('+ini_pct+'%):* '+P.ini+fracTxt+'\n💵 *Saldo a financiar:* '+P.saldo+'\n⏳ *Plazo:* '+plazo+' meses\n\n*TU PLAN DE PAGO*\n'+planTxt+'\n\nEl financiamiento es *100% directo* con nosotros. Sin banco, sin trámites, sin rechazos. 🙌\n\n¿Ajustamos el plazo o la inicial? 💬'
   );
 
   setV('m4',
@@ -796,8 +867,8 @@ function renderAll(){
   );
 
   setV('m6',
-    '*'+cliente+'*, ¿qué fue lo que más te gustó? 🤩\n*'+loteRef+'* sigue disponible — cuota *'+P.cuota+'/mes*. ¿Damos el siguiente paso? 💬🔑',
-    '*'+cliente+'*, espero que hayas llegado bien a casa. 😊🏠\n\nFue un gusto mostrarte *'+pn+'* hoy. 🏡✨ ¿Qué fue lo que *más te gustó*? 🤩\n\n*'+loteRef+'* sigue disponible — cuota desde *'+P.cuota+'* al mes en '+plazo+' meses. 💛\n\n¿Hablamos para dar el siguiente paso? 💬🔑'
+    '*'+cliente+'*, ¿qué fue lo que más te gustó? 🤩\n*'+loteRef+'* sigue disponible — '+planCorto+'. ¿Damos el siguiente paso? 💬🔑',
+    '*'+cliente+'*, espero que hayas llegado bien a casa. 😊🏠\n\nFue un gusto mostrarte *'+pn+'* hoy. 🏡✨ ¿Qué fue lo que *más te gustó*? 🤩\n\n*'+loteRef+'* sigue disponible 💛\n\n'+planTxt+'\n\n¿Hablamos para dar el siguiente paso? 💬🔑'
   );
 
   setV('m7',
@@ -806,18 +877,19 @@ function renderAll(){
   );
 
   setV('m8a',
-    '*'+cliente+'*, entiendo — y quiero mostrarte los números reales 👇\n\n💰 Precio: '+P.p+'\n✅ Inicial ('+ini_pct+'%): '+P.ini+fracTxt+'\n📆 Cuota: *'+P.cuota+'/mes x '+plazo+' meses*\n\nFinanciamiento directo — sin banco, sin rechazos. 💪',
-    '*'+cliente+'*, entiendo perfectamente — el precio es un factor muy importante. 🤝\n\nPermíteme mostrarte los números reales del *'+loteRef+'* en *'+pn+'* 👇\n\n💰 Precio: *'+P.p+(moneda==='usd'?' / S/ '+fmt(ppen):'')+'\n✅ Inicial ('+ini_pct+'%): *'+P.ini+'*'+fracTxt+'\n💵 Saldo: '+P.saldo+'\n📆 Cuota: *'+P.cuota+'* al mes · '+plazo+' meses \n\nFinanciamiento *100% directo* con nosotros. Sin banco, sin rechazos. 💪\n\n¿Ajustamos el plazo para que la cuota sea más cómoda? 💬'
+    '*'+cliente+'*, entiendo — y quiero mostrarte los números reales 👇\n\n💰 Precio: '+P.p+'\n✅ Inicial ('+ini_pct+'%): '+P.ini+fracTxt+'\n\n'+planTxt+'\n\nFinanciamiento directo — sin banco, sin rechazos. 💪',
+    '*'+cliente+'*, entiendo perfectamente — el precio es un factor muy importante. 🤝\n\nPermíteme mostrarte los números reales del *'+loteRef+'* en *'+pn+'* 👇\n\n💰 Precio: *'+P.p+(moneda==='usd'?' / S/ '+fmt(ppen):'')+'\n✅ Inicial ('+ini_pct+'%): *'+P.ini+'*'+fracTxt+'\n💵 Saldo: '+P.saldo+'\n\n'+planTxt+'\n\nFinanciamiento *100% directo* con nosotros. Sin banco, sin rechazos. 💪\n\n¿Ajustamos el plazo para que la cuota sea más cómoda? 💬'
   );
 
   var plazoRows='';
-  [24,36,48,60,84,96,120].forEach(function(pl){
-    var c=moneda==='usd'?fmtUSD(cuotaMensual(saldo_usd,pl)):'S/ '+fmtDec(cuotaMensual(saldo_pen,pl));
+  PLAZOS.forEach(function(pl){
+    var f=calcFin(moneda==='usd'?saldo_usd:saldo_pen,pl);
+    var c=moneda==='usd'?fmtUSD(f.cuota):'S/ '+fmtDec(f.cuota);
     plazoRows+='📆 *'+pl+' meses* → '+c+'/mes\n';
   });
   setV('m8b',
-    '*'+cliente+'*, la cuota se ajusta al plazo 👇\n'+plazoRows+'💯 ¿Con cuál te sientes cómodo/a? 💬',
-    '*'+cliente+'*, esa es la mejor parte — la cuota *se ajusta al plazo que tú elijas*. 😊\n\n_Escenarios para el '+loteRef+'_ 👇\n\n'+plazoRows+'¿Con cuál te sentirías más cómodo/a? 💬'
+    '*'+cliente+'*, con tu inicial de '+ini_pct+'% la cuota se ajusta al plazo que elijas 👇\n'+plazoRows+'💯 ¿Con cuál te sientes cómodo/a? 💬',
+    '*'+cliente+'*, esa es la mejor parte — la cuota *se ajusta al plazo que tú elijas*. 😊\n\n_Escenarios para el '+loteRef+' con inicial de '+ini_pct+'%_ 👇\n\n'+plazoRows+'\n¿Con cuál te sentirías más cómodo/a? 💬'
   );
 
   setV('m8c',
@@ -841,13 +913,13 @@ function renderAll(){
   );
 
   setV('m8g',
-    '*'+cliente+'*, el financiamiento es *100% directo* con nosotros — inicial desde 10%'+fracTxt+' y hasta 120 meses. Sin banco, sin rechazos. ✅ ¿Lo vemos juntos? 💬',
-    '*'+cliente+'*, ¡esta es exactamente la situación para la que fue pensado nuestro financiamiento! 🙌\n\nEn Portada Blanca el financiamiento es *100% directo* con nosotros. ✅\n\n✅ Inicial desde 10%'+fracTxt+'\n✅ Hasta 120 meses\n✅ Sin banco · Sin rechazos · Sin trámites de crédito\n\nSi tienes la capacidad de pagar *'+P.cuota+' al mes*, puedes tener tu lote en *'+pn+'*. ¿Quieres que conversemos? 😊💬'
+    '*'+cliente+'*, el financiamiento es *100% directo* con nosotros — inicial desde 10% y hasta 120 meses de plazo. Sin banco, sin rechazos. ✅ ¿Lo vemos juntos? 💬',
+    '*'+cliente+'*, ¡esta es exactamente la situación para la que fue pensado nuestro financiamiento! 🙌\n\nEn Portada Blanca el financiamiento es *100% directo* con nosotros. ✅\n\n✅ Inicial desde 10%'+fracTxt+'\n✅ Hasta *120 meses* de plazo\n✅ Sin banco · Sin rechazos · Sin trámites de crédito\n\n'+planTxt+'\n\nSi puedes con *'+P.cuota+' al mes*, puedes tener tu lote en *'+pn+'*. ¿Conversamos? 😊💬'
   );
 
   setV('m8h',
-    '*'+cliente+'*, ¿estás comparando con lotes sin Sunarp, sin habilitación? 🤔 Un terreno informal "más barato" puede costarte mucho más después. 😟\n\nEl *'+loteRef+'* en '+pn+' → cuota *'+P.cuota+'/mes*. Seguridad jurídica total. 🔐 ¿Lo analizamos? 💬',
-    '*'+cliente+'*, entiendo que quieras asegurarte de que vale la pena. 🤝\n\nPermíteme una pregunta: _¿estás comparando con terrenos que tienen la misma seguridad jurídica?_ 🤔\n\nUn lote sin Sunarp, sin habilitación urbana o sin documentos en regla puede parecer más barato — pero si hay problemas legales después, recuperar ese dinero puede ser imposible. 😟\n\nEn Portada Blanca pagas por *seguridad total*:\n✅ Sunarp en regla · ✅ Habilitación Urbana · ✅ Financiamiento directo\n📆 Cuota desde *'+P.cuota+'/mes* en '+plazo+' meses\n\n_No estás pagando solo por tierra. Estás pagando por la tranquilidad de que tu inversión está protegida._ 🔐\n\n¿Ajustamos el plazo para que sea más cómodo? 💬'
+    '*'+cliente+'*, ¿estás comparando con lotes sin Sunarp, sin habilitación? 🤔 Un terreno informal "más barato" puede costarte mucho más después. 😟\n\nEl *'+loteRef+'* en '+pn+' → '+planCorto+'. Seguridad jurídica total. 🔐 ¿Lo analizamos? 💬',
+    '*'+cliente+'*, entiendo que quieras asegurarte de que vale la pena. 🤝\n\nPermíteme una pregunta: _¿estás comparando con terrenos que tienen la misma seguridad jurídica?_ 🤔\n\nUn lote sin partida registral, sin habilitación o sin documentos en regla puede parecer más barato — pero si hay problemas legales después, recuperar ese dinero puede ser imposible. 😟\n\nEn Portada Blanca pagas por *seguridad total*:\n'+(proy==='pdm'?'✅ Partida registral propia del lote · ✅ Habilitación Urbana aprobada':'✅ Partida en Sunarp · ✅ Zonificación y vías aprobadas')+' · ✅ Financiamiento directo\n📆 '+planCorto+'\n\n_No estás pagando solo por tierra. Estás pagando por la tranquilidad de que tu inversión está protegida._ 🔐\n\n¿Ajustamos el plazo para que sea más cómodo? 💬'
   );
 
   setV('m9',
@@ -866,8 +938,8 @@ function renderAll(){
   );
 
   setV('m14',
-    '*'+cliente+'*, asegura el *'+loteRef+'* hoy con *'+sep+'*. 🔑\n\n1️⃣ '+sep+' separación · 2️⃣ Inicial '+P.ini+(maxC>1?' (hasta '+maxC+' cuotas)':'')+' · 3️⃣ Firma · 4️⃣ *¡El lote es tuyo!* 🏡\n\n'+cuentas,
-    '*'+cliente+'*, ¡llegó el momento de hacer tuyo ese lote! 🔑🎉🏡\n\nPuedes asegurar el *'+loteRef+'* en *'+pn+'* con *solo '+sep+' de separación*. ✅\n\n*El proceso es muy sencillo* 👇\n\n1️⃣ Depositas *'+sep+'* de separación\n2️⃣ Coordinas tu inicial de *'+P.ini+'* ('+ini_pct+'%)'+(maxC>1?' — en hasta *'+maxC+' cuotas*':'')+'\n3️⃣ Firmamos el contrato\n4️⃣ *¡El lote es tuyo!* 🏡🎊\n\nPuedes depositar en 👇\n\n'+cuentas+'\n\n_Envíame el comprobante y yo me encargo de todo._ ¿Lo hacemos *ahora*? 💪😊'
+    '*'+cliente+'*, asegura el *'+loteRef+'* hoy con *'+sep+'*. 🔑\n\n1️⃣ '+sep+' separación · 2️⃣ Inicial '+P.ini+' · 3️⃣ Firma del contrato · 4️⃣ *¡El lote es tuyo!* 🏡\n\n📆 Luego: '+planCorto+'\n\n'+cuentas,
+    '*'+cliente+'*, ¡llegó el momento de hacer tuyo ese lote! 🔑🎉🏡\n\nPuedes asegurar el *'+loteRef+'* en *'+pn+'* con *solo '+sep+' de separación*. ✅\n\n*El proceso es muy sencillo* 👇\n\n1️⃣ Depositas *'+sep+'* de separación\n2️⃣ Coordinas tu inicial de *'+P.ini+'* ('+ini_pct+'%)'+'\n3️⃣ Firmamos el contrato\n4️⃣ *¡El lote es tuyo!* 🏡🎊\n\nPuedes depositar en 👇\n\n'+cuentas+'\n\n_Envíame el comprobante y yo me encargo de todo._ ¿Lo hacemos *ahora*? 💪😊'
   );
 
   setV('m12',
@@ -939,6 +1011,7 @@ function showTab(id,btn){
   btn.classList.add('active');
   btn.scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'});
 }
+llenarPlazos();
 function showSub(id,btn){
   btn.closest('.tab-panel').querySelectorAll('.sub-panel').forEach(function(p){p.classList.remove('active');});
   btn.closest('.sub-tabs-header').querySelectorAll('.sub-tab-btn').forEach(function(b){b.classList.remove('active');});
