@@ -116,6 +116,15 @@ input[readonly]{background:#f2eefa;border-color:#ddd2ee;color:var(--pb-dark);fon
 .bubble b{font-weight:800}
 .bubble i{color:#55606d}
 .meta{display:flex;justify-content:flex-end;gap:7px;font-size:10.5px;color:var(--muted);margin-top:7px;font-weight:600}
+.split{display:flex;gap:8px;background:#eef7f9;border:1px solid #bfe3e6;border-radius:11px;padding:10px 13px;
+  font-size:12.5px;color:#0e5560;margin-bottom:12px;line-height:1.45}
+.part{margin-bottom:14px}
+.part:last-child{margin-bottom:0}
+.mini{border:1.5px solid #c3ccd6;border-radius:7px;background:#fff;color:#55606d;font-family:inherit;
+  font-size:10.5px;font-weight:800;padding:3px 10px;cursor:pointer;transition:all .14s}
+.mini:hover{background:var(--t-dark);border-color:var(--t-dark);color:#fff}
+.mini.done{background:#1a8f6a;border-color:#1a8f6a;color:#fff}
+.meta{align-items:center}
 .copy{margin-top:13px;width:100%;padding:11px;border:2px solid var(--t-dark);border-radius:11px;background:#fff;
   color:var(--t-dark);font-family:inherit;font-weight:800;font-size:13.5px;cursor:pointer;transition:all .15s}
 .copy:hover{background:var(--t-dark);color:#fff}
@@ -163,7 +172,7 @@ footer b{color:var(--pb-purple)}
     <h1>Guion de WhatsApp — Portada Blanca</h1>
     <p id="hdr-sub">Selecciona proyecto, lote y condiciones para generar los mensajes</p>
   </div>
-  <span class="hdr-pill" id="hdr-count">18 mensajes + objeciones</span>
+  <span class="hdr-pill" id="hdr-count">19 mensajes + objeciones</span>
 </header>
 
 <main>
@@ -483,6 +492,8 @@ var INFO={
     maps:'https://maps.app.goo.gl/9eBU3XBxrexJwq1EA',
     ubic:'A 5 minutos de la ciudad de Lambayeque y 10 minutos de Chiclayo, en el Caserío San Luis. Se entra por la Panamericana Norte, a la altura del Molino Santa Ana.',
     ubicCorto:'A 10 min de Chiclayo y 5 min de Lambayeque 🌿',
+    comoLlegar:'Saliendo de Chiclayo tomas la Panamericana Norte rumbo a Lambayeque. A la altura del *Molino Santa Ana* doblas hacia el Caserío San Luis y, tras unos 4 minutos por camino vecinal afirmado, llegas al pórtico del condominio.',
+    referencias:'🏙️ *Ciudad de Lambayeque* — 5 minutos: colegios, mercado, bancos y servicios del día a día\n🌆 *Chiclayo* — 10 minutos: centro económico y comercial de la región\n🛍️ *Mall Aventura Chiclayo* — cine, tiendas y patio de comidas\n🎓 *Universidad Nacional Pedro Ruiz Gallo* y *USAT*\n🛣️ *Panamericana Norte* — conexión directa con toda la región\n🌳 *Reserva Montes de la Virgen* — área natural cercana',
     highlights:'🌿 Lotes para casa de campo desde 300 m², en un condominio cerrado de 65 lotes\n🏡 Pórtico, cerco perimetral, salón multiusos y pérgola de hamacas ya terminados\n📄 Terreno inscrito en SUNARP (Partida N° 02204081), sin cargas ni gravámenes',
     producto:'Lotes para casa de campo *desde 300 m²*, distribuidos en 6 manzanas (A a la F) dentro de un condominio cerrado de 65 lotes, sobre un terreno de 3.4 hectáreas.',
     obras:'✅ Pórtico de ingreso ejecutado (estructura metálica, columnas en piedra y portón de madera)\n✅ Cerco perimetral y cerco vivo de huaranguillo plantado con riego\n✅ *Salón multiusos terminado* y *pérgola de hamacas terminada*\n✅ Lotes replanteados en campo con hitos: el día de tu visita te paras justo en tu lote\n📅 En las siguientes etapas: vías afirmadas y veredas, zona de parrillas, zona de fogatas y juegos para niños',
@@ -499,6 +510,8 @@ var INFO={
     maps:'https://maps.app.goo.gl/c59dVKco4DjqTWzC8',
     ubic:'A 50 metros de la autopista Chiclayo–Pimentel, 10 minutos de Chiclayo por la Av. Prolongación Bolognesi y 3 minutos del balneario de Pimentel. Colinda con el Colegio Militar Elías Aguirre.',
     ubicCorto:'A 3 min del balneario de Pimentel y 10 min de Chiclayo 🏖️',
+    comoLlegar:'Desde Chiclayo tomas la Av. Prolongación Bolognesi rumbo a Pimentel. El proyecto está a *50 metros de la autopista*, a mano derecha, justo al lado del *Colegio Militar Elías Aguirre*. No tienes que salir de la pista asfaltada en ningún momento.',
+    referencias:'🎖️ *Colegio Militar Elías Aguirre* — colindante con el proyecto\n🏖️ *Balneario de Pimentel* — 3 minutos\n🌆 *Chiclayo* — 10 minutos por la autopista\n🏥 *Hospital Heyssen*\n🎓 Universidades *USS*, *César Vallejo* y *Alas Peruanas*\n🏫 Colegios *San Agustín*, *Peruano Chino* e *Innova Schools*',
     highlights:'🏖️ Lotes urbanizados de 90 a 135 m², a 3 minutos de la playa de Pimentel\n🏗️ Agua, desagüe, electrificación, pistas y veredas ya concluidas\n📄 Licencia de Habilitación Urbana aprobada y partida inscrita en SUNARP',
     producto:'Lotes urbanizados de *90, 105, 108, 120 m² y más*, con frente a calle, parque o esquina, dentro de una habilitación urbana de 4.6 hectáreas.',
     obras:'✅ Agua potable, alcantarillado y electrificación concluidos al 100%\n✅ *Pistas, veredas, sardineles y buzones concluidos*\n✅ Pórtico de ingreso, cerco perimétrico y caseta de seguridad operativa\n✅ Drenaje pluvial por gravedad (protección ante el Fenómeno El Niño)\n📅 Solo queda el acondicionamiento de los parques y áreas verdes',
@@ -670,27 +683,36 @@ function render(){
   add('m2','Atraer','Ficha del proyecto','Cuando pide "más información"','Ficha',
     'Mándalo junto con el file en PDF y 2 o 3 fotos reales de obra. Que vea documentos, no promesas.',
     '*'+cli+'*, aquí tienes todo sobre *'+I.nombre+'* 👇\n\n'
-    +'*📍 UBICACIÓN*\n'+I.ubic+'\n'+I.maps+'\n\n'
-    +'*🏠 EL PROYECTO*\n'+I.producto+'\nPrecios desde *'+desde+'*.\n\n'
+    +'*📍 UBICACIÓN*\n'+I.ubic+'\n'+I.maps+'\n@@\n'
+    +'*🏠 EL PROYECTO*\n'+I.producto+'\nPrecios desde *'+desde+'*.\n@@\n'
     +'*🏗️ LO QUE YA ESTÁ HECHO*\n'+I.obras+'\n\n'
-    +'*🔌 SERVICIOS A OFRECER*\n'+I.servicios+'\n\n'
+    +'*🔌 SERVICIOS A OFRECER*\n'+I.servicios+'\n@@\n'
     +'*💰 CÓMO SE PAGA*\n• Inicial desde el 10% del valor del lote\n• Saldo hasta en 120 meses, TEA 22%\n• Financiamiento 100% directo: sin banco, sin evaluación crediticia\n• Solo DNI, correo y un recibo de servicio\n\n'
     +'📅 '+I.entrega+'\n\n'
     +'🚗 Lo mejor es que lo veas con tus propios ojos: tenemos movilidad propia para llevarte sin costo y sin compromiso. ¿Te animas hoy mismo? Dime la hora y coordino todo. 📅');
 
+  add('m2b','Atraer','Ubicación y referencias','Cuando pregunta "¿dónde queda?"','Ubicación',
+    'Es la pregunta más repetida. Manda el link de Google Maps siempre: que lo abra en su celular mientras conversan.',
+    '*'+cli+'*, te ubico el proyecto con referencias concretas 📍\n\n'
+    +'*'+I.nombre+'*\n'+I.ubic+'\n\n'
+    +'🗺️ Ábrelo en tu celular:\n'+I.maps+'\n@@\n'
+    +'*📌 QUÉ TIENES CERCA*\n'+I.referencias+'\n@@\n'
+    +'*🚗 CÓMO LLEGAR*\n'+I.comoLlegar+'\n\n'
+    +'Y si prefieres, no te compliques: tenemos *movilidad propia y sin costo* para llevarte. ¿Te animas hoy mismo a conocerlo? 😊');
+
   add('m3','Atraer','¿Cuál me conviene?','Cuando consulta por los dos proyectos','Comparativa',
     'No desmerezcas ninguno: pregunta si busca inversión o para vivir, y deja que él elija. Puedes mostrarle los dos el mismo día.',
     '*'+cli+'*, son dos proyectos muy distintos y cada uno responde a algo diferente. Te lo resumo 👇\n\n'
-    +'*🏖️ RESIDENCIAL PUERTA DEL MAR — Pimentel*\n'
+    +'@@\n*🏖️ RESIDENCIAL PUERTA DEL MAR — Pimentel*\n'
     +'Lotes urbanizados de 90 a 135 m², a 3 minutos de la playa y a 50 m de la autopista.\n'
     +'Agua, desagüe, luz, pistas y veredas concluidos; solo queda acondicionar los parques y la entrega ya está próxima.\n'
     +'Habilitación Urbana aprobada. Desde *'+dinero(desdePrecio('pdm'))+'*.\n'
-    +'_Para quien quiere construir su casa pronto o invertir en una zona ya consolidada._\n\n'
+    +'_Para quien quiere construir su casa pronto o invertir en una zona ya consolidada._\n@@\n'
     +'*🌿 CONDOMINIO BRISAS DE NAYLAMP — Lambayeque*\n'
     +'Lotes para casa de campo desde 300 m², a 10 min de Chiclayo y 5 de Lambayeque.\n'
     +'Condominio cerrado con pórtico, cerco perimetral y área social en marcha: salón multiusos y pérgola de hamacas ya terminados.\n'
     +'Terreno inscrito en SUNARP. Desde *'+dinero(desdePrecio('bdn'))+'*.\n'
-    +'_Para quien busca espacio, aire libre y un lugar de descanso familiar, sin alejarse horas de la ciudad._\n\n'
+    +'_Para quien busca espacio, aire libre y un lugar de descanso familiar, sin alejarse horas de la ciudad._\n@@\n'
     +'En ambos el financiamiento es directo, con inicial desde 10% y hasta 120 meses. ✅\n\n'
     +'Cuéntame algo para orientarte mejor: ¿lo piensas más como inversión o para construir tu casa? 💬');
 
@@ -698,8 +720,8 @@ function render(){
   add('m4','Convencer','Documentos y respaldo legal','Cuando pregunta si es seguro','Confianza',
     'Comparte el file completo y, si puedes, abre SUNARP en pantalla con él. Nada elimina el miedo como ver la partida en tiempo real.',
     '*'+cli+'*, en una compra así la confianza lo es todo, y prefiero mostrártelo con documentos 👇\n\n'
-    +I.legal+'\n\n'
-    +'Todo esto es verificable por ti mismo: puedes entrar a la web de SUNARP desde tu celular y buscar la partida, o revisarlo con un abogado de confianza. Te envío el file completo del proyecto para que lo tengas.\n\n'
+    +I.legal+'\n@@\n'
+    +'Todo esto es verificable por ti mismo: puedes entrar a la web de SUNARP desde tu celular y buscar la partida, o revisarlo con un abogado de confianza. Te envío el file completo del proyecto para que lo tengas.\n@@\n'
     +(proy==='bdn'
       ? '📝 Y te lo digo de frente desde ahora: hoy no es un lote independizado, es copropiedad inscrita. Es la figura con la que funcionan los condominios campestres en todo el Perú, y lo importante es que tu porcentaje queda a tu nombre en SUNARP, es transferible y heredable. Te lo explico con el contrato en la mano cuando quieras.\n\n'
       : '📝 Un detalle importante: hoy el lote se vende como *bien futuro*, porque el proyecto está en obra. Cuando la Municipalidad apruebe la recepción de obras y se inscriba la independización, se firma la escritura pública y el lote pasa a tu nombre en Registros Públicos.\n\n')
@@ -713,7 +735,7 @@ function render(){
     +'💰 Precio: *'+dinero(precio)+'*\n'
     +'✅ Inicial ('+iniPct+'%): *'+dinero(inicial)+'*\n'
     +'💵 Saldo a financiar: '+dinero(saldo)+'\n'
-    +'📆 *'+plazo+' cuotas de '+dinero2(cuota)+'* (TEA 22%)\n\n'
+    +'📆 *'+plazo+' cuotas de '+dinero2(cuota)+'* (TEA 22%)\n@@\n'
     +'El financiamiento es *100% directo* con nosotros: sin banco, sin trámites de crédito y sin rechazos. Y puedes hacer prepagos a capital cuando tengas liquidez extra, para bajar el saldo y los intereses.\n\n'
     +'Si quieres una cuota más cómoda, ajustamos el plazo o subimos un poco la inicial y te la recalculo al instante. ¿Qué te parece? 💬');
 
@@ -760,7 +782,7 @@ function render(){
     'Es el momento de mayor temperatura del proceso. No dejes pasar un día sin escribir.',
     '*'+cli+'*, espero que hayas llegado bien. 😊\n\n'
     +'Fue un gusto mostrarte *'+I.corto+'* ayer. Cuéntame, ¿qué fue lo que más te gustó? 🤩\n\n'
-    +'El *'+loteRef+'* sigue disponible: '+dinero(precio)+', con inicial de '+dinero(inicial)+' y '+plazo+' cuotas de *'+dinero2(cuota)+'*.\n\n'
+    +'@@\nEl *'+loteRef+'* sigue disponible: '+dinero(precio)+', con inicial de '+dinero(inicial)+' y '+plazo+' cuotas de *'+dinero2(cuota)+'*.\n\n'
     +'Si te quedó alguna duda del contrato, los documentos o el financiamiento, te la resuelvo ahora mismo. Y si ya lo tienes decidido, con *'+sep+' de separación* lo reservamos a tu nombre mientras preparamos todo. 🔑\n\n'
     +'¿Cómo lo ves? 💬');
 
@@ -770,7 +792,7 @@ function render(){
     +'Te dejo por aquí el resumen de lo que vimos:\n\n'
     +'📌 *'+loteRef+'* — '+dinero(precio)+'\n'
     +'✅ Inicial ('+iniPct+'%): '+dinero(inicial)+'\n'
-    +'📆 '+plazo+' cuotas de *'+dinero2(cuota)+'*\n\n'
+    +'📆 '+plazo+' cuotas de *'+dinero2(cuota)+'*\n@@\n'
     +'Sé que hay cosas que se sienten mucho mejor en persona: el tamaño del lote, el entorno, el avance de obra. Por eso te renuevo la invitación a visitarlo, con movilidad sin costo. 🚗\n\n'
     +'¿Te organizo la visita para este fin de semana? 📅');
 
@@ -778,7 +800,7 @@ function render(){
     'Nunca escribas solo "¿ya decidiste?". Reactiva con información nueva: avance de obra, un lote que se vendió, un cambio de precio.',
     '¡Hola *'+cli+'*! ¿Cómo has estado? 😊\n\n'
     +'Te escribo porque el *'+loteRef+'* que estabas viendo sigue disponible, y quería contarte cómo va el proyecto:\n\n'
-    +'⚠️ '+I.urgencia+'\n\n'
+    +'⚠️ '+I.urgencia+'\n@@\n'
     +'No quiero que lo pierdas por dejar pasar unos días. Y si algo te frenó —el precio, la cuota, el momento— dímelo con confianza y buscamos la forma. Para eso estoy. 🤝\n\n'
     +'¿Lo conversamos? 💬');
 
@@ -801,8 +823,8 @@ function render(){
     +'2️⃣ Me envías DNI, correo y un recibo de servicio\n'
     +'3️⃣ Pagas tu inicial de *'+dinero(inicial)+'* ('+iniPct+'%)\n'
     +'4️⃣ Firmamos el contrato ante notario\n'
-    +'5️⃣ Arrancan tus '+plazo+' cuotas de '+dinero2(cuota)+'\n\n'
-    +'Puedes depositar aquí 👇\n\n'+CUENTAS[moneda]+'\n\n'
+    +'5️⃣ Arrancan tus '+plazo+' cuotas de '+dinero2(cuota)+'\n@@\n'
+    +'Puedes depositar aquí 👇\n\n'+CUENTAS[moneda]+'\n@@\n'
     +'Envíame el voucher y yo me encargo del resto. ¿Lo hacemos hoy? 💪');
 
   add('m14','Cerrar','Pendiente de depósito','1 o 2 días después de acordarlo','Seguimiento',
@@ -810,14 +832,14 @@ function render(){
     '¡Hola *'+cli+'*! 😊\n\n'
     +'Quedamos en coordinar el depósito de separación del *'+loteRef+'*. ¿Cómo vas con eso?\n\n'
     +'Con *'+sep+'* el lote queda reservado a tu nombre y nadie más puede tomarlo mientras preparas la inicial de '+dinero(inicial)+'. 🔐\n\n'
-    +'Si algo se complicó o quieres ajustar la inicial o el plazo para que te acomode mejor, dímelo con confianza y lo vemos. 🤝\n\n'
+    +'Si algo se complicó o quieres ajustar la inicial o el plazo para que te acomode mejor, dímelo con confianza y lo vemos. 🤝\n@@\n'
     +CUENTAS[moneda]);
 
   add('m15','Cerrar','Cierre con urgencia real','Cuando lleva días dándole vueltas','Urgencia',
     'Urgencia real, nunca inventada: avance de obra, lista de precios o lotes que ya se vendieron. Muéstrale el plano con los lotes tomados.',
     '*'+cli+'*, quiero ser honesto contigo antes de que pase más tiempo. 🤝\n\n'
     +'⚠️ '+I.urgencia+'\n\n'
-    +'El *'+loteRef+'* sigue disponible hoy, pero no puedo garantizártelo mucho más: no se bloquea sin separación.\n\n'
+    +'@@\nEl *'+loteRef+'* sigue disponible hoy, pero no puedo garantizártelo mucho más: no se bloquea sin separación.\n\n'
     +'Hoy lo tienes en '+dinero(precio)+', con cuotas de *'+dinero2(cuota)+'*. Esperar puede significar pagar más por el mismo lote, o encontrarlo ya vendido. 😟\n\n'
     +'Dime qué necesitas para decidir hoy y lo resolvemos juntos. Con *'+sep+'* lo aseguramos mientras tanto. 💬');
 
@@ -836,9 +858,9 @@ function render(){
     +'2️⃣ *Estado civil* y domicilio\n'
     +'3️⃣ *Correo electrónico*\n'
     +'4️⃣ *Número de celular*\n'
-    +'5️⃣ Un *recibo de servicio* (agua, luz o teléfono)\n\n'
+    +'5️⃣ Un *recibo de servicio* (agua, luz o teléfono)\n@@\n'
     +'📅 Fecha tentativa de firma: *'+firma+'*\n'
-    +'💡 La legalización de firma en notaría la asume el cliente (S/ 40).\n\n'
+    +'💡 La legalización de firma en notaría la asume el cliente (S/ 40).\n@@\n'
     +'Antes de firmar te voy a explicar con calma tres puntos del contrato, para que no te quede ninguna sorpresa: la propiedad queda reservada a nombre de la empresa hasta que termines de pagar, puedes construir recién desde el 25% pagado, y si el contrato se resuelve por falta de pago o desistimiento se retiene el '+I.penalidad+' de lo pagado.\n\n'
     +'Te paso el cronograma de pagos cuota por cuota para que lo revisemos juntos. 📋\n\n'
     +'Quedo atento a tus documentos. 🙏');
@@ -847,10 +869,10 @@ function render(){
     'El mejor momento para pedir referidos es justo después de la firma, cuando la emoción está arriba.',
     '*¡'+cli+', bienvenido a la familia Portada Blanca!* 🎉🏡\n\n'
     +'El *'+loteRef+'* en *'+I.nombre+'* ya es tuyo. Es un honor que hayas confiado en nosotros. 💛\n\n'
-    +'Tres cosas prácticas para que todo fluya 👇\n'
+    +'@@\nTres cosas prácticas para que todo fluya 👇\n'
     +'📲 Envía el voucher de cada cuota a cobranzas (*953 820 522*) y guarda todos tus vouchers: el notario te los va a pedir para la escritura.\n'
     +'📈 Si en algún momento tienes liquidez extra, puedes amortizar a capital escribiendo a cobranzas@portadablanca.com\n'
-    +'📸 Te seguiré enviando fotos del avance de obra para que veas cómo crece tu inversión.\n\n'
+    +'📸 Te seguiré enviando fotos del avance de obra para que veas cómo crece tu inversión.\n@@\n'
     +'Soy *'+ase+'* ('+cel+') y sigo siendo tu contacto para lo que necesites. 😊\n\n'
     +'Y si conoces a alguien que esté buscando un lote seguro, con gusto lo atiendo de mi parte. 🤝\n\n'
     +'_¡Gracias por elegir Portada Blanca!_ 💛');
@@ -860,52 +882,52 @@ function render(){
   if(proy==='pdm'){
     OBJ=[
       {t:'💸 "El precio me parece alto"',q:'Cuando compara precios sin mirar obras',
-       m:'*'+cli+'*, te entiendo, y por eso prefiero comparar con números sobre la mesa. 🤝\n\nEl *'+loteRef+'* está en '+dinero(precio)+', y eso incluye agua, desagüe y luz ya instalados, con pistas y veredas terminadas. No es un terreno al que después le falte todo.\n\nEn zonas consolidadas de Pimentel el m² ya supera los S/ 1,500. Aquí estás comprando infraestructura terminada a un precio que todavía es competitivo.\n\nY sobre todo: no lo pagas de golpe. Con '+iniPct+'% de inicial son '+plazo+' cuotas de *'+dinero2(cuota)+'*. ¿Ajustamos el plazo para que te acomode mejor? 💬'},
+       m:'*'+cli+'*, te entiendo, y por eso prefiero comparar con números sobre la mesa. 🤝\n\nEl *'+loteRef+'* está en '+dinero(precio)+', y eso incluye agua, desagüe y luz ya instalados, con pistas y veredas terminadas. No es un terreno al que después le falte todo.\n@@\nEn zonas consolidadas de Pimentel el m² ya supera los S/ 1,500. Aquí estás comprando infraestructura terminada a un precio que todavía es competitivo.\n\nY sobre todo: no lo pagas de golpe. Con '+iniPct+'% de inicial son '+plazo+' cuotas de *'+dinero2(cuota)+'*. ¿Ajustamos el plazo para que te acomode mejor? 💬'},
       {t:'🏖️ "Queda lejos del mar"',q:'Cuando esperaba estar frente a la playa',
-       m:'*'+cli+'*, estamos a solo 3 minutos de la playa, y esa distancia en realidad juega a tu favor. 🏖️\n\nEstar literalmente frente al mar significa exposición directa a la brisa marina y la salinidad, que acelera el deterioro de chapas, rejas, bisagras y fachadas.\n\nEn Puerta del Mar disfrutas la cercanía sin ese desgaste, y además usamos materiales y aditivos pensados para prevenir el salitre.\n\nTienes el mar a 3 minutos y la ciudad a 10. Ese equilibrio es lo que hace que la zona se esté valorizando tanto. 📈'},
+       m:'*'+cli+'*, estamos a solo 3 minutos de la playa, y esa distancia en realidad juega a tu favor. 🏖️\n\nEstar literalmente frente al mar significa exposición directa a la brisa marina y la salinidad, que acelera el deterioro de chapas, rejas, bisagras y fachadas.\n\nEn Puerta del Mar disfrutas la cercanía sin ese desgaste, y además usamos materiales y aditivos pensados para prevenir el salitre.\n@@\nTienes el mar a 3 minutos y la ciudad a 10. Ese equilibrio es lo que hace que la zona se esté valorizando tanto. 📈'},
       {t:'🏗️ "¿Las obras avanzan de verdad?"',q:'Cuando desconfía del avance',
-       m:'*'+cli+'*, esa es justo la diferencia con otros proyectos, y la mejor forma de comprobarlo es verlo. 👀\n\nYa están *concluidos*: agua potable, alcantarillado y electrificación al 100%, y también las pistas, veredas, sardineles, buzones, el pórtico de ingreso, el cerco perimétrico y la caseta de seguridad.\n\n📅 Solo queda el acondicionamiento de los parques y áreas verdes.\n\nTe invito a verlo tú mismo hoy, con movilidad sin costo. Las obras hablan solas. 🚗'},
+       m:'*'+cli+'*, esa es justo la diferencia con otros proyectos, y la mejor forma de comprobarlo es verlo. 👀\n\nYa están *concluidos*: agua potable, alcantarillado y electrificación al 100%, y también las pistas, veredas, sardineles, buzones, el pórtico de ingreso, el cerco perimétrico y la caseta de seguridad.\n\n📅 Solo queda el acondicionamiento de los parques y áreas verdes.\n@@\nTe invito a verlo tú mismo hoy, con movilidad sin costo. Las obras hablan solas. 🚗'},
       {t:'🔍 "¿Cómo sé que no es una estafa?"',q:'Cuando pide garantías',
-       m:'*'+cli+'*, haces muy bien en preguntarlo. Revisemos los documentos juntos ahora mismo 👇\n\n📄 Partida registral SUNARP N° *11469105* — la puedes verificar desde tu celular\n🏛️ Licencia de Habilitación Urbana N° *000018-2025 MDP/GDTI*, Municipalidad de Pimentel\n💧 Factibilidad de agua y desagüe de EPSEL — Resolución N° 289\n⚡ Redes eléctricas aprobadas por ENSA/Distriluz\n\nTodos son documentos oficiales, emitidos por la entidad competente. Te envío el file completo del proyecto para que lo revises con quien tú quieras. 📲\n\nY si prefieres, te acompaño a la oficina: Cl. Izaga 778, Chiclayo.'},
+       m:'*'+cli+'*, haces muy bien en preguntarlo. Revisemos los documentos juntos ahora mismo 👇\n\n📄 Partida registral SUNARP N° *11469105* — la puedes verificar desde tu celular\n🏛️ Licencia de Habilitación Urbana N° *000018-2025 MDP/GDTI*, Municipalidad de Pimentel\n💧 Factibilidad de agua y desagüe de EPSEL — Resolución N° 289\n⚡ Redes eléctricas aprobadas por ENSA/Distriluz\n@@\nTodos son documentos oficiales, emitidos por la entidad competente. Te envío el file completo del proyecto para que lo revises con quien tú quieras. 📲\n\nY si prefieres, te acompaño a la oficina: Cl. Izaga 778, Chiclayo.'},
       {t:'💰 "No tengo para la inicial"',q:'Cuando el capital es el freno',
-       m:'*'+cli+'*, esto es justo para lo que está pensado nuestro financiamiento. ✅\n\nLa inicial mínima es el 10%: para el *'+loteRef+'* son *'+dinero(precio*0.10)+'*. Nada de evaluación crediticia ni historial bancario; solo DNI, correo y un recibo de servicio.\n\nY para empezar, la separación es de *'+sep+'*: con eso el lote queda bloqueado a tu nombre mientras completas la inicial.\n\nSi quieres, armamos el plan al revés: dime cuánto puedes pagar al mes y buscamos el lote y el plazo que calcen con eso. 💬'},
+       m:'*'+cli+'*, esto es justo para lo que está pensado nuestro financiamiento. ✅\n\nLa inicial mínima es el 10%: para el *'+loteRef+'* son *'+dinero(precio*0.10)+'*. Nada de evaluación crediticia ni historial bancario; solo DNI, correo y un recibo de servicio.\n\nY para empezar, la separación es de *'+sep+'*: con eso el lote queda bloqueado a tu nombre mientras completas la inicial.\n\n@@\nSi quieres, armamos el plan al revés: dime cuánto puedes pagar al mes y buscamos el lote y el plazo que calcen con eso. 💬'},
       {t:'📊 "La TEA de 22% es alta"',q:'Cuando compara tasas',
-       m:'*'+cli+'*, te entiendo, pero mírala en contexto. 📊\n\n22% TEA es de las tasas más bajas del rubro en financiamiento directo: en otros proyectos de la zona no bajan del 27%. Y aquí no hay banco de por medio, ni evaluación crediticia, ni comisiones de desembolso.\n\nAdemás tienes *prepago a capital*: cada vez que tengas liquidez extra puedes amortizar, bajar el saldo y pagar menos intereses. Solo escribes a cobranzas y te enviamos la propuesta.\n\nSi quieres pagar menos intereses, la vía más directa es subir un poco la inicial o acortar el plazo. ¿Te calculo las dos opciones? 💬'},
+       m:'*'+cli+'*, te entiendo, pero mírala en contexto. 📊\n\n22% TEA es de las tasas más bajas del rubro en financiamiento directo: en otros proyectos de la zona no bajan del 27%. Y aquí no hay banco de por medio, ni evaluación crediticia, ni comisiones de desembolso.\n\n@@\nAdemás tienes *prepago a capital*: cada vez que tengas liquidez extra puedes amortizar, bajar el saldo y pagar menos intereses. Solo escribes a cobranzas y te enviamos la propuesta.\n\nSi quieres pagar menos intereses, la vía más directa es subir un poco la inicial o acortar el plazo. ¿Te calculo las dos opciones? 💬'},
       {t:'⏳ "Prefiero esperar a que el proyecto esté terminado"',q:'Cuando quiere postergar la decisión',
-       m:'*'+cli+'*, lo entiendo, pero quiero que decidas con toda la información. 🤝\n\nLas pistas y veredas ya están terminadas: lo único que falta es el acondicionamiento de los parques. Y cuando eso se concluya, el precio sube — gerencia ya tiene proyectado un incremento del *10%* en la lista.\n\nEsperar no te va a dar un mejor lote: te va a dar el mismo lote más caro, si es que sigue disponible.\n\nHoy el *'+loteRef+'* está en '+dinero(precio)+'; con ese 10% pasaría a unos '+dinero(precio*1.10)+'. Con '+sep+' lo aseguras al precio de hoy. ¿Lo bloqueamos? 🔑'},
+       m:'*'+cli+'*, lo entiendo, pero quiero que decidas con toda la información. 🤝\n\nLas pistas y veredas ya están terminadas: lo único que falta es el acondicionamiento de los parques. Y cuando eso se concluya, el precio sube — gerencia ya tiene proyectado un incremento del *10%* en la lista.\n\nEsperar no te va a dar un mejor lote: te va a dar el mismo lote más caro, si es que sigue disponible.\n@@\nHoy el *'+loteRef+'* está en '+dinero(precio)+'; con ese 10% pasaría a unos '+dinero(precio*1.10)+'. Con '+sep+' lo aseguras al precio de hoy. ¿Lo bloqueamos? 🔑'},
       {t:'🏘️ "Vi otro proyecto más barato"',q:'Cuando compara con la competencia',
-       m:'*'+cli+'*, antes de compararlos por precio, hazle al otro proyecto estas tres preguntas 🤔\n\n1️⃣ ¿Tiene la licencia de habilitación urbana aprobada?\n2️⃣ ¿Tiene agua, desagüe y luz ya instalados en cada lote?\n3️⃣ ¿Tiene pistas y veredas concluidas?\n\nMuchos proyectos ofrecen precios bajos porque venden sin obras o con el terreno sin sanear. Eso no es más barato: es más riesgoso.\n\nEn Puerta del Mar la infraestructura es real y verificable hoy. Si quieres, visitamos los dos y lo comparas con tus propios ojos. 🚗'}
+       m:'*'+cli+'*, antes de compararlos por precio, hazle al otro proyecto estas tres preguntas 🤔\n\n1️⃣ ¿Tiene la licencia de habilitación urbana aprobada?\n2️⃣ ¿Tiene agua, desagüe y luz ya instalados en cada lote?\n3️⃣ ¿Tiene pistas y veredas concluidas?\n\n@@\nMuchos proyectos ofrecen precios bajos porque venden sin obras o con el terreno sin sanear. Eso no es más barato: es más riesgoso.\n\nEn Puerta del Mar la infraestructura es real y verificable hoy. Si quieres, visitamos los dos y lo comparas con tus propios ojos. 🚗'}
     ];
   } else {
     OBJ=[
       {t:'📜 "Me da miedo lo de acciones y derechos"',q:'La objeción número uno en BDN',
-       m:'*'+cli+'*, esa desconfianza es muy válida: ha habido casos mal manejados. La diferencia está en cómo se hace. 🤝\n\nEn Brisas de Naylamp las acciones y derechos se inscriben en SUNARP, en la *Partida N° 02204081*, sin cargas ni gravámenes. El contrato se firma ante notario, y al terminar tu pago recibes la minuta para tramitar tu escritura pública e inscribirla.\n\nEs copropiedad legal, reconocida por el Código Civil peruano: tu nombre queda inscrito con el porcentaje que corresponde a tu lote, y eso es transferible y heredable.\n\nY no te lo digo en teoría: *ya tenemos clientes que terminaron de pagar su lote, y uno de ellos ya tiene su porcentaje inscrito a su nombre en SUNARP*. No es una promesa a futuro, ya pasó.\n\nLo informal sería vender sin inscribir y sin escritura. Aquí es exactamente lo contrario.\n\n¿Quieres que busquemos juntos la partida en la web de SUNARP ahora mismo y lo veas en tiempo real? 📲'},
+       m:'*'+cli+'*, esa desconfianza es muy válida: ha habido casos mal manejados. La diferencia está en cómo se hace. 🤝\n\nEn Brisas de Naylamp las acciones y derechos se inscriben en SUNARP, en la *Partida N° 02204081*, sin cargas ni gravámenes. El contrato se firma ante notario, y al terminar tu pago recibes la minuta para tramitar tu escritura pública e inscribirla.\n\nEs copropiedad legal, reconocida por el Código Civil peruano: tu nombre queda inscrito con el porcentaje que corresponde a tu lote, y eso es transferible y heredable.\n\nY no te lo digo en teoría: *ya tenemos clientes que terminaron de pagar su lote, y uno de ellos ya tiene su porcentaje inscrito a su nombre en SUNARP*. No es una promesa a futuro, ya pasó.\n@@\nLo informal sería vender sin inscribir y sin escritura. Aquí es exactamente lo contrario.\n\n¿Quieres que busquemos juntos la partida en la web de SUNARP ahora mismo y lo veas en tiempo real? 📲'},
       {t:'💧 "¿Y el agua? ¿Cómo la garantizan?"',q:'La pregunta clave en un proyecto de campo',
-       m:'*'+cli+'*, esta es justo la gran diferencia con otros proyectos de campo. 💧\n\nTenemos un expediente técnico completo: un estudio geofísico e hidrogeológico confirmó zona favorable para pozo tubular a 35 metros de profundidad.\n\nEl sistema incluye cámara de bombeo, tanque elevado para distribución por gravedad, red interna de alcantarillado con cámaras de inspección y una planta de tratamiento propia del condominio. Cada lote tiene su caja de agua y su caja de desagüe.\n\nHay proyectos que venden campo sin ningún servicio. Aquí el sistema lo diseñó un ingeniero colegiado y los planos están en el file del proyecto, que te puedo enviar ahora. 📄'},
+       m:'*'+cli+'*, esta es justo la gran diferencia con otros proyectos de campo. 💧\n\nTenemos un expediente técnico completo: un estudio geofísico e hidrogeológico confirmó zona favorable para pozo tubular a 35 metros de profundidad.\n\n@@\nEl sistema incluye cámara de bombeo, tanque elevado para distribución por gravedad, red interna de alcantarillado con cámaras de inspección y una planta de tratamiento propia del condominio. Cada lote tiene su caja de agua y su caja de desagüe.\n\nHay proyectos que venden campo sin ningún servicio. Aquí el sistema lo diseñó un ingeniero colegiado y los planos están en el file del proyecto, que te puedo enviar ahora. 📄'},
       {t:'🛣️ "El camino de acceso no está pavimentado"',q:'Cuando llega por la trocha',
        m:'*'+cli+'*, tienes razón, y te lo digo de frente: es un camino vecinal de tierra, como en la gran mayoría de condominios campestres del Perú. 🛣️\n\nY mira el otro lado: eso es justamente lo que mantiene la tranquilidad y la privacidad de la zona. Es perfectamente transitable para cualquier vehículo, y estamos a solo 4 minutos en auto desde la Panamericana.\n\nConforme crezca el condominio y la zona, el mejoramiento vial llega solo — y cuando llega, tu lote vale más. 📈'},
       {t:'📐 "No tengo título independizado"',q:'Cuando le preocupa no tener partida propia',
-       m:'*'+cli+'*, es correcto, y prefiero que lo tengas claro desde ahora: hoy adquieres copropiedad, con tu nombre en SUNARP como propietario de un porcentaje del terreno y tu lote asignado en el plano de lotización. 📐\n\nAsí funcionan los condominios rurales y campestres en todo el Perú.\n\nLa independización depende de pasos técnicos y del cambio de zonificación conforme la zona se urbanice. El terreno ya está inscrito, saneado y con plano interno, que son justamente los pasos previos.\n\nY tenemos el caso real: un cliente que terminó de pagar *ya tiene su porcentaje inscrito a su nombre en SUNARP*. Si quieres lo buscamos juntos en la web ahora mismo.\n\nY aunque no se independice, tu copropiedad está inscrita, es transferible y heredable. Tu inversión está protegida por ley en cualquier escenario. 🔐'},
+       m:'*'+cli+'*, es correcto, y prefiero que lo tengas claro desde ahora: hoy adquieres copropiedad, con tu nombre en SUNARP como propietario de un porcentaje del terreno y tu lote asignado en el plano de lotización. 📐\n\nAsí funcionan los condominios rurales y campestres en todo el Perú.\n\nLa independización depende de pasos técnicos y del cambio de zonificación conforme la zona se urbanice. El terreno ya está inscrito, saneado y con plano interno, que son justamente los pasos previos.\n\nY tenemos el caso real: un cliente que terminó de pagar *ya tiene su porcentaje inscrito a su nombre en SUNARP*. Si quieres lo buscamos juntos en la web ahora mismo.\n\n@@\nY aunque no se independice, tu copropiedad está inscrita, es transferible y heredable. Tu inversión está protegida por ley en cualquier escenario. 🔐'},
       {t:'🏦 "El banco no me va a financiar"',q:'Cuando pensaba en crédito hipotecario',
-       m:'*'+cli+'*, correcto: los bancos exigen partida independizada. Y por eso nosotros no te mandamos al banco. 🙌\n\nEl financiamiento es *100% directo con Portada Blanca*:\n✅ Inicial desde el 10%\n✅ Hasta 120 meses de plazo\n✅ Sin evaluación crediticia ni historial bancario\n✅ Solo DNI, correo y un recibo de servicio\n✅ Prepago a capital cuando quieras, sin penalidad\n\nPara el *'+loteRef+'*: inicial de '+dinero(inicial)+' y '+plazo+' cuotas de *'+dinero2(cuota)+'*.\n\n¿Te parece si lo vemos con calma? 💬'},
+       m:'*'+cli+'*, correcto: los bancos exigen partida independizada. Y por eso nosotros no te mandamos al banco. 🙌\n\nEl financiamiento es *100% directo con Portada Blanca*:\n✅ Inicial desde el 10%\n✅ Hasta 120 meses de plazo\n✅ Sin evaluación crediticia ni historial bancario\n✅ Solo DNI, correo y un recibo de servicio\n✅ Prepago a capital cuando quieras, sin penalidad\n\n@@\nPara el *'+loteRef+'*: inicial de '+dinero(inicial)+' y '+plazo+' cuotas de *'+dinero2(cuota)+'*.\n\n¿Te parece si lo vemos con calma? 💬'},
       {t:'🏡 "¿Puedo construir mi casa ahí?"',q:'Cuando piensa en construir',
        m:'*'+cli+'*, sí. 🏡 La zonificación permite casas de campo y uso residencial campestre, y puedes construir respetando los linderos del plano interno del condominio.\n\nPara la luz tienes dos caminos: solicitar el servicio a ENSA/Electronorte presentando tu contrato de compra, o instalar paneles solares, que hoy es una opción moderna y de bajo costo.\n\nUn punto importante para que lo tengas presente: puedes empezar a construir una vez entregado formalmente el lote y habiendo pagado al menos el *25%* del precio. Te lo explico con el contrato en la mano antes de firmar. 📄'},
       {t:'🦟 "¿Hay zancudos? Es zona de campo"',q:'Cuando le preocupa el entorno natural',
        m:'*'+cli+'*, le voy a ser sincero: ¿y hoy dónde no hay zancudos? En plena ciudad también los hay, y ahí no tienes ni el aire ni el silencio del campo. 🦟\n\nEs una zona de campo, así que sí hay vida natural, igual que en cualquier casa de playa o de campo del norte del Perú. 🌿\n\nLo que más influye es cómo construyes: mallas en las ventanas y vegetación que repele en lugar de atraer insectos hacen toda la diferencia. Además la zona tiene clima cálido y seco, entre 15 y 25°C.\n\nY algo que sí controlamos nosotros: las aguas residuales van a una planta de tratamiento diseñada por ingenieros, no a pozos improvisados. Eso evita el principal foco de insectos en proyectos de campo. ✅'},
       {t:'🏘️ "Vi otro terreno más barato en la zona"',q:'Cuando compara con ventas informales',
-       m:'*'+cli+'*, antes de compararlo por precio, hazle tres preguntas a ese terreno 🤔\n\n1️⃣ ¿Está inscrito en SUNARP?\n2️⃣ ¿Tiene estudio técnico de agua y un sistema de desagüe diseñado?\n3️⃣ ¿Te firman contrato ante notario?\n\nMuchos terrenos campestres más baratos son ventas informales, sin respaldo registral ni servicios.\n\nY mira el valor real: en Chiclayo o Lambayeque el m² urbano cuesta entre S/ 800 y S/ 1,500. Aquí estás por debajo de S/ 300 el m², con agua, desagüe, condominio cerrado y área social.\n\nPor el precio de 50 m² en la ciudad, tienes 300 m² aquí. Lo barato sin documentos termina saliendo muy caro. 💬'}
+       m:'*'+cli+'*, antes de compararlo por precio, hazle tres preguntas a ese terreno 🤔\n\n1️⃣ ¿Está inscrito en SUNARP?\n2️⃣ ¿Tiene estudio técnico de agua y un sistema de desagüe diseñado?\n3️⃣ ¿Te firman contrato ante notario?\n\n@@\nMuchos terrenos campestres más baratos son ventas informales, sin respaldo registral ni servicios.\n\nY mira el valor real: en Chiclayo o Lambayeque el m² urbano cuesta entre S/ 800 y S/ 1,500. Aquí estás por debajo de S/ 300 el m², con agua, desagüe, condominio cerrado y área social.\n\nPor el precio de 50 m² en la ciudad, tienes 300 m² aquí. Lo barato sin documentos termina saliendo muy caro. 💬'}
     ];
   }
   OBJ.push({t:'⚖️ "¿Qué pasa si un mes no puedo pagar?"',q:'Duda sobre el contrato — respóndela ANTES de la firma',
-    m:'*'+cli+'*, te lo explico con total claridad, porque prefiero que lo sepas desde ahora y no después. 🤝\n\nCon *2 cuotas impagas* —seguidas o alternas— el contrato se resuelve de pleno derecho y la empresa retiene el *'+I.penalidad+' de lo pagado* como penalidad. El resto se devuelve sin intereses.\n\nPor eso te pido una sola cosa: si alguna vez tienes un problema, acércate *antes* de llegar a esas dos cuotas. Siempre es mejor conversar una alternativa a tiempo que perder parte de lo invertido.\n\nTambién puedes solicitar un refinanciamiento, que se evalúa caso por caso.\n\nY por el otro lado: si en algún momento te sobra liquidez, puedes amortizar a capital y reducir el saldo y los intereses. 💬'});
+    m:'*'+cli+'*, te lo explico con total claridad, porque prefiero que lo sepas desde ahora y no después. 🤝\n\nCon *2 cuotas impagas* —seguidas o alternas— el contrato se resuelve de pleno derecho y la empresa retiene el *'+I.penalidad+' de lo pagado* como penalidad. El resto se devuelve sin intereses.\n\n@@\nPor eso te pido una sola cosa: si alguna vez tienes un problema, acércate *antes* de llegar a esas dos cuotas. Siempre es mejor conversar una alternativa a tiempo que perder parte de lo invertido.\n\nTambién puedes solicitar un refinanciamiento, que se evalúa caso por caso.\n\nY por el otro lado: si en algún momento te sobra liquidez, puedes amortizar a capital y reducir el saldo y los intereses. 💬'});
   OBJ.push({t:'📅 "¿Cuándo el lote será legalmente mío?"',q:'Duda sobre el contrato',
     m:'*'+cli+'*, te lo explico paso a paso. 📄\n\n'
     +(proy==='pdm'
       ? 'Se necesitan tres cosas: que termines de pagar el íntegro del precio, que la Municipalidad apruebe la recepción de obras y la independización, y que se firme e inscriba la escritura pública. Con esa inscripción en SUNARP, tú figuras como propietario del lote.\n\nMientras tanto, la propiedad queda reservada a favor de la empresa: es la garantía normal de una venta a crédito directo.\n\nNo te voy a dar una fecha exacta de escritura, porque depende de la municipalidad y de SUNARP, y prefiero no prometerte algo que no controlo. Lo que sí está definido es el compromiso de la empresa en el contrato: dejar el lote independizado, inscrito y con escritura.'
       : 'Al terminar de pagar el íntegro del precio, se emite la minuta de compraventa para que tramites tu escritura pública en notaría y la inscribas en la Partida N° 02204081 de SUNARP. Ahí tu nombre queda registrado como copropietario del terreno, con el porcentaje que corresponde a tu lote.\n\nMientras terminas de pagar, la propiedad queda reservada a favor de la empresa: es la garantía normal de una venta a crédito directo.\n\nY quiero ser transparente contigo: en esta modalidad la empresa no está obligada a independizar el lote. Lo que sí tienes es copropiedad inscrita, transferible y heredable.')
-    +'\n\n¿Quieres que revisemos el contrato juntos antes de firmar? Lo hacemos con calma, cláusula por cláusula. 📋'});
+    +'\n\n@@\n¿Quieres que revisemos el contrato juntos antes de firmar? Lo hacemos con calma, cláusula por cláusula. 📋'});
   OBJ.push({t:'🧱 "¿Desde cuándo puedo construir?"',q:'Duda sobre el contrato',
-    m:'*'+cli+'*, puedes iniciar la construcción cuando hayas pagado al menos el *25% del precio total*'+(proy==='bdn'?', con el lote ya entregado formalmente y previa evaluación de la empresa.':' y con autorización escrita de la empresa.')+' 🧱\n\nAntes de eso no se construye ni se cerca, y empezar a construir no cambia tus cuotas ni significa que el lote ya esté a tu nombre: la reserva de propiedad se mantiene hasta el pago total.\n\nPara el *'+loteRef+'*, el 25% equivale a *'+dinero(precio*0.25)+'*. Según tu plan de pagos, llegarías a ese punto en unos '+Math.max(1,Math.ceil((precio*0.25-inicial)/Math.max(cuota,1)))+' meses después de la inicial.\n\n¿Te armo el cronograma para que veas exactamente cuándo? 📅'});
+    m:'*'+cli+'*, puedes iniciar la construcción cuando hayas pagado al menos el *25% del precio total*'+(proy==='bdn'?', con el lote ya entregado formalmente y previa evaluación de la empresa.':' y con autorización escrita de la empresa.')+' 🧱\n\nAntes de eso no se construye ni se cerca, y empezar a construir no cambia tus cuotas ni significa que el lote ya esté a tu nombre: la reserva de propiedad se mantiene hasta el pago total.\n\n@@\nPara el *'+loteRef+'*, el 25% equivale a *'+dinero(precio*0.25)+'*. Según tu plan de pagos, llegarías a ese punto en unos '+Math.max(1,Math.ceil((precio*0.25-inicial)/Math.max(cuota,1)))+' meses después de la inicial.\n\n¿Te armo el cronograma para que veas exactamente cuándo? 📅'});
 
   pintar(M,OBJ,I);
 }
@@ -933,16 +955,11 @@ function pintar(M,OBJ,I){
       m.opts.forEach(function(o,k){
         var oid=m.id+'v'+k;
         sn+='<button class="sb'+(k===0?' on':'')+'" onclick="sub(\''+oid+'\',this)">'+o.label+'</button>';
-        sc+='<div class="sub'+(k===0?' on':'')+'" id="sub-'+oid+'">'
-          +'<div class="chat"><div class="bubble" id="txt-'+oid+'"></div>'
-          +'<div class="meta"><span>'+o.texto.length+' caracteres</span></div></div>'
-          +'<button class="copy" onclick="copiar(\''+oid+'\',this)">Copiar mensaje</button></div>';
+        sc+='<div class="sub'+(k===0?' on':'')+'" id="sub-'+oid+'">'+burbujas(oid,o.texto)+'</div>';
       });
       cuerpo='<div class="subnav">'+sn+'</div>'+sc;
     } else {
-      cuerpo='<div class="chat"><div class="bubble" id="txt-'+m.id+'"></div>'
-        +'<div class="meta"><span>'+m.texto.length+' caracteres</span></div></div>'
-        +'<button class="copy" onclick="copiar(\''+m.id+'\',this)">Copiar mensaje</button>';
+      cuerpo=burbujas(m.id,m.texto);
     }
     var d=document.createElement('div'); d.className='step'; d.id='step-'+m.id;
     d.innerHTML='<div class="card">'
@@ -953,15 +970,8 @@ function pintar(M,OBJ,I){
       +'<div class="tip">💡 <div><b>Tip:</b> '+m.tip+'</div></div>'
       +cuerpo+'</div></div>';
     stage.appendChild(d);
-    if(m.opts){
-      m.opts.forEach(function(o,k){
-        var oid=m.id+'v'+k;
-        document.getElementById('txt-'+oid).innerHTML=wa(o.texto);
-        MSGS.push({id:oid,texto:o.texto});
-      });
-    } else {
-      document.getElementById('txt-'+m.id).innerHTML=wa(m.texto);
-    }
+    if(m.opts){m.opts.forEach(function(o,k){llenar(m.id+'v'+k,o.texto);});}
+    else {llenar(m.id,m.texto);}
   });
 
   // Objeciones
@@ -977,8 +987,7 @@ function pintar(M,OBJ,I){
     subs+='<div class="sub'+(i===0?' on':'')+'" id="sub-o'+i+'">'
       +'<div class="card"><div class="card-top"><div class="num">!</div>'
       +'<div class="tt"><b>'+o.t+'</b><span>'+o.q+'</span></div><span class="tag">Objeción</span></div>'
-      +'<div class="card-body"><div class="chat"><div class="bubble" id="txt-o'+i+'"></div></div>'
-      +'<button class="copy" onclick="copiar(\'o'+i+'\',this)">Copiar respuesta</button></div></div></div>';
+      +'<div class="card-body">'+burbujas('o'+i,o.m)+'</div></div></div>';
   });
   od.innerHTML='<div class="never"><h3>Lo que nunca debemos prometer</h3><ul>'
     +'<li>No prometer una fecha exacta de escritura pública ni de inscripción: dependen de la municipalidad y de SUNARP.</li>'
@@ -989,12 +998,41 @@ function pintar(M,OBJ,I){
     +'</ul></div>'
     +'<div class="subnav">'+subnav+'</div>'+subs;
   stage.appendChild(od);
-  OBJ.forEach(function(o,i){
-    document.getElementById('txt-o'+i).innerHTML=wa(o.m);
-    MSGS.push({id:'o'+i,texto:o.m});
-  });
+  OBJ.forEach(function(o,i){llenar('o'+i,o.m);});
 
   ir('m1');
+}
+// Divide un mensaje largo en los envíos sucesivos marcados con @@
+function partir(t){return t.split('\n@@\n');}
+function burbujas(id,texto){
+  var ps=partir(texto), h='';
+  if(ps.length===1){
+    return '<div class="chat"><div class="bubble" id="txt-'+id+'"></div>'
+      +'<div class="meta"><span>'+texto.length+' caracteres</span></div></div>'
+      +'<button class="copy" onclick="copiar(\''+id+'\',this)">Copiar mensaje</button>';
+  }
+  h='<div class="split">📲 Envíalo en <b>'+ps.length+' mensajes seguidos</b>, uno tras otro: se lee mucho mejor en el celular y mantiene la conversación viva.</div>';
+  h+='<div class="chat">';
+  ps.forEach(function(x,k){
+    h+='<div class="part">'
+      +'<div class="bubble" id="txt-'+id+'p'+k+'"></div>'
+      +'<div class="meta"><span>Mensaje '+(k+1)+' de '+ps.length+' · '+x.length+' caracteres</span>'
+      +'<button class="mini" onclick="copiar(\''+id+'p'+k+'\',this)">Copiar</button></div></div>';
+  });
+  h+='</div><button class="copy" onclick="copiar(\''+id+'\',this)">Copiar los '+ps.length+' mensajes juntos</button>';
+  return h;
+}
+function llenar(id,texto){
+  var ps=partir(texto);
+  if(ps.length===1){
+    var e=document.getElementById('txt-'+id); if(e)e.innerHTML=wa(texto);
+  } else {
+    ps.forEach(function(x,k){
+      var el=document.getElementById('txt-'+id+'p'+k); if(el)el.innerHTML=wa(x);
+      MSGS.push({id:id+'p'+k,texto:x});
+    });
+  }
+  MSGS.push({id:id,texto:ps.join('\n\n')});
 }
 function wa(t){
   return t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
@@ -1018,8 +1056,9 @@ function sub(id,btn){
 }
 function copiar(id,btn){
   var m=MSGS.find(function(x){return x.id===id;}); if(!m)return;
+  var prev=btn.textContent;
   var fin=function(){btn.classList.add('done');btn.textContent='¡Copiado!';
-    setTimeout(function(){btn.classList.remove('done');btn.textContent=id.charAt(0)==='o'?'Copiar respuesta':'Copiar mensaje';},1800);};
+    setTimeout(function(){btn.classList.remove('done');btn.textContent=prev;},1800);};
   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(m.texto).then(fin,function(){manual(m.texto,fin);});}
   else manual(m.texto,fin);
 }
